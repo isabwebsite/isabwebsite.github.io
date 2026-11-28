@@ -1,12 +1,14 @@
-# ISAB Everyday Journal
+# ISAB Everyday Journal · Iowa City International Student Guide
 
-Useful websites and practical notes for student life in Iowa City, independently edited by students. **English is the default language.** Readers can choose Chinese and the other available languages from the language menu.
+Student editors from the International Student Advisory Board (ISAB) maintain this independent guide for University of Iowa students. Find food, shopping, student movie tickets, campus resources and monthly events in Iowa City, Coralville and North Liberty.
 
-- **Read the journal:** [isabwebsite.github.io](https://isabwebsite.github.io/)
+- [Open the Iowa City international student guide](https://isabwebsite.github.io/) · [爱荷华大学留学生生活指南](https://isabwebsite.github.io/zh/) · [All 11 languages](https://isabwebsite.github.io/directory/)
 - **Latest project files:** [club repository](https://github.com/isabwebsite/isabwebsite.github.io)
 - **Check an update:** [automatic checks and publishing](https://github.com/isabwebsite/isabwebsite.github.io/actions)
 
 ## Start here — no coding needed
+
+Committee editors can [make a change in the browser](docs/MAINTAINING.md#edit-in-your-browser) with their own GitHub accounts. The same club website address stays with the next committee.
 
 Open the latest project in an AI tool that can edit files. Read [Keep the journal going](docs/MAINTAINING.md), which includes a prompt you can copy into your AI tool, publishing instructions and the annual handover steps.
 
