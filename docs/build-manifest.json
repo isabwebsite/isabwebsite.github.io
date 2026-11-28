@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-06",
-  "articles": 185,
-  "unique_articles": 61,
-  "routes": 883,
+  "date": "2026-11-28",
+  "articles": 195,
+  "unique_articles": 66,
+  "routes": 950,
   "languages": [
     "en",
     "zh",
@@ -200,6 +200,14 @@
       "key": "event/iowa-city-pride",
       "checked": "2026-10-17",
       "edited": "2026-10-17"
+    },
+    {
+      "file": "content/en/handbook/fall-2026.md",
+      "path": "/en/guides/handbook/fall-2026/",
+      "lang": "en",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/en/journal/apartments-search.md",
@@ -434,6 +442,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/en/practical/classes-and-peer-mentors.md",
+      "path": "/en/guides/practical/classes-and-peer-mentors/",
+      "lang": "en",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/en/practical/costco-shopping-gas-notes.md",
       "path": "/en/guides/practical/costco-shopping-gas-notes/",
       "lang": "en",
@@ -458,6 +474,22 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/en/practical/health-records-and-coverage.md",
+      "path": "/en/guides/practical/health-records-and-coverage/",
+      "lang": "en",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/practical/housing-before-signing.md",
+      "path": "/en/guides/practical/housing-before-signing/",
+      "lang": "en",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/en/practical/library-resources.md",
       "path": "/en/guides/practical/library-resources/",
       "lang": "en",
@@ -472,6 +504,14 @@
       "key": "practical/movie-nights",
       "checked": "2026-10-18",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/en/practical/night-rides-and-alerts.md",
+      "path": "/en/guides/practical/night-rides-and-alerts/",
+      "lang": "en",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/en/practical/outdoor-active.md",
@@ -574,8 +614,8 @@
       "path": "/en/guides/ride/cid-arrival/",
       "lang": "en",
       "key": "ride/cid-arrival",
-      "checked": "2026-10-17",
-      "edited": "2026-10-17"
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/en/ride/coralville-fares.md",
@@ -1082,6 +1122,14 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/zh/handbook/fall-2026.md",
+      "path": "/zh/guides/handbook/fall-2026/",
+      "lang": "zh",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/zh/journal/apartments-search.md",
       "path": "/zh/guides/journal/apartments-search/",
       "lang": "zh",
@@ -1314,6 +1362,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/zh/practical/classes-and-peer-mentors.md",
+      "path": "/zh/guides/practical/classes-and-peer-mentors/",
+      "lang": "zh",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/zh/practical/costco-shopping-gas-notes.md",
       "path": "/zh/guides/practical/costco-shopping-gas-notes/",
       "lang": "zh",
@@ -1338,6 +1394,22 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/zh/practical/health-records-and-coverage.md",
+      "path": "/zh/guides/practical/health-records-and-coverage/",
+      "lang": "zh",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/practical/housing-before-signing.md",
+      "path": "/zh/guides/practical/housing-before-signing/",
+      "lang": "zh",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/zh/practical/library-resources.md",
       "path": "/zh/guides/practical/library-resources/",
       "lang": "zh",
@@ -1352,6 +1424,14 @@
       "key": "practical/movie-nights",
       "checked": "2026-10-18",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/zh/practical/night-rides-and-alerts.md",
+      "path": "/zh/guides/practical/night-rides-and-alerts/",
+      "lang": "zh",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/zh/practical/outdoor-active.md",
@@ -1454,8 +1534,8 @@
       "path": "/zh/guides/ride/cid-arrival/",
       "lang": "zh",
       "key": "ride/cid-arrival",
-      "checked": "2026-10-17",
-      "edited": "2026-10-17"
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/zh/ride/coralville-fares.md",

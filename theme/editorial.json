@@ -7,7 +7,11 @@
     "practical/library-resources",
     "practical/movie-nights"
   ],
-  "season_notes": ["note/winter-clothing", "event/iowa-city-holiday-markets"],
+  "season_notes": [
+    "note/winter-clothing",
+    "event/iowa-city-holiday-markets"
+  ],
   "season_title_zh": "天气转凉，日子照样有意思。",
-  "season_title_en": "Cooler days, good little plans."
+  "season_title_en": "Cooler days, good little plans.",
+  "handbook_note": "handbook/fall-2026"
 }

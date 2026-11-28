@@ -3,28 +3,29 @@ lang: en
 kind: ride
 slug: cid-arrival
 category: move
-title: Landing at CID with two suitcases
-summary: ISAB guide pick: arrange the airport-to-address ride before flying, especially for an evening arrival.
-takeaway: CID Door E · confirm the booking before flying
-edited: 2026-10-17
-checked: 2026-10-17
-url: https://flycid.com/travel/ground-transportation/
-site: Transport resources
+title: From Cedar Rapids or Chicago O’Hare to Iowa City
+summary: Compare a flight into CID with one into ORD, and plan the trip from baggage claim to your door.
+takeaway: For CID, check the student break shuttle dates or reserve ground transportation. For ORD, leave time to reach the Chicago bus stop printed on your ticket.
+edited: 2026-11-28
+checked: 2026-11-28
+url: https://international.uiowa.edu/ISSS/new-students/pre-arrival/travel-iowa-city
+site: ISSS travel guide
+tags: airport, CID, ORD, Chicago, O'Hare, Cedar Rapids, USG, GPSG, break shuttle, 380 Express, Airport Express, Door E, arrival, handbook
+related: practical/housing-before-signing, ride/cedar-rapids-daytrip, ride/first-city-bus
 ---
 
-## Plan the trip
+## Landing at Eastern Iowa Airport (CID)
 
-1. Save your complete accommodation address and the host's check-in instructions offline.
-2. For a prebooked option, request Airport Express online or call 319-626-5468. Wait for the emailed confirmation and pickup timing; a request alone is not a confirmed ride.
-3. Airport Express lists CID pickup at Baggage Claim Door E. Reconfirm the meeting point with your booking.
-4. If using an app instead, CID lists Uber and Lyft as airport pickup options. Check the live fare, vehicle capacity, and pickup instructions after collecting luggage.
+Check whether the USG/GPSG student shuttle serves **your date and direction**. It runs during posted break windows. Check the reservation deadline, pickup point and payment instructions before counting on a seat. [See the student shuttle calendar](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program).
 
-## A few more things
+For other dates, compare the [airport’s ground transportation options](https://flycid.com/travel/ground-transportation/). If you choose Airport Express, wait for booking confirmation. That operator lists Baggage Claim Door E as its meeting point at CID. Other operators give their own instructions. [Check Airport Express pickup details](https://www.cidairportshuttle.com/how-it-works).
 
-- Ask the operator how it handles a delayed flight and how many bags are included before paying.
-- Use the checkout total for your budget: shuttle taxes and driver gratuity are not included in the displayed base amount. Availability and app fares vary.
+The 380 Express connects the cities of Cedar Rapids, Coralville and Iowa City. **It does not stop at the CID terminal.** Check its [stops](https://www.380express.com/routeandstops/) and [timetable](https://www.380express.com/schedule/) if considering it for another leg of your trip.
 
-## Sources & links
+## Landing at Chicago O’Hare (ORD)
 
-- [CID ground transportation options](https://flycid.com/travel/ground-transportation/)
-- [Airport Express booking and pickup instructions](https://www.cidairportshuttle.com/how-it-works)
+Look up an intercity coach for the date after your flight lands. Read both stop addresses before buying. A ticket labeled “Chicago” may leave from a downtown station. Allow time for baggage collection, any arrival formalities and the transfer to the bus stop. Check whether the destination is Iowa City or nearby Coralville. [Check Chicago–Iowa City coach options](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia).
+
+## The last trip to your door
+
+Save the full street address, check-in instructions and any ride confirmation offline. Ask about luggage and delayed flights before paying. If you expect to arrive after the key desk closes, arrange how to get in before departure.
