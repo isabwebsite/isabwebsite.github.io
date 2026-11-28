@@ -75,6 +75,7 @@ html[dir="rtl"] .card-meta > span:last-child { margin-left: 0; margin-inline-sta
 }
 .dashboard,.dash-section{padding-block:clamp(1.6rem,4vw,4rem)}
 .dash-heading{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+.dash-intro{max-width:58ch;line-height:1.55}
 .dash-heading h1,.dash-section h1{font:600 clamp(2.4rem,5.5vw,5rem)/1.12 var(--serif);letter-spacing:-.045em;overflow-wrap:break-word;margin:.55rem 0 1.5rem}
 .dash-image img{width:100%;height:clamp(150px,15vw,240px);object-fit:cover}
 .dash-image figcaption{text-align:end;font-size:.75rem}

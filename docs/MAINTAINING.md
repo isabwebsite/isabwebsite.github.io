@@ -4,6 +4,18 @@ You do not need to write code. Your role is to choose useful material, check the
 
 The website opens in **English**. Keep new notes and the main maintenance instructions in English, with other language versions where available. The journal is independently edited by students. Links to school resources are welcome; do not present the journal as an official school website.
 
+Share the [English homepage](https://isabwebsite.github.io/) or the [language directory](https://isabwebsite.github.io/directory/) when listing the guide on a campus page. Each publication rebuilds the public sitemap and the links between language editions. Publishing and search discovery work through the club repository without a Google account. Future editors can update the homepage titles and introductions in `theme/dashboard.json`.
+
+## Edit in your browser
+
+Sign in to GitHub with your own account. A club organization owner can grant you **Write** access to edit the repository, or the **Owner** role if you are taking over administration. Keep a second current committee member as an owner for continuity.
+
+1. Open the [articles by language](https://github.com/isabwebsite/isabwebsite.github.io/tree/main/content), [monthly events](https://github.com/isabwebsite/isabwebsite.github.io/blob/main/theme/monthly-events.json) or [dashboard translations](https://github.com/isabwebsite/isabwebsite.github.io/blob/main/theme/dashboard.json). For an article, select its language, topic folder and Markdown file.
+2. Select **Edit this file** (the pencil), make the change, and use **Preview** to review it. For events and dashboard translations, keep the existing JSON keys and punctuation.
+3. Select **Commit changes**, choose a new branch and open a pull request. Once **Check website** passes, a maintainer with write access can merge it. **Publish website** then updates the existing public address. Open the changed page after publication.
+
+The monthly events list is stored in the club repository. An outgoing editor’s personal reminders or ChatGPT schedules stay in that account. Incoming editors can update the list directly and set up their own reminder if needed.
+
 ## Copy this into your AI tool
 
 > Please read README.md, AGENTS.md and docs/MAINTAINING.md first. Help me update the ISAB Everyday Journal. English is the default language. Edit the article source files in content, keep existing article addresses and preserve image credits. Check new facts against the original sources; distinguish the writing date from the date the sources were actually checked. Build the website, run its checks and open a local preview. Explain what changed in plain English and tell me about anything you could not verify. Keep this update on a working branch until I approve publication. Do not ask me to paste passwords, access tokens or recovery codes.

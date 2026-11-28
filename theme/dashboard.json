@@ -1,6 +1,7 @@
 {
   "en": {
-    "home": "Student life in Iowa City",
+    "home": "Iowa City international student guide",
+    "intro": "Student editors from the International Student Advisory Board (ISAB) put this guide together for University of Iowa students. Find places to eat, student movie tickets and campus resources, plus monthly events in Iowa City, Coralville and North Liberty.",
     "dining": "Where to eat",
     "shopping": "Shopping & groceries",
     "cinema": "Movies & student tickets",
@@ -37,7 +38,8 @@
     "summercheck": "Watch the official listings for summer 2027 dates."
   },
   "zh": {
-    "home": "Iowa City 学生生活指南",
+    "home": "爱荷华大学留学生生活指南",
+    "intro": "这份指南由爱荷华大学（University of Iowa）国际学生顾问委员会（ISAB）的学生编辑整理。在这里可以找餐厅、查学生电影票和校园资源，也能看 Iowa City、Coralville 和 North Liberty 每月有什么活动。",
     "dining": "吃饭去哪儿",
     "shopping": "购物与买菜",
     "cinema": "看电影与学生票",
@@ -74,7 +76,8 @@
     "summercheck": "2027 年具体场次以主办方最新日程为准。"
   },
   "es": {
-    "home": "Vida estudiantil en Iowa City",
+    "home": "Guía de Iowa City para estudiantes internacionales",
+    "intro": "Estudiantes del International Student Advisory Board (ISAB) prepararon esta guía para quienes estudian en la Universidad de Iowa. Encuentra restaurantes, descuentos de cine y recursos del campus, además de la agenda mensual de Iowa City, Coralville y North Liberty.",
     "dining": "Dónde comer",
     "shopping": "Compras y supermercados",
     "cinema": "Cine y entradas de estudiante",
@@ -111,7 +114,8 @@
     "summercheck": "Consulta la programación oficial para el verano de 2027."
   },
   "ar": {
-    "home": "الحياة الطلابية في آيوا سيتي",
+    "home": "دليل آيوا سيتي للطلاب الدوليين",
+    "intro": "أعدّ طلاب من المجلس الاستشاري للطلاب الدوليين (ISAB) هذا الدليل لطلاب جامعة آيوا. تعرّف على المطاعم وتذاكر السينما المخفّضة وخدمات الجامعة، وتصفّح فعاليات آيوا سيتي وكورالفيل ونورث ليبرتي كل شهر.",
     "dining": "أين تأكل؟",
     "shopping": "التسوق والبقالة",
     "cinema": "السينما وتذاكر الطلاب",
@@ -148,7 +152,8 @@
     "summercheck": "راجع البرنامج الرسمي لصيف 2027."
   },
   "hi": {
-    "home": "आयोवा सिटी में छात्र जीवन",
+    "home": "अंतरराष्ट्रीय छात्रों के लिए आयोवा सिटी गाइड",
+    "intro": "यूनिवर्सिटी ऑफ़ आयोवा के छात्रों के लिए यह गाइड अंतरराष्ट्रीय छात्र सलाहकार बोर्ड (ISAB) के छात्र संपादकों ने तैयार की है। खाने की जगहें, छात्रों के लिए सिनेमा टिकट, कैंपस सेवाएँ और आयोवा सिटी, कोरलविल व नॉर्थ लिबर्टी में हर महीने होने वाले कार्यक्रम देखें।",
     "dining": "कहाँ खाएँ",
     "shopping": "खरीदारी और किराना",
     "cinema": "सिनेमा और छात्र टिकट",
@@ -185,7 +190,8 @@
     "summercheck": "गर्मियों 2027 की तारीख़ें आयोजक की सूची में देखें।"
   },
   "ko": {
-    "home": "아이오와시티 학생 생활",
+    "home": "유학생을 위한 아이오와시티 생활 안내",
+    "intro": "아이오와 대학교 국제학생자문위원회(ISAB) 학생 편집진이 만든 생활 안내서입니다. 식당, 학생 할인 영화표, 교내 지원 서비스와 함께 아이오와시티, 코럴빌, 노스리버티의 월별 행사를 찾아보세요.",
     "dining": "맛집 찾기",
     "shopping": "쇼핑과 장보기",
     "cinema": "영화관과 학생 할인",
@@ -222,7 +228,8 @@
     "summercheck": "2027년 여름 날짜는 주최 측 공지를 확인하세요."
   },
   "vi": {
-    "home": "Đời sống sinh viên ở Iowa City",
+    "home": "Cẩm nang Iowa City cho sinh viên quốc tế",
+    "intro": "Các sinh viên trong Hội đồng Cố vấn Sinh viên Quốc tế (ISAB) biên soạn cẩm nang này cho sinh viên Đại học Iowa. Tìm quán ăn, vé xem phim ưu đãi, dịch vụ trong trường và lịch sự kiện hằng tháng ở Iowa City, Coralville và North Liberty.",
     "dining": "Đi ăn ở đâu",
     "shopping": "Mua sắm và đi chợ",
     "cinema": "Rạp phim và vé sinh viên",
@@ -259,7 +266,8 @@
     "summercheck": "Xem lịch chính thức để biết ngày tổ chức mùa hè 2027."
   },
   "fr": {
-    "home": "Vie étudiante à Iowa City",
+    "home": "Guide d’Iowa City pour les étudiants internationaux",
+    "intro": "Des étudiants de l’International Student Advisory Board (ISAB) ont rédigé ce guide pour les étudiants de l’Université de l’Iowa. Découvrez les restaurants, les tarifs étudiants au cinéma, les services du campus et les événements du mois à Iowa City, Coralville et North Liberty.",
     "dining": "Où manger",
     "shopping": "Courses et magasins",
     "cinema": "Cinémas et tarifs étudiants",
@@ -296,7 +304,8 @@
     "summercheck": "Consultez le calendrier officiel pour l’été 2027."
   },
   "bn": {
-    "home": "আইওয়া সিটিতে ছাত্রজীবন",
+    "home": "আন্তর্জাতিক শিক্ষার্থীদের জন্য আইওয়া সিটি গাইড",
+    "intro": "ইউনিভার্সিটি অব আইওয়ার শিক্ষার্থীদের জন্য এই গাইডটি তৈরি করেছেন আন্তর্জাতিক শিক্ষার্থী উপদেষ্টা বোর্ডের (ISAB) শিক্ষার্থী সম্পাদকেরা। খাবারের দোকান, শিক্ষার্থীদের জন্য সিনেমার টিকিট, ক্যাম্পাসের সেবা এবং আইওয়া সিটি, কোরালভিল ও নর্থ লিবার্টির মাসিক আয়োজন সম্পর্কে জানুন।",
     "dining": "কোথায় খাবেন",
     "shopping": "কেনাকাটা ও বাজার",
     "cinema": "সিনেমা ও শিক্ষার্থী টিকিট",
@@ -333,7 +342,8 @@
     "summercheck": "২০২৭ সালের গ্রীষ্মের তারিখ আয়োজকের সূচিতে দেখুন।"
   },
   "pt": {
-    "home": "Vida estudantil em Iowa City",
+    "home": "Guia de Iowa City para estudantes internacionais",
+    "intro": "Estudantes do International Student Advisory Board (ISAB) prepararam este guia para quem estuda na Universidade de Iowa. Encontre restaurantes, ingressos de cinema com desconto, serviços do campus e a programação mensal de Iowa City, Coralville e North Liberty.",
     "dining": "Onde comer",
     "shopping": "Compras e supermercados",
     "cinema": "Cinema e ingressos de estudante",
@@ -370,7 +380,8 @@
     "summercheck": "Confira as datas de 2027 na agenda oficial de verão."
   },
   "sw": {
-    "home": "Maisha ya wanafunzi Iowa City",
+    "home": "Mwongozo wa Iowa City kwa wanafunzi wa kimataifa",
+    "intro": "Wanafunzi wa Baraza la Ushauri la Wanafunzi wa Kimataifa (ISAB) wameandaa mwongozo huu kwa wanafunzi wa Chuo Kikuu cha Iowa. Tafuta mahali pa kula, tiketi za sinema kwa bei ya mwanafunzi, huduma za chuo na matukio ya kila mwezi huko Iowa City, Coralville na North Liberty.",
     "dining": "Mahali pa kula",
     "shopping": "Ununuzi na maduka ya vyakula",
     "cinema": "Sinema na tiketi za wanafunzi",

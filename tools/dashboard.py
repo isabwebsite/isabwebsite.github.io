@@ -36,6 +36,10 @@ def route(lang, key):
     return f'/{lang}/explore/{key}/'
 
 
+def home_path(lang):
+    return '/' if lang == 'en' else f'/{lang}/'
+
+
 def breaks(lang):
     t=UI[lang]
     return '<div class="break-grid">'+''.join(f'<a class="break-card" href="{route(lang,k)}"><h2>{escape(t[k])}</h2><span>{escape(v)}</span></a>' for k,v in [('winter','Amana · Iowa City · North Liberty'),('summer','Iowa City Farmers Market · Summer of the Arts')])+'</div>'
@@ -45,8 +49,8 @@ def home(builder,lang):
     t=UI[lang]
     art='<figure class="dash-image"><img src="/assets/downtown-iowa-city.jpg" width="1195" height="596" alt="Clinton Street, Iowa City"><figcaption>'+link('Clinton Street · 2021',f'/{lang}/about/#sources')+'</figcaption></figure>'
     tiles=''.join(f'<a class="dash-tile" href="{route(lang,k)}"><span>{escape(t[k])}</span><b aria-hidden="true">↗</b></a>' for k in GROUPS)
-    body=f'<main id="main" class="dashboard"><header class="dash-heading"><div><p class="eyebrow">ISAB · IOWA CITY</p><h1>{escape(t["home"])}</h1></div>{art}</header><nav class="dash-tiles" aria-label="{escape(t["home"])}">{tiles}</nav>{breaks(lang)}</main>'
-    page=builder.shell(t['home'],body,lang,'home')
+    body=f'<main id="main" class="dashboard"><header class="dash-heading"><div><p class="eyebrow" lang="en">ISAB Everyday Journal</p><h1>{escape(t["home"])}</h1><p class="dash-intro">{escape(t["intro"])}</p></div>{art}</header><nav class="dash-tiles" aria-label="{escape(t["home"])}">{tiles}</nav>{breaks(lang)}</main>'
+    page=builder.shell(t['home'],body,lang,'home',description=t['intro'])
     builder.write(f'/{lang}/',page)
     if lang=='en':builder.write('/',page)
 
@@ -78,5 +82,5 @@ def explore(builder,lang):
             content='<p>'+escape(t['wintercheck'])+'</p>'+listing([entry('Prelude to Christmas · Amana','https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/','2026-12-04 – 2026-12-20 · Amana Colonies'),entry('Iowa City Holiday Market',MARKET,'2026-12-05 · Robert A. Lee Community Recreation Center'),entry('Fire & Ice','https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/','2027-01-30 · 16:00–20:00 · Centennial Park, North Liberty')])
         else:
             content='<p>'+escape(t['summercheck'])+'</p>'+listing([entry('Iowa City Farmers Market',MARKET,'Chauncey Swan · Iowa City'),entry('Summer of the Arts','https://summerofthearts.org/','Iowa Arts Festival · Iowa City Jazz Festival'),entry(builder.get(lang,'note/trip-davenport')['title'],f'/{lang}/guides/note/trip-davenport/','Freight House Farmers’ Market · Davenport')])
-        body=f'<main id="main" class="dash-section"><p class="eyebrow">{link(t["home"],"/"+lang+"/")}</p><h1>{escape(t[key])}</h1>{content}</main>'
+        body=f'<main id="main" class="dash-section"><p class="eyebrow">{link(t["home"],home_path(lang))}</p><h1>{escape(t[key])}</h1>{content}</main>'
         builder.write(route(lang,key),builder.shell(t[key],body,lang))
