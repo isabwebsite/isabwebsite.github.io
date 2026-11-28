@@ -16,6 +16,7 @@ def today_string():
 
 DEFAULT_LANG='en'
 LANGS={'en':'English','zh':'简体中文','es':'Español','ar':'العربية','hi':'हिन्दी','ko':'한국어','vi':'Tiếng Việt','fr':'Français','bn':'বাংলা','pt':'Português','sw':'Kiswahili'}
+
 CATS={'study':('学习有办法','Study a little better'),'food':('吃饭与买菜','Food & groceries'),'home':('安顿日常','Make yourself at home'),'move':('出门与通勤','Getting around'),'weekend':('给自己放个假','A little time off'),'care':('需要帮助时','Find support'),'events':('城市的热闹','Around town')}
 WORDS={
 'home':('首页','Home'),'all':('全部笔记','All notes'),'about':('关于这本小刊','About this journal'),'recent':('最近更新','Fresh pages'),
@@ -129,30 +130,61 @@ class Builder:
     if a['kind']!='event':return ''
     label=tr('past' if self.past(a) else ('current' if a.get('event_end') else 'future'),lang)
     return f'<span class="status-tag" data-event-end="{a.get("event_end","")}" data-event-state="{a.get("event_status","")}">{label}</span>'
+ def search_metadata(self, path):
+    if not self.public_url or path == '/404.html':
+        return '<meta name="robots" content="noindex,nofollow">'
+    canonical = '/' if path == '/en/' else path
+    url = self.public_url + canonical
+    tags = [f'<link rel="canonical" href="{escape(url, quote=True)}">']
+    lang, _, section = path.lstrip('/').partition('/')
+    if path != '/' and lang not in LANGS:
+        return ''.join(tags)
+    if section.startswith('guides/'):
+        key = section[len('guides/'):].strip('/')
+        alternatives = {code: self.by_key[code, key]['path'] for code in LANGS if (code, key) in self.by_key}
+    else:
+        alternatives = {code: f'/{code}/{section}' if section else dashboard.home_path(code) for code in LANGS}
+    if DEFAULT_LANG in alternatives:
+        alternatives['x-default'] = alternatives[DEFAULT_LANG]
+    for code, target in alternatives.items():
+        tags.append(f'<link rel="alternate" hreflang="{code}" href="{escape(self.public_url + target, quote=True)}">')
+    if canonical == '/':
+        website = {'@context': 'https://schema.org', '@type': 'WebSite', 'url': url,
+                   'name': 'ISAB Everyday Journal', 'alternateName': ['ISAB Iowa City Student Guide', 'ISAB']}
+        tags.append('<script type="application/ld+json">' + json.dumps(website).replace('<', r'\u003c') + '</script>')
+    return ''.join(tags)
  def write(self,path,html):
     dest=self.out/path.strip('/')
     if path.endswith('/') or path=='/':dest=dest/'index.html'
-    if self.public_url:
-        html=re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="'+escape(self.public_url+path)+'">', html)
     language = path.strip('/').split('/')[0]
     if language in LANGS:
         html = localize_page(html, language, path)
+    if path not in self.redirects:
+        html = html.replace('<!-- search metadata -->', self.search_metadata(path), 1)
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html,encoding='utf-8');self.routes.add(path)
  def shell(self,title,body,lang=DEFAULT_LANG,active='',description='',article=None):
-    zh=lang=='zh';home='/'+lang+'/';current=article['path'] if article else home
+    zh=lang=='zh';home=dashboard.home_path(lang)
     handbook=self.get(lang,self.editorial['handbook_note'])
     handbook_label=tr('handbook',lang) if handbook['lang']==lang else 'Handbook (EN)'
     options=[]
     for code,name in LANGS.items():
-        target='/'+code+'/'
+        target=dashboard.home_path(code) if active=='home' else '/'+code+'/'
         if article:
             translation=self.get(code,article['key'])
             target=translation['path']
             if translation['lang']!=code:
                 name+=' ('+LANGS[translation['lang']]+')'
         options.append(f'<option value="{target}"'+(' selected' if code==lang else '')+'>'+escape(name)+'</option>')
-    seo=f'<link rel="canonical" href="{escape(self.public_url+current)}">' if self.public_url else '<meta name="robots" content="noindex,nofollow">'
-    return f'''<!doctype html><html lang="{lang}"{' dir="rtl"' if lang=='ar' else ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · ISAB</title><meta name="description" content="{escape(description or tr('guide',lang))}"><meta name="theme-color" content="#f7f3eb">{seo}<link rel="icon" href="/assets/isab.svg"><link rel="stylesheet" href="/theme.css"><script defer src="/journal.js"></script></head><body data-lang="{lang}" data-notes="{escape(labels(lang).get('notes','notes'),quote=True)}" data-past="{escape(labels(lang).get('Past edition','Past edition'),quote=True)}" data-copied="{escape(labels(lang).get('Link copied.','Link copied.'),quote=True)}" data-copy-error="{escape(labels(lang).get('Copy the address from your browser instead.','Copy the address from your browser instead.'),quote=True)}" data-today="{self.today}"><a class="skip" href="#main">{tr('skip',lang)}</a><header class="site-header"><a class="brand" href="{home}" aria-label="ISAB {tr('home',lang)}"><strong>ISAB<span>↗</span></strong><span class="brand-caption">{tr('guide',lang)}<small>THE EVERYDAY JOURNAL</small></span></a><nav aria-label="{'主导航' if zh else 'Main navigation'}"><a href="{home}" {'aria-current="page"' if active=='home' else ''}>{tr('home',lang)}</a><a href="{handbook['path']}" {'aria-current="page"' if active=='handbook' else ''}>{handbook_label}</a><a href="/{lang}/notes/" {'aria-current="page"' if active=='notes' else ''}>{tr('all',lang)}</a><a href="/{lang}/about/" {'aria-current="page"' if active=='about' else ''}>{'关于' if zh else 'About'}</a></nav><label class="language"><span class="sr-only">{'选择语言' if zh else 'Language'}</span><select id="language">{''.join(options)}</select></label></header>{body}<footer class="site-footer"><div><a class="footer-logo" href="{home}">ISAB ↗</a><p>{'把有用的经验，一届一届传下去。' if zh else 'Useful little things, passed from one group of students to the next.'}</p><small>{'学生独立整理的生活与学习笔记。' if zh else 'Independently edited notes for student life.'}</small></div><div><a href="/{lang}/notes/">{tr('all',lang)}</a><a href="/{lang}/about/#sources">{tr('credits',lang)}</a><a href="/directory/">{'其他语言' if zh else 'More languages'}</a></div><span class="footer-place">IOWA CITY<br>LIFE · LEARNING · LITTLE DISCOVERIES</span></footer></body></html>'''
+    seo='<!-- search metadata -->'
+    return f'''<!doctype html><html lang="{lang}"{' dir="rtl"' if lang=='ar' else ''}>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · ISAB</title>
+<meta name="description" content="{escape(description or tr('guide',lang))}"><meta name="theme-color" content="#f7f3eb">{seo}<link rel="icon" href="/assets/isab.svg"><link rel="stylesheet" href="/theme.css"><script defer src="/journal.js"></script></head>
+<body data-lang="{lang}" data-notes="{escape(labels(lang).get('notes','notes'),quote=True)}" data-past="{escape(labels(lang).get('Past edition','Past edition'),quote=True)}" data-copied="{escape(labels(lang).get('Link copied.','Link copied.'),quote=True)}" data-copy-error="{escape(labels(lang).get('Copy the address from your browser instead.','Copy the address from your browser instead.'),quote=True)}" data-today="{self.today}"><a class="skip" href="#main">{tr('skip',lang)}</a>
+<header class="site-header"><a class="brand" href="{home}" aria-label="ISAB {tr('home',lang)}"><strong>ISAB<span>↗</span></strong><span class="brand-caption">{tr('guide',lang)}<small>THE EVERYDAY JOURNAL</small></span></a>
+<nav aria-label="{'主导航' if zh else 'Main navigation'}"><a href="{home}" {'aria-current="page"' if active=='home' else ''}>{tr('home',lang)}</a><a href="{handbook['path']}" {'aria-current="page"' if active=='handbook' else ''}>{handbook_label}</a><a href="/{lang}/notes/" {'aria-current="page"' if active=='notes' else ''}>{tr('all',lang)}</a><a href="/{lang}/about/" {'aria-current="page"' if active=='about' else ''}>{'关于' if zh else 'About'}</a></nav>
+<label class="language"><span class="sr-only">{'选择语言' if zh else 'Language'}</span><select id="language">{''.join(options)}</select></label></header>
+{body}
+<footer class="site-footer"><div><a class="footer-logo" href="{home}">ISAB ↗</a><p>{'把有用的经验，一届一届传下去。' if zh else 'Useful little things, passed from one group of students to the next.'}</p><small>{'学生独立整理的生活与学习笔记。' if zh else 'Independently edited notes for student life.'}</small></div><div><a href="/{lang}/notes/">{tr('all',lang)}</a><a href="/{lang}/about/#sources">{tr('credits',lang)}</a><a href="/directory/">{'其他语言' if zh else 'More languages'}</a></div><span class="footer-place">IOWA CITY<br>LIFE · LEARNING · LITTLE DISCOVERIES</span></footer></body></html>'''
  def card(self,a,lang,style=''):
     i=self.article_order[(a['lang'], a['key'])];theme=['sand','rose','plum'][i%3]
     cover=a.get('cover','');photo=cover and '/journal/' not in '/'+cover
@@ -219,13 +251,14 @@ class Builder:
         for old,new in self.aliases.items():
           a=self.get(lang,new)
           if a:self.redirect(f'/{lang}/guides/{old}/',a['path'],lang)
-      language_list=''.join(f'<li><a href="/{code}/">{name}</a></li>' for code,name in LANGS.items())
+      language_list=''.join(f'<li><a hreflang="{code}" lang="{code}" href="{dashboard.home_path(code)}">{name}</a></li>' for code,name in LANGS.items())
       self.write('/directory/',self.shell('Languages',f'<main id="main" class="about-page"><h1>Choose your language</h1><ul class="language-directory">{language_list}</ul></main>','en'))
       self.write('/404.html',self.shell('Page not found','<main id="main" class="about-page"><h1>This page may have moved.</h1><p>Find the note you need in the journal.</p><a class="button primary" href="/en/notes/">Browse all notes ↗</a></main>'))
       (self.out/'legacy-routes.json').write_text(json.dumps(self.aliases,ensure_ascii=False))
       # URL metadata is generated only for an explicitly chosen public address.
       if self.public_url:
-        xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(self.public_url+p)+'</loc></url>' for p in sorted(self.routes) if p.endswith('/') and p not in self.redirects)+'</urlset>'
+        public_paths = sorted(p for p in self.routes - self.redirects if p.endswith('/') and p != '/en/')
+        xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(self.public_url+p)+'</loc></url>' for p in public_paths)+'</urlset>'
         (self.out/'sitemap.xml').write_text(xml);(self.out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+self.public_url+'/sitemap.xml\n')
       else:(self.out/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
       (self.out/'build-info.json').write_text(json.dumps({'built_for':'public' if self.public_url else 'local-preview','date':self.today,'articles':len(self.articles),'routes':len(self.routes)},indent=2))

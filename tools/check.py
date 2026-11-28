@@ -4,11 +4,14 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote, urljoin
 from pathlib import Path
 import json, re, tempfile
-from build import ROOT, Builder, inline, markdown, read_article
+from build import ROOT, Builder, LANGS, inline, markdown, read_article
+from xml.etree import ElementTree
 
 class Page(HTMLParser):
     def __init__(self,text):
         super().__init__();self.ids=set();self.duplicates=[];self.refs=[];self.h1=0;self.refresh=False;self.errors=[]
+        self.canonical = None
+        self.alternates = {}
         self.feed(text)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
@@ -16,6 +19,10 @@ class Page(HTMLParser):
             if a['id'] in self.ids:self.duplicates.append(a['id'])
             self.ids.add(a['id'])
         if tag=='h1':self.h1+=1
+        if tag == 'link' and a.get('rel') == 'canonical':
+            self.canonical = a.get('href')
+        if tag == 'link' and a.get('rel') == 'alternate' and 'hreflang' in a:
+            self.alternates[a['hreflang']] = a.get('href')
         if tag=='meta' and a.get('http-equiv')=='refresh':self.refresh=True
         if tag=='img' and not a.get('alt'):self.errors.append('Image without alternative text')
         for k in ['href','src']:
@@ -74,6 +81,18 @@ def main():
         probe=Builder('2026-11-06','https://preview.example');probe.out=Path(folder)
         probe.write('/zh/notes/',probe.shell('Notes','<main id="main"><h1>Notes</h1></main>'))
         if 'href="https://preview.example/zh/notes/"' not in (probe.out/'zh/notes/index.html').read_text():errors.append('Canonical route mismatch')
+        for path in ('/', '/en/', '/zh/'):
+            metadata = Page(probe.search_metadata(path))
+            alternates = metadata.alternates
+            if metadata.canonical != probe.public_url + ('/zh/' if path == '/zh/' else '/'):
+                errors.append('Incorrect homepage canonical: ' + path)
+            if set(alternates) != set(LANGS) | {'x-default'} or alternates['en'] != alternates['x-default'] or alternates['en'] != probe.public_url + '/':
+                errors.append('Incorrect homepage language links: ' + path)
+    sitemap = dist / 'sitemap.xml'
+    if sitemap.exists():
+        urls = [node.text for node in ElementTree.parse(sitemap).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+        if any(urlsplit(url).path == '/en/' for url in urls) or len(urls) != len(set(urls)):
+            errors.append('Sitemap should contain each canonical URL once')
     # Never publish local paths, personal account IDs or secrets with the website.
     patterns=[r'/Users/',r'(?i)[A-Za-z0-9._%+-]+@(?:gmail|outlook|hotmail|icloud|yahoo)\.com',r'(?i)NETLIFY_AUTH_TOKEN',r'(?i)sk-proj-[A-Za-z0-9_-]{10,}']
     leaks=[]
