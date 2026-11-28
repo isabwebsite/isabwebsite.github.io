@@ -117,6 +117,8 @@ def explore(builder,lang):
         elif key=='cinema':
             names=[('FilmScene · Chauncey / Ped Mall','https://icfilmscene.org/education/students/student-pricing/',t['film']),('Bijou Film Board','https://bijou.uiowa.edu/',t['bijou']),('Marcus Sycamore Cinema · Iowa City','https://www.marcustheatres.com/theatre-locations/sycamore-cinema',t['marcus']),('Marcus Coral Ridge Cinema · Coralville','https://www.marcustheatres.com/theatre-locations/coral-ridge-cinema',t['marcus'])]
             content=listing(entry(*item) for item in names)
+            content += '<p>' + link(t['captions'], 'https://icfilmscene.org/open-captions/') + '</p>'
+            content += '<p>' + link('Bijou · $4 Fridays', 'https://bijou.uiowa.edu/our-programs/4-fridays') + '</p>'
             content+='<p>'+link('Marcus · Student Thursdays','https://www.marcustheatres.com/marcus-specials/value-pricing/student-thursdays')+'</p><p>'+link(builder.get(lang,'practical/movie-nights')['title'],f'/{lang}/guides/practical/movie-nights/')+'</p>'
         elif key=='events':
             content = monthly_events(lang)
