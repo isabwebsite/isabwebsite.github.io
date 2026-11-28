@@ -12,6 +12,7 @@ class Page(HTMLParser):
         super().__init__();self.ids=set();self.duplicates=[];self.refs=[];self.h1=0;self.refresh=False;self.errors=[]
         self.canonical = None
         self.alternates = {}
+        self.language_links = []
         self.feed(text)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
@@ -23,6 +24,8 @@ class Page(HTMLParser):
             self.canonical = a.get('href')
         if tag == 'link' and a.get('rel') == 'alternate' and 'hreflang' in a:
             self.alternates[a['hreflang']] = a.get('href')
+        if tag == 'a' and 'hreflang' in a:
+            self.language_links.append((a['hreflang'], a.get('href')))
         if tag=='meta' and a.get('http-equiv')=='refresh':self.refresh=True
         if tag=='img' and not a.get('alt'):self.errors.append('Image without alternative text')
         for k in ['href','src']:
@@ -67,6 +70,23 @@ def main():
     fake=dict(b.articles[0],lang='zh',kind='resource',slug='maintenance-smoke',key='resource/maintenance-smoke')
     b.articles.append(fake);b.by_key[('zh',fake['key'])]=fake
     if not any(a['key']==fake['key'] for a in b.records('en')):errors.append('Single-language article omitted')
+    # A visible language link must lead to the translation of the current page.
+    handbook = b.editorial['handbook_note']
+    for code in LANGS:
+        for section in ('', 'explore/events/', 'topics/food/', 'guides/'+handbook+'/'):
+            page_path = dist/code/section/'index.html'
+            if section.startswith('guides/') and (code, handbook) not in b.by_key:
+                continue
+            expected = []
+            for chosen in LANGS:
+                if section.startswith('guides/'):
+                    record = b.get(chosen, handbook)
+                    expected.append((record['lang'], record['path']))
+                else:
+                    target = '/' if chosen == 'en' and not section else f'/{chosen}/{section}'
+                    expected.append((chosen, target))
+            if pages[page_path].language_links != expected:
+                errors.append(f'Language menu loses its destination: /{code}/{section}')
     # Markdown input never becomes executable HTML or JavaScript links.
     if '<script>' in inline('<script>alert(1)</script>'):errors.append('Raw HTML not escaped')
     try:inline('[bad](javascript:alert)');errors.append('Unsafe link accepted')
