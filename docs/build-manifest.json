@@ -1,8 +1,8 @@
 {
   "date": "2026-11-28",
-  "articles": 195,
-  "unique_articles": 66,
-  "routes": 950,
+  "articles": 737,
+  "unique_articles": 67,
+  "routes": 1060,
   "languages": [
     "en",
     "zh",
@@ -18,6 +18,102 @@
   ],
   "source_files": [
     {
+      "file": "content/ar/event/day-party.md",
+      "path": "/ar/guides/event/day-party/",
+      "lang": "ar",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/downtown-block-party.md",
+      "path": "/ar/guides/event/downtown-block-party/",
+      "lang": "ar",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/friday-night-concert-series.md",
+      "path": "/ar/guides/event/friday-night-concert-series/",
+      "lang": "ar",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-arts-festival.md",
+      "path": "/ar/guides/event/iowa-arts-festival/",
+      "lang": "ar",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-city-book-festival.md",
+      "path": "/ar/guides/event/iowa-city-book-festival/",
+      "lang": "ar",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-city-farmers-market.md",
+      "path": "/ar/guides/event/iowa-city-farmers-market/",
+      "lang": "ar",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-city-holiday-markets.md",
+      "path": "/ar/guides/event/iowa-city-holiday-markets/",
+      "lang": "ar",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-city-jazz-festival.md",
+      "path": "/ar/guides/event/iowa-city-jazz-festival/",
+      "lang": "ar",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/event/iowa-city-pride.md",
+      "path": "/ar/guides/event/iowa-city-pride/",
+      "lang": "ar",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/handbook/fall-2026.md",
+      "path": "/ar/guides/handbook/fall-2026/",
+      "lang": "ar",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/journal/apartments-search.md",
+      "path": "/ar/guides/journal/apartments-search/",
+      "lang": "ar",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/journal/zillow-search.md",
+      "path": "/ar/guides/journal/zillow-search/",
+      "lang": "ar",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/ar/note/trip-amana.md",
       "path": "/ar/guides/note/trip-amana/",
       "lang": "ar",
@@ -32,6 +128,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/ar/note/trip-davenport.md",
+      "path": "/ar/guides/note/trip-davenport/",
+      "lang": "ar",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/ar/note/trip-des-moines.md",
@@ -74,6 +178,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/ar/place/bread-garden.md",
+      "path": "/ar/guides/place/bread-garden/",
+      "lang": "ar",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/i-love-fufu.md",
+      "path": "/ar/guides/place/i-love-fufu/",
+      "lang": "ar",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/iowa-pho.md",
+      "path": "/ar/guides/place/iowa-pho/",
+      "lang": "ar",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/kandaka.md",
+      "path": "/ar/guides/place/kandaka/",
+      "lang": "ar",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/la-regia.md",
+      "path": "/ar/guides/place/la-regia/",
+      "lang": "ar",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/mesa503.md",
+      "path": "/ar/guides/place/mesa503/",
+      "lang": "ar",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/new-pioneer.md",
+      "path": "/ar/guides/place/new-pioneer/",
+      "lang": "ar",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/nodo.md",
+      "path": "/ar/guides/place/nodo/",
+      "lang": "ar",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/oasis.md",
+      "path": "/ar/guides/place/oasis/",
+      "lang": "ar",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/paradise-indian-market.md",
+      "path": "/ar/guides/place/paradise-indian-market/",
+      "lang": "ar",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/soseki.md",
+      "path": "/ar/guides/place/soseki/",
+      "lang": "ar",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/szechuan-house.md",
+      "path": "/ar/guides/place/szechuan-house/",
+      "lang": "ar",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/trader-joes.md",
+      "path": "/ar/guides/place/trader-joes/",
+      "lang": "ar",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/place/trumpet-blossom.md",
+      "path": "/ar/guides/place/trumpet-blossom/",
+      "lang": "ar",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/practical/aldi-shopping-notes.md",
+      "path": "/ar/guides/practical/aldi-shopping-notes/",
+      "lang": "ar",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/banking-notes.md",
+      "path": "/ar/guides/practical/banking-notes/",
+      "lang": "ar",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/bike-ebike-scooter-notes.md",
+      "path": "/ar/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "ar",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/bike-library-notes.md",
+      "path": "/ar/guides/practical/bike-library-notes/",
+      "lang": "ar",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/campus-parking-lots.md",
+      "path": "/ar/guides/practical/campus-parking-lots/",
+      "lang": "ar",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/campus-sports.md",
+      "path": "/ar/guides/practical/campus-sports/",
+      "lang": "ar",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/classes-and-peer-mentors.md",
+      "path": "/ar/guides/practical/classes-and-peer-mentors/",
+      "lang": "ar",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/practical/costco-shopping-gas-notes.md",
+      "path": "/ar/guides/practical/costco-shopping-gas-notes/",
+      "lang": "ar",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/counseling-support.md",
+      "path": "/ar/guides/practical/counseling-support/",
+      "lang": "ar",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/health-insurance.md",
+      "path": "/ar/guides/practical/health-insurance/",
+      "lang": "ar",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/health-records-and-coverage.md",
+      "path": "/ar/guides/practical/health-records-and-coverage/",
+      "lang": "ar",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/practical/housing-before-signing.md",
+      "path": "/ar/guides/practical/housing-before-signing/",
+      "lang": "ar",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/practical/library-resources.md",
+      "path": "/ar/guides/practical/library-resources/",
+      "lang": "ar",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/movie-nights.md",
+      "path": "/ar/guides/practical/movie-nights/",
+      "lang": "ar",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/night-rides-and-alerts.md",
+      "path": "/ar/guides/practical/night-rides-and-alerts/",
+      "lang": "ar",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/practical/outdoor-active.md",
+      "path": "/ar/guides/practical/outdoor-active/",
+      "lang": "ar",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/parking-permit-notes.md",
+      "path": "/ar/guides/practical/parking-permit-notes/",
+      "lang": "ar",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/student-support.md",
+      "path": "/ar/guides/practical/student-support/",
+      "lang": "ar",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/study-spaces.md",
+      "path": "/ar/guides/practical/study-spaces/",
+      "lang": "ar",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/theatre-live-shows.md",
+      "path": "/ar/guides/practical/theatre-live-shows/",
+      "lang": "ar",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/using-healthcare.md",
+      "path": "/ar/guides/practical/using-healthcare/",
+      "lang": "ar",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/utilities-notes.md",
+      "path": "/ar/guides/practical/utilities-notes/",
+      "lang": "ar",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/practical/wells-fargo-notes.md",
+      "path": "/ar/guides/practical/wells-fargo-notes/",
+      "lang": "ar",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/resource/anki-notes.md",
+      "path": "/ar/guides/resource/anki-notes/",
+      "lang": "ar",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/resource/budget-bytes-notes.md",
+      "path": "/ar/guides/resource/budget-bytes-notes/",
+      "lang": "ar",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/resource/zotero-notes.md",
+      "path": "/ar/guides/resource/zotero-notes/",
+      "lang": "ar",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/ride/cedar-rapids-daytrip.md",
+      "path": "/ar/guides/ride/cedar-rapids-daytrip/",
+      "lang": "ar",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/ride/cid-arrival.md",
+      "path": "/ar/guides/ride/cid-arrival/",
+      "lang": "ar",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/ride/coralville-fares.md",
+      "path": "/ar/guides/ride/coralville-fares/",
+      "lang": "ar",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/ride/downtown-to-irl.md",
+      "path": "/ar/guides/ride/downtown-to-irl/",
+      "lang": "ar",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/ride/first-city-bus.md",
+      "path": "/ar/guides/ride/first-city-bus/",
+      "lang": "ar",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/ride/mall-return.md",
+      "path": "/ar/guides/ride/mall-return/",
+      "lang": "ar",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ar/ride/sunday-plan.md",
+      "path": "/ar/guides/ride/sunday-plan/",
+      "lang": "ar",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/day-party.md",
+      "path": "/bn/guides/event/day-party/",
+      "lang": "bn",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/downtown-block-party.md",
+      "path": "/bn/guides/event/downtown-block-party/",
+      "lang": "bn",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/friday-night-concert-series.md",
+      "path": "/bn/guides/event/friday-night-concert-series/",
+      "lang": "bn",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-arts-festival.md",
+      "path": "/bn/guides/event/iowa-arts-festival/",
+      "lang": "bn",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-city-book-festival.md",
+      "path": "/bn/guides/event/iowa-city-book-festival/",
+      "lang": "bn",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-city-farmers-market.md",
+      "path": "/bn/guides/event/iowa-city-farmers-market/",
+      "lang": "bn",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-city-holiday-markets.md",
+      "path": "/bn/guides/event/iowa-city-holiday-markets/",
+      "lang": "bn",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-city-jazz-festival.md",
+      "path": "/bn/guides/event/iowa-city-jazz-festival/",
+      "lang": "bn",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/event/iowa-city-pride.md",
+      "path": "/bn/guides/event/iowa-city-pride/",
+      "lang": "bn",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/handbook/fall-2026.md",
+      "path": "/bn/guides/handbook/fall-2026/",
+      "lang": "bn",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/journal/apartments-search.md",
+      "path": "/bn/guides/journal/apartments-search/",
+      "lang": "bn",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/journal/zillow-search.md",
+      "path": "/bn/guides/journal/zillow-search/",
+      "lang": "bn",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/bn/note/trip-amana.md",
       "path": "/bn/guides/note/trip-amana/",
       "lang": "bn",
@@ -88,6 +664,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/bn/note/trip-davenport.md",
+      "path": "/bn/guides/note/trip-davenport/",
+      "lang": "bn",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/bn/note/trip-des-moines.md",
@@ -128,6 +712,382 @@
       "key": "note/winter-clothing",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/bn/place/bread-garden.md",
+      "path": "/bn/guides/place/bread-garden/",
+      "lang": "bn",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/i-love-fufu.md",
+      "path": "/bn/guides/place/i-love-fufu/",
+      "lang": "bn",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/iowa-pho.md",
+      "path": "/bn/guides/place/iowa-pho/",
+      "lang": "bn",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/kandaka.md",
+      "path": "/bn/guides/place/kandaka/",
+      "lang": "bn",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/la-regia.md",
+      "path": "/bn/guides/place/la-regia/",
+      "lang": "bn",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/mesa503.md",
+      "path": "/bn/guides/place/mesa503/",
+      "lang": "bn",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/new-pioneer.md",
+      "path": "/bn/guides/place/new-pioneer/",
+      "lang": "bn",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/nodo.md",
+      "path": "/bn/guides/place/nodo/",
+      "lang": "bn",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/oasis.md",
+      "path": "/bn/guides/place/oasis/",
+      "lang": "bn",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/paradise-indian-market.md",
+      "path": "/bn/guides/place/paradise-indian-market/",
+      "lang": "bn",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/soseki.md",
+      "path": "/bn/guides/place/soseki/",
+      "lang": "bn",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/szechuan-house.md",
+      "path": "/bn/guides/place/szechuan-house/",
+      "lang": "bn",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/trader-joes.md",
+      "path": "/bn/guides/place/trader-joes/",
+      "lang": "bn",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/place/trumpet-blossom.md",
+      "path": "/bn/guides/place/trumpet-blossom/",
+      "lang": "bn",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/practical/aldi-shopping-notes.md",
+      "path": "/bn/guides/practical/aldi-shopping-notes/",
+      "lang": "bn",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/banking-notes.md",
+      "path": "/bn/guides/practical/banking-notes/",
+      "lang": "bn",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/bike-ebike-scooter-notes.md",
+      "path": "/bn/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "bn",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/bike-library-notes.md",
+      "path": "/bn/guides/practical/bike-library-notes/",
+      "lang": "bn",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/campus-parking-lots.md",
+      "path": "/bn/guides/practical/campus-parking-lots/",
+      "lang": "bn",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/campus-sports.md",
+      "path": "/bn/guides/practical/campus-sports/",
+      "lang": "bn",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/classes-and-peer-mentors.md",
+      "path": "/bn/guides/practical/classes-and-peer-mentors/",
+      "lang": "bn",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/practical/costco-shopping-gas-notes.md",
+      "path": "/bn/guides/practical/costco-shopping-gas-notes/",
+      "lang": "bn",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/counseling-support.md",
+      "path": "/bn/guides/practical/counseling-support/",
+      "lang": "bn",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/health-insurance.md",
+      "path": "/bn/guides/practical/health-insurance/",
+      "lang": "bn",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/health-records-and-coverage.md",
+      "path": "/bn/guides/practical/health-records-and-coverage/",
+      "lang": "bn",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/practical/housing-before-signing.md",
+      "path": "/bn/guides/practical/housing-before-signing/",
+      "lang": "bn",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/practical/library-resources.md",
+      "path": "/bn/guides/practical/library-resources/",
+      "lang": "bn",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/movie-nights.md",
+      "path": "/bn/guides/practical/movie-nights/",
+      "lang": "bn",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/night-rides-and-alerts.md",
+      "path": "/bn/guides/practical/night-rides-and-alerts/",
+      "lang": "bn",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/practical/outdoor-active.md",
+      "path": "/bn/guides/practical/outdoor-active/",
+      "lang": "bn",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/parking-permit-notes.md",
+      "path": "/bn/guides/practical/parking-permit-notes/",
+      "lang": "bn",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/student-support.md",
+      "path": "/bn/guides/practical/student-support/",
+      "lang": "bn",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/study-spaces.md",
+      "path": "/bn/guides/practical/study-spaces/",
+      "lang": "bn",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/theatre-live-shows.md",
+      "path": "/bn/guides/practical/theatre-live-shows/",
+      "lang": "bn",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/using-healthcare.md",
+      "path": "/bn/guides/practical/using-healthcare/",
+      "lang": "bn",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/utilities-notes.md",
+      "path": "/bn/guides/practical/utilities-notes/",
+      "lang": "bn",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/practical/wells-fargo-notes.md",
+      "path": "/bn/guides/practical/wells-fargo-notes/",
+      "lang": "bn",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/resource/anki-notes.md",
+      "path": "/bn/guides/resource/anki-notes/",
+      "lang": "bn",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/resource/budget-bytes-notes.md",
+      "path": "/bn/guides/resource/budget-bytes-notes/",
+      "lang": "bn",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/resource/zotero-notes.md",
+      "path": "/bn/guides/resource/zotero-notes/",
+      "lang": "bn",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/bn/ride/cedar-rapids-daytrip.md",
+      "path": "/bn/guides/ride/cedar-rapids-daytrip/",
+      "lang": "bn",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/ride/cid-arrival.md",
+      "path": "/bn/guides/ride/cid-arrival/",
+      "lang": "bn",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/ride/coralville-fares.md",
+      "path": "/bn/guides/ride/coralville-fares/",
+      "lang": "bn",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/ride/downtown-to-irl.md",
+      "path": "/bn/guides/ride/downtown-to-irl/",
+      "lang": "bn",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/ride/first-city-bus.md",
+      "path": "/bn/guides/ride/first-city-bus/",
+      "lang": "bn",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/ride/mall-return.md",
+      "path": "/bn/guides/ride/mall-return/",
+      "lang": "bn",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/bn/ride/sunday-plan.md",
+      "path": "/bn/guides/ride/sunday-plan/",
+      "lang": "bn",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
     },
     {
       "file": "content/en/event/day-party.md",
@@ -240,6 +1200,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/en/note/trip-davenport.md",
+      "path": "/en/guides/note/trip-davenport/",
+      "lang": "en",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/en/note/trip-des-moines.md",
@@ -658,6 +1626,102 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/es/event/day-party.md",
+      "path": "/es/guides/event/day-party/",
+      "lang": "es",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/downtown-block-party.md",
+      "path": "/es/guides/event/downtown-block-party/",
+      "lang": "es",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/friday-night-concert-series.md",
+      "path": "/es/guides/event/friday-night-concert-series/",
+      "lang": "es",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-arts-festival.md",
+      "path": "/es/guides/event/iowa-arts-festival/",
+      "lang": "es",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-city-book-festival.md",
+      "path": "/es/guides/event/iowa-city-book-festival/",
+      "lang": "es",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-city-farmers-market.md",
+      "path": "/es/guides/event/iowa-city-farmers-market/",
+      "lang": "es",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-city-holiday-markets.md",
+      "path": "/es/guides/event/iowa-city-holiday-markets/",
+      "lang": "es",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-city-jazz-festival.md",
+      "path": "/es/guides/event/iowa-city-jazz-festival/",
+      "lang": "es",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/event/iowa-city-pride.md",
+      "path": "/es/guides/event/iowa-city-pride/",
+      "lang": "es",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/handbook/fall-2026.md",
+      "path": "/es/guides/handbook/fall-2026/",
+      "lang": "es",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/journal/apartments-search.md",
+      "path": "/es/guides/journal/apartments-search/",
+      "lang": "es",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/journal/zillow-search.md",
+      "path": "/es/guides/journal/zillow-search/",
+      "lang": "es",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/es/note/trip-amana.md",
       "path": "/es/guides/note/trip-amana/",
       "lang": "es",
@@ -672,6 +1736,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/es/note/trip-davenport.md",
+      "path": "/es/guides/note/trip-davenport/",
+      "lang": "es",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/es/note/trip-des-moines.md",
@@ -714,6 +1786,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/es/place/bread-garden.md",
+      "path": "/es/guides/place/bread-garden/",
+      "lang": "es",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/i-love-fufu.md",
+      "path": "/es/guides/place/i-love-fufu/",
+      "lang": "es",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/iowa-pho.md",
+      "path": "/es/guides/place/iowa-pho/",
+      "lang": "es",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/kandaka.md",
+      "path": "/es/guides/place/kandaka/",
+      "lang": "es",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/la-regia.md",
+      "path": "/es/guides/place/la-regia/",
+      "lang": "es",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/mesa503.md",
+      "path": "/es/guides/place/mesa503/",
+      "lang": "es",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/new-pioneer.md",
+      "path": "/es/guides/place/new-pioneer/",
+      "lang": "es",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/nodo.md",
+      "path": "/es/guides/place/nodo/",
+      "lang": "es",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/oasis.md",
+      "path": "/es/guides/place/oasis/",
+      "lang": "es",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/paradise-indian-market.md",
+      "path": "/es/guides/place/paradise-indian-market/",
+      "lang": "es",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/soseki.md",
+      "path": "/es/guides/place/soseki/",
+      "lang": "es",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/szechuan-house.md",
+      "path": "/es/guides/place/szechuan-house/",
+      "lang": "es",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/trader-joes.md",
+      "path": "/es/guides/place/trader-joes/",
+      "lang": "es",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/place/trumpet-blossom.md",
+      "path": "/es/guides/place/trumpet-blossom/",
+      "lang": "es",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/practical/aldi-shopping-notes.md",
+      "path": "/es/guides/practical/aldi-shopping-notes/",
+      "lang": "es",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/banking-notes.md",
+      "path": "/es/guides/practical/banking-notes/",
+      "lang": "es",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/bike-ebike-scooter-notes.md",
+      "path": "/es/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "es",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/bike-library-notes.md",
+      "path": "/es/guides/practical/bike-library-notes/",
+      "lang": "es",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/campus-parking-lots.md",
+      "path": "/es/guides/practical/campus-parking-lots/",
+      "lang": "es",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/campus-sports.md",
+      "path": "/es/guides/practical/campus-sports/",
+      "lang": "es",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/classes-and-peer-mentors.md",
+      "path": "/es/guides/practical/classes-and-peer-mentors/",
+      "lang": "es",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/practical/costco-shopping-gas-notes.md",
+      "path": "/es/guides/practical/costco-shopping-gas-notes/",
+      "lang": "es",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/counseling-support.md",
+      "path": "/es/guides/practical/counseling-support/",
+      "lang": "es",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/health-insurance.md",
+      "path": "/es/guides/practical/health-insurance/",
+      "lang": "es",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/health-records-and-coverage.md",
+      "path": "/es/guides/practical/health-records-and-coverage/",
+      "lang": "es",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/practical/housing-before-signing.md",
+      "path": "/es/guides/practical/housing-before-signing/",
+      "lang": "es",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/practical/library-resources.md",
+      "path": "/es/guides/practical/library-resources/",
+      "lang": "es",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/movie-nights.md",
+      "path": "/es/guides/practical/movie-nights/",
+      "lang": "es",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/night-rides-and-alerts.md",
+      "path": "/es/guides/practical/night-rides-and-alerts/",
+      "lang": "es",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/practical/outdoor-active.md",
+      "path": "/es/guides/practical/outdoor-active/",
+      "lang": "es",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/parking-permit-notes.md",
+      "path": "/es/guides/practical/parking-permit-notes/",
+      "lang": "es",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/student-support.md",
+      "path": "/es/guides/practical/student-support/",
+      "lang": "es",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/study-spaces.md",
+      "path": "/es/guides/practical/study-spaces/",
+      "lang": "es",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/theatre-live-shows.md",
+      "path": "/es/guides/practical/theatre-live-shows/",
+      "lang": "es",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/using-healthcare.md",
+      "path": "/es/guides/practical/using-healthcare/",
+      "lang": "es",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/utilities-notes.md",
+      "path": "/es/guides/practical/utilities-notes/",
+      "lang": "es",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/practical/wells-fargo-notes.md",
+      "path": "/es/guides/practical/wells-fargo-notes/",
+      "lang": "es",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/resource/anki-notes.md",
+      "path": "/es/guides/resource/anki-notes/",
+      "lang": "es",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/resource/budget-bytes-notes.md",
+      "path": "/es/guides/resource/budget-bytes-notes/",
+      "lang": "es",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/resource/zotero-notes.md",
+      "path": "/es/guides/resource/zotero-notes/",
+      "lang": "es",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/es/ride/cedar-rapids-daytrip.md",
+      "path": "/es/guides/ride/cedar-rapids-daytrip/",
+      "lang": "es",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/ride/cid-arrival.md",
+      "path": "/es/guides/ride/cid-arrival/",
+      "lang": "es",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/ride/coralville-fares.md",
+      "path": "/es/guides/ride/coralville-fares/",
+      "lang": "es",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/ride/downtown-to-irl.md",
+      "path": "/es/guides/ride/downtown-to-irl/",
+      "lang": "es",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/ride/first-city-bus.md",
+      "path": "/es/guides/ride/first-city-bus/",
+      "lang": "es",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/ride/mall-return.md",
+      "path": "/es/guides/ride/mall-return/",
+      "lang": "es",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/es/ride/sunday-plan.md",
+      "path": "/es/guides/ride/sunday-plan/",
+      "lang": "es",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/day-party.md",
+      "path": "/fr/guides/event/day-party/",
+      "lang": "fr",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/downtown-block-party.md",
+      "path": "/fr/guides/event/downtown-block-party/",
+      "lang": "fr",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/friday-night-concert-series.md",
+      "path": "/fr/guides/event/friday-night-concert-series/",
+      "lang": "fr",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-arts-festival.md",
+      "path": "/fr/guides/event/iowa-arts-festival/",
+      "lang": "fr",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-city-book-festival.md",
+      "path": "/fr/guides/event/iowa-city-book-festival/",
+      "lang": "fr",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-city-farmers-market.md",
+      "path": "/fr/guides/event/iowa-city-farmers-market/",
+      "lang": "fr",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-city-holiday-markets.md",
+      "path": "/fr/guides/event/iowa-city-holiday-markets/",
+      "lang": "fr",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-city-jazz-festival.md",
+      "path": "/fr/guides/event/iowa-city-jazz-festival/",
+      "lang": "fr",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/event/iowa-city-pride.md",
+      "path": "/fr/guides/event/iowa-city-pride/",
+      "lang": "fr",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/handbook/fall-2026.md",
+      "path": "/fr/guides/handbook/fall-2026/",
+      "lang": "fr",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/journal/apartments-search.md",
+      "path": "/fr/guides/journal/apartments-search/",
+      "lang": "fr",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/journal/zillow-search.md",
+      "path": "/fr/guides/journal/zillow-search/",
+      "lang": "fr",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/fr/note/trip-amana.md",
       "path": "/fr/guides/note/trip-amana/",
       "lang": "fr",
@@ -728,6 +2272,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/fr/note/trip-davenport.md",
+      "path": "/fr/guides/note/trip-davenport/",
+      "lang": "fr",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/fr/note/trip-des-moines.md",
@@ -770,6 +2322,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/fr/place/bread-garden.md",
+      "path": "/fr/guides/place/bread-garden/",
+      "lang": "fr",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/i-love-fufu.md",
+      "path": "/fr/guides/place/i-love-fufu/",
+      "lang": "fr",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/iowa-pho.md",
+      "path": "/fr/guides/place/iowa-pho/",
+      "lang": "fr",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/kandaka.md",
+      "path": "/fr/guides/place/kandaka/",
+      "lang": "fr",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/la-regia.md",
+      "path": "/fr/guides/place/la-regia/",
+      "lang": "fr",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/mesa503.md",
+      "path": "/fr/guides/place/mesa503/",
+      "lang": "fr",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/new-pioneer.md",
+      "path": "/fr/guides/place/new-pioneer/",
+      "lang": "fr",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/nodo.md",
+      "path": "/fr/guides/place/nodo/",
+      "lang": "fr",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/oasis.md",
+      "path": "/fr/guides/place/oasis/",
+      "lang": "fr",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/paradise-indian-market.md",
+      "path": "/fr/guides/place/paradise-indian-market/",
+      "lang": "fr",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/soseki.md",
+      "path": "/fr/guides/place/soseki/",
+      "lang": "fr",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/szechuan-house.md",
+      "path": "/fr/guides/place/szechuan-house/",
+      "lang": "fr",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/trader-joes.md",
+      "path": "/fr/guides/place/trader-joes/",
+      "lang": "fr",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/place/trumpet-blossom.md",
+      "path": "/fr/guides/place/trumpet-blossom/",
+      "lang": "fr",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/practical/aldi-shopping-notes.md",
+      "path": "/fr/guides/practical/aldi-shopping-notes/",
+      "lang": "fr",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/banking-notes.md",
+      "path": "/fr/guides/practical/banking-notes/",
+      "lang": "fr",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/bike-ebike-scooter-notes.md",
+      "path": "/fr/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "fr",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/bike-library-notes.md",
+      "path": "/fr/guides/practical/bike-library-notes/",
+      "lang": "fr",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/campus-parking-lots.md",
+      "path": "/fr/guides/practical/campus-parking-lots/",
+      "lang": "fr",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/campus-sports.md",
+      "path": "/fr/guides/practical/campus-sports/",
+      "lang": "fr",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/classes-and-peer-mentors.md",
+      "path": "/fr/guides/practical/classes-and-peer-mentors/",
+      "lang": "fr",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/practical/costco-shopping-gas-notes.md",
+      "path": "/fr/guides/practical/costco-shopping-gas-notes/",
+      "lang": "fr",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/counseling-support.md",
+      "path": "/fr/guides/practical/counseling-support/",
+      "lang": "fr",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/health-insurance.md",
+      "path": "/fr/guides/practical/health-insurance/",
+      "lang": "fr",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/health-records-and-coverage.md",
+      "path": "/fr/guides/practical/health-records-and-coverage/",
+      "lang": "fr",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/practical/housing-before-signing.md",
+      "path": "/fr/guides/practical/housing-before-signing/",
+      "lang": "fr",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/practical/library-resources.md",
+      "path": "/fr/guides/practical/library-resources/",
+      "lang": "fr",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/movie-nights.md",
+      "path": "/fr/guides/practical/movie-nights/",
+      "lang": "fr",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/night-rides-and-alerts.md",
+      "path": "/fr/guides/practical/night-rides-and-alerts/",
+      "lang": "fr",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/practical/outdoor-active.md",
+      "path": "/fr/guides/practical/outdoor-active/",
+      "lang": "fr",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/parking-permit-notes.md",
+      "path": "/fr/guides/practical/parking-permit-notes/",
+      "lang": "fr",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/student-support.md",
+      "path": "/fr/guides/practical/student-support/",
+      "lang": "fr",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/study-spaces.md",
+      "path": "/fr/guides/practical/study-spaces/",
+      "lang": "fr",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/theatre-live-shows.md",
+      "path": "/fr/guides/practical/theatre-live-shows/",
+      "lang": "fr",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/using-healthcare.md",
+      "path": "/fr/guides/practical/using-healthcare/",
+      "lang": "fr",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/utilities-notes.md",
+      "path": "/fr/guides/practical/utilities-notes/",
+      "lang": "fr",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/practical/wells-fargo-notes.md",
+      "path": "/fr/guides/practical/wells-fargo-notes/",
+      "lang": "fr",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/resource/anki-notes.md",
+      "path": "/fr/guides/resource/anki-notes/",
+      "lang": "fr",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/resource/budget-bytes-notes.md",
+      "path": "/fr/guides/resource/budget-bytes-notes/",
+      "lang": "fr",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/resource/zotero-notes.md",
+      "path": "/fr/guides/resource/zotero-notes/",
+      "lang": "fr",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/ride/cedar-rapids-daytrip.md",
+      "path": "/fr/guides/ride/cedar-rapids-daytrip/",
+      "lang": "fr",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/ride/cid-arrival.md",
+      "path": "/fr/guides/ride/cid-arrival/",
+      "lang": "fr",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/ride/coralville-fares.md",
+      "path": "/fr/guides/ride/coralville-fares/",
+      "lang": "fr",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/ride/downtown-to-irl.md",
+      "path": "/fr/guides/ride/downtown-to-irl/",
+      "lang": "fr",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/ride/first-city-bus.md",
+      "path": "/fr/guides/ride/first-city-bus/",
+      "lang": "fr",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/ride/mall-return.md",
+      "path": "/fr/guides/ride/mall-return/",
+      "lang": "fr",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/fr/ride/sunday-plan.md",
+      "path": "/fr/guides/ride/sunday-plan/",
+      "lang": "fr",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/day-party.md",
+      "path": "/hi/guides/event/day-party/",
+      "lang": "hi",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/downtown-block-party.md",
+      "path": "/hi/guides/event/downtown-block-party/",
+      "lang": "hi",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/friday-night-concert-series.md",
+      "path": "/hi/guides/event/friday-night-concert-series/",
+      "lang": "hi",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-arts-festival.md",
+      "path": "/hi/guides/event/iowa-arts-festival/",
+      "lang": "hi",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-city-book-festival.md",
+      "path": "/hi/guides/event/iowa-city-book-festival/",
+      "lang": "hi",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-city-farmers-market.md",
+      "path": "/hi/guides/event/iowa-city-farmers-market/",
+      "lang": "hi",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-city-holiday-markets.md",
+      "path": "/hi/guides/event/iowa-city-holiday-markets/",
+      "lang": "hi",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-city-jazz-festival.md",
+      "path": "/hi/guides/event/iowa-city-jazz-festival/",
+      "lang": "hi",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/event/iowa-city-pride.md",
+      "path": "/hi/guides/event/iowa-city-pride/",
+      "lang": "hi",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/handbook/fall-2026.md",
+      "path": "/hi/guides/handbook/fall-2026/",
+      "lang": "hi",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/journal/apartments-search.md",
+      "path": "/hi/guides/journal/apartments-search/",
+      "lang": "hi",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/journal/zillow-search.md",
+      "path": "/hi/guides/journal/zillow-search/",
+      "lang": "hi",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/hi/note/trip-amana.md",
       "path": "/hi/guides/note/trip-amana/",
       "lang": "hi",
@@ -784,6 +2808,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/hi/note/trip-davenport.md",
+      "path": "/hi/guides/note/trip-davenport/",
+      "lang": "hi",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/hi/note/trip-des-moines.md",
@@ -826,6 +2858,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/hi/place/bread-garden.md",
+      "path": "/hi/guides/place/bread-garden/",
+      "lang": "hi",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/i-love-fufu.md",
+      "path": "/hi/guides/place/i-love-fufu/",
+      "lang": "hi",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/iowa-pho.md",
+      "path": "/hi/guides/place/iowa-pho/",
+      "lang": "hi",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/kandaka.md",
+      "path": "/hi/guides/place/kandaka/",
+      "lang": "hi",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/la-regia.md",
+      "path": "/hi/guides/place/la-regia/",
+      "lang": "hi",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/mesa503.md",
+      "path": "/hi/guides/place/mesa503/",
+      "lang": "hi",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/new-pioneer.md",
+      "path": "/hi/guides/place/new-pioneer/",
+      "lang": "hi",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/nodo.md",
+      "path": "/hi/guides/place/nodo/",
+      "lang": "hi",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/oasis.md",
+      "path": "/hi/guides/place/oasis/",
+      "lang": "hi",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/paradise-indian-market.md",
+      "path": "/hi/guides/place/paradise-indian-market/",
+      "lang": "hi",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/soseki.md",
+      "path": "/hi/guides/place/soseki/",
+      "lang": "hi",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/szechuan-house.md",
+      "path": "/hi/guides/place/szechuan-house/",
+      "lang": "hi",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/trader-joes.md",
+      "path": "/hi/guides/place/trader-joes/",
+      "lang": "hi",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/place/trumpet-blossom.md",
+      "path": "/hi/guides/place/trumpet-blossom/",
+      "lang": "hi",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/practical/aldi-shopping-notes.md",
+      "path": "/hi/guides/practical/aldi-shopping-notes/",
+      "lang": "hi",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/banking-notes.md",
+      "path": "/hi/guides/practical/banking-notes/",
+      "lang": "hi",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/bike-ebike-scooter-notes.md",
+      "path": "/hi/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "hi",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/bike-library-notes.md",
+      "path": "/hi/guides/practical/bike-library-notes/",
+      "lang": "hi",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/campus-parking-lots.md",
+      "path": "/hi/guides/practical/campus-parking-lots/",
+      "lang": "hi",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/campus-sports.md",
+      "path": "/hi/guides/practical/campus-sports/",
+      "lang": "hi",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/classes-and-peer-mentors.md",
+      "path": "/hi/guides/practical/classes-and-peer-mentors/",
+      "lang": "hi",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/practical/costco-shopping-gas-notes.md",
+      "path": "/hi/guides/practical/costco-shopping-gas-notes/",
+      "lang": "hi",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/counseling-support.md",
+      "path": "/hi/guides/practical/counseling-support/",
+      "lang": "hi",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/health-insurance.md",
+      "path": "/hi/guides/practical/health-insurance/",
+      "lang": "hi",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/health-records-and-coverage.md",
+      "path": "/hi/guides/practical/health-records-and-coverage/",
+      "lang": "hi",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/practical/housing-before-signing.md",
+      "path": "/hi/guides/practical/housing-before-signing/",
+      "lang": "hi",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/practical/library-resources.md",
+      "path": "/hi/guides/practical/library-resources/",
+      "lang": "hi",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/movie-nights.md",
+      "path": "/hi/guides/practical/movie-nights/",
+      "lang": "hi",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/night-rides-and-alerts.md",
+      "path": "/hi/guides/practical/night-rides-and-alerts/",
+      "lang": "hi",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/practical/outdoor-active.md",
+      "path": "/hi/guides/practical/outdoor-active/",
+      "lang": "hi",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/parking-permit-notes.md",
+      "path": "/hi/guides/practical/parking-permit-notes/",
+      "lang": "hi",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/student-support.md",
+      "path": "/hi/guides/practical/student-support/",
+      "lang": "hi",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/study-spaces.md",
+      "path": "/hi/guides/practical/study-spaces/",
+      "lang": "hi",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/theatre-live-shows.md",
+      "path": "/hi/guides/practical/theatre-live-shows/",
+      "lang": "hi",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/using-healthcare.md",
+      "path": "/hi/guides/practical/using-healthcare/",
+      "lang": "hi",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/utilities-notes.md",
+      "path": "/hi/guides/practical/utilities-notes/",
+      "lang": "hi",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/practical/wells-fargo-notes.md",
+      "path": "/hi/guides/practical/wells-fargo-notes/",
+      "lang": "hi",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/resource/anki-notes.md",
+      "path": "/hi/guides/resource/anki-notes/",
+      "lang": "hi",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/resource/budget-bytes-notes.md",
+      "path": "/hi/guides/resource/budget-bytes-notes/",
+      "lang": "hi",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/resource/zotero-notes.md",
+      "path": "/hi/guides/resource/zotero-notes/",
+      "lang": "hi",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/hi/ride/cedar-rapids-daytrip.md",
+      "path": "/hi/guides/ride/cedar-rapids-daytrip/",
+      "lang": "hi",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/ride/cid-arrival.md",
+      "path": "/hi/guides/ride/cid-arrival/",
+      "lang": "hi",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/ride/coralville-fares.md",
+      "path": "/hi/guides/ride/coralville-fares/",
+      "lang": "hi",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/ride/downtown-to-irl.md",
+      "path": "/hi/guides/ride/downtown-to-irl/",
+      "lang": "hi",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/ride/first-city-bus.md",
+      "path": "/hi/guides/ride/first-city-bus/",
+      "lang": "hi",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/ride/mall-return.md",
+      "path": "/hi/guides/ride/mall-return/",
+      "lang": "hi",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/hi/ride/sunday-plan.md",
+      "path": "/hi/guides/ride/sunday-plan/",
+      "lang": "hi",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/day-party.md",
+      "path": "/ko/guides/event/day-party/",
+      "lang": "ko",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/downtown-block-party.md",
+      "path": "/ko/guides/event/downtown-block-party/",
+      "lang": "ko",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/friday-night-concert-series.md",
+      "path": "/ko/guides/event/friday-night-concert-series/",
+      "lang": "ko",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-arts-festival.md",
+      "path": "/ko/guides/event/iowa-arts-festival/",
+      "lang": "ko",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-city-book-festival.md",
+      "path": "/ko/guides/event/iowa-city-book-festival/",
+      "lang": "ko",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-city-farmers-market.md",
+      "path": "/ko/guides/event/iowa-city-farmers-market/",
+      "lang": "ko",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-city-holiday-markets.md",
+      "path": "/ko/guides/event/iowa-city-holiday-markets/",
+      "lang": "ko",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-city-jazz-festival.md",
+      "path": "/ko/guides/event/iowa-city-jazz-festival/",
+      "lang": "ko",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/event/iowa-city-pride.md",
+      "path": "/ko/guides/event/iowa-city-pride/",
+      "lang": "ko",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/handbook/fall-2026.md",
+      "path": "/ko/guides/handbook/fall-2026/",
+      "lang": "ko",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/journal/apartments-search.md",
+      "path": "/ko/guides/journal/apartments-search/",
+      "lang": "ko",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/journal/zillow-search.md",
+      "path": "/ko/guides/journal/zillow-search/",
+      "lang": "ko",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/ko/note/trip-amana.md",
       "path": "/ko/guides/note/trip-amana/",
       "lang": "ko",
@@ -840,6 +3344,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/ko/note/trip-davenport.md",
+      "path": "/ko/guides/note/trip-davenport/",
+      "lang": "ko",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/ko/note/trip-des-moines.md",
@@ -882,6 +3394,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/ko/place/bread-garden.md",
+      "path": "/ko/guides/place/bread-garden/",
+      "lang": "ko",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/i-love-fufu.md",
+      "path": "/ko/guides/place/i-love-fufu/",
+      "lang": "ko",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/iowa-pho.md",
+      "path": "/ko/guides/place/iowa-pho/",
+      "lang": "ko",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/kandaka.md",
+      "path": "/ko/guides/place/kandaka/",
+      "lang": "ko",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/la-regia.md",
+      "path": "/ko/guides/place/la-regia/",
+      "lang": "ko",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/mesa503.md",
+      "path": "/ko/guides/place/mesa503/",
+      "lang": "ko",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/new-pioneer.md",
+      "path": "/ko/guides/place/new-pioneer/",
+      "lang": "ko",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/nodo.md",
+      "path": "/ko/guides/place/nodo/",
+      "lang": "ko",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/oasis.md",
+      "path": "/ko/guides/place/oasis/",
+      "lang": "ko",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/paradise-indian-market.md",
+      "path": "/ko/guides/place/paradise-indian-market/",
+      "lang": "ko",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/soseki.md",
+      "path": "/ko/guides/place/soseki/",
+      "lang": "ko",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/szechuan-house.md",
+      "path": "/ko/guides/place/szechuan-house/",
+      "lang": "ko",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/trader-joes.md",
+      "path": "/ko/guides/place/trader-joes/",
+      "lang": "ko",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/place/trumpet-blossom.md",
+      "path": "/ko/guides/place/trumpet-blossom/",
+      "lang": "ko",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/practical/aldi-shopping-notes.md",
+      "path": "/ko/guides/practical/aldi-shopping-notes/",
+      "lang": "ko",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/banking-notes.md",
+      "path": "/ko/guides/practical/banking-notes/",
+      "lang": "ko",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/bike-ebike-scooter-notes.md",
+      "path": "/ko/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "ko",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/bike-library-notes.md",
+      "path": "/ko/guides/practical/bike-library-notes/",
+      "lang": "ko",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/campus-parking-lots.md",
+      "path": "/ko/guides/practical/campus-parking-lots/",
+      "lang": "ko",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/campus-sports.md",
+      "path": "/ko/guides/practical/campus-sports/",
+      "lang": "ko",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/classes-and-peer-mentors.md",
+      "path": "/ko/guides/practical/classes-and-peer-mentors/",
+      "lang": "ko",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/practical/costco-shopping-gas-notes.md",
+      "path": "/ko/guides/practical/costco-shopping-gas-notes/",
+      "lang": "ko",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/counseling-support.md",
+      "path": "/ko/guides/practical/counseling-support/",
+      "lang": "ko",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/health-insurance.md",
+      "path": "/ko/guides/practical/health-insurance/",
+      "lang": "ko",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/health-records-and-coverage.md",
+      "path": "/ko/guides/practical/health-records-and-coverage/",
+      "lang": "ko",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/practical/housing-before-signing.md",
+      "path": "/ko/guides/practical/housing-before-signing/",
+      "lang": "ko",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/practical/library-resources.md",
+      "path": "/ko/guides/practical/library-resources/",
+      "lang": "ko",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/movie-nights.md",
+      "path": "/ko/guides/practical/movie-nights/",
+      "lang": "ko",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/night-rides-and-alerts.md",
+      "path": "/ko/guides/practical/night-rides-and-alerts/",
+      "lang": "ko",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/practical/outdoor-active.md",
+      "path": "/ko/guides/practical/outdoor-active/",
+      "lang": "ko",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/parking-permit-notes.md",
+      "path": "/ko/guides/practical/parking-permit-notes/",
+      "lang": "ko",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/student-support.md",
+      "path": "/ko/guides/practical/student-support/",
+      "lang": "ko",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/study-spaces.md",
+      "path": "/ko/guides/practical/study-spaces/",
+      "lang": "ko",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/theatre-live-shows.md",
+      "path": "/ko/guides/practical/theatre-live-shows/",
+      "lang": "ko",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/using-healthcare.md",
+      "path": "/ko/guides/practical/using-healthcare/",
+      "lang": "ko",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/utilities-notes.md",
+      "path": "/ko/guides/practical/utilities-notes/",
+      "lang": "ko",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/practical/wells-fargo-notes.md",
+      "path": "/ko/guides/practical/wells-fargo-notes/",
+      "lang": "ko",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/resource/anki-notes.md",
+      "path": "/ko/guides/resource/anki-notes/",
+      "lang": "ko",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/resource/budget-bytes-notes.md",
+      "path": "/ko/guides/resource/budget-bytes-notes/",
+      "lang": "ko",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/resource/zotero-notes.md",
+      "path": "/ko/guides/resource/zotero-notes/",
+      "lang": "ko",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/ride/cedar-rapids-daytrip.md",
+      "path": "/ko/guides/ride/cedar-rapids-daytrip/",
+      "lang": "ko",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/ride/cid-arrival.md",
+      "path": "/ko/guides/ride/cid-arrival/",
+      "lang": "ko",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/ride/coralville-fares.md",
+      "path": "/ko/guides/ride/coralville-fares/",
+      "lang": "ko",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/ride/downtown-to-irl.md",
+      "path": "/ko/guides/ride/downtown-to-irl/",
+      "lang": "ko",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/ride/first-city-bus.md",
+      "path": "/ko/guides/ride/first-city-bus/",
+      "lang": "ko",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/ride/mall-return.md",
+      "path": "/ko/guides/ride/mall-return/",
+      "lang": "ko",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/ko/ride/sunday-plan.md",
+      "path": "/ko/guides/ride/sunday-plan/",
+      "lang": "ko",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/day-party.md",
+      "path": "/pt/guides/event/day-party/",
+      "lang": "pt",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/downtown-block-party.md",
+      "path": "/pt/guides/event/downtown-block-party/",
+      "lang": "pt",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/friday-night-concert-series.md",
+      "path": "/pt/guides/event/friday-night-concert-series/",
+      "lang": "pt",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-arts-festival.md",
+      "path": "/pt/guides/event/iowa-arts-festival/",
+      "lang": "pt",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-city-book-festival.md",
+      "path": "/pt/guides/event/iowa-city-book-festival/",
+      "lang": "pt",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-city-farmers-market.md",
+      "path": "/pt/guides/event/iowa-city-farmers-market/",
+      "lang": "pt",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-city-holiday-markets.md",
+      "path": "/pt/guides/event/iowa-city-holiday-markets/",
+      "lang": "pt",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-city-jazz-festival.md",
+      "path": "/pt/guides/event/iowa-city-jazz-festival/",
+      "lang": "pt",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/event/iowa-city-pride.md",
+      "path": "/pt/guides/event/iowa-city-pride/",
+      "lang": "pt",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/handbook/fall-2026.md",
+      "path": "/pt/guides/handbook/fall-2026/",
+      "lang": "pt",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/journal/apartments-search.md",
+      "path": "/pt/guides/journal/apartments-search/",
+      "lang": "pt",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/journal/zillow-search.md",
+      "path": "/pt/guides/journal/zillow-search/",
+      "lang": "pt",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/pt/note/trip-amana.md",
       "path": "/pt/guides/note/trip-amana/",
       "lang": "pt",
@@ -896,6 +3880,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/pt/note/trip-davenport.md",
+      "path": "/pt/guides/note/trip-davenport/",
+      "lang": "pt",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/pt/note/trip-des-moines.md",
@@ -938,6 +3930,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/pt/place/bread-garden.md",
+      "path": "/pt/guides/place/bread-garden/",
+      "lang": "pt",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/i-love-fufu.md",
+      "path": "/pt/guides/place/i-love-fufu/",
+      "lang": "pt",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/iowa-pho.md",
+      "path": "/pt/guides/place/iowa-pho/",
+      "lang": "pt",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/kandaka.md",
+      "path": "/pt/guides/place/kandaka/",
+      "lang": "pt",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/la-regia.md",
+      "path": "/pt/guides/place/la-regia/",
+      "lang": "pt",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/mesa503.md",
+      "path": "/pt/guides/place/mesa503/",
+      "lang": "pt",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/new-pioneer.md",
+      "path": "/pt/guides/place/new-pioneer/",
+      "lang": "pt",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/nodo.md",
+      "path": "/pt/guides/place/nodo/",
+      "lang": "pt",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/oasis.md",
+      "path": "/pt/guides/place/oasis/",
+      "lang": "pt",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/paradise-indian-market.md",
+      "path": "/pt/guides/place/paradise-indian-market/",
+      "lang": "pt",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/soseki.md",
+      "path": "/pt/guides/place/soseki/",
+      "lang": "pt",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/szechuan-house.md",
+      "path": "/pt/guides/place/szechuan-house/",
+      "lang": "pt",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/trader-joes.md",
+      "path": "/pt/guides/place/trader-joes/",
+      "lang": "pt",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/place/trumpet-blossom.md",
+      "path": "/pt/guides/place/trumpet-blossom/",
+      "lang": "pt",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/practical/aldi-shopping-notes.md",
+      "path": "/pt/guides/practical/aldi-shopping-notes/",
+      "lang": "pt",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/banking-notes.md",
+      "path": "/pt/guides/practical/banking-notes/",
+      "lang": "pt",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/bike-ebike-scooter-notes.md",
+      "path": "/pt/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "pt",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/bike-library-notes.md",
+      "path": "/pt/guides/practical/bike-library-notes/",
+      "lang": "pt",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/campus-parking-lots.md",
+      "path": "/pt/guides/practical/campus-parking-lots/",
+      "lang": "pt",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/campus-sports.md",
+      "path": "/pt/guides/practical/campus-sports/",
+      "lang": "pt",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/classes-and-peer-mentors.md",
+      "path": "/pt/guides/practical/classes-and-peer-mentors/",
+      "lang": "pt",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/practical/costco-shopping-gas-notes.md",
+      "path": "/pt/guides/practical/costco-shopping-gas-notes/",
+      "lang": "pt",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/counseling-support.md",
+      "path": "/pt/guides/practical/counseling-support/",
+      "lang": "pt",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/health-insurance.md",
+      "path": "/pt/guides/practical/health-insurance/",
+      "lang": "pt",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/health-records-and-coverage.md",
+      "path": "/pt/guides/practical/health-records-and-coverage/",
+      "lang": "pt",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/practical/housing-before-signing.md",
+      "path": "/pt/guides/practical/housing-before-signing/",
+      "lang": "pt",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/practical/library-resources.md",
+      "path": "/pt/guides/practical/library-resources/",
+      "lang": "pt",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/movie-nights.md",
+      "path": "/pt/guides/practical/movie-nights/",
+      "lang": "pt",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/night-rides-and-alerts.md",
+      "path": "/pt/guides/practical/night-rides-and-alerts/",
+      "lang": "pt",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/practical/outdoor-active.md",
+      "path": "/pt/guides/practical/outdoor-active/",
+      "lang": "pt",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/parking-permit-notes.md",
+      "path": "/pt/guides/practical/parking-permit-notes/",
+      "lang": "pt",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/student-support.md",
+      "path": "/pt/guides/practical/student-support/",
+      "lang": "pt",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/study-spaces.md",
+      "path": "/pt/guides/practical/study-spaces/",
+      "lang": "pt",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/theatre-live-shows.md",
+      "path": "/pt/guides/practical/theatre-live-shows/",
+      "lang": "pt",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/using-healthcare.md",
+      "path": "/pt/guides/practical/using-healthcare/",
+      "lang": "pt",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/utilities-notes.md",
+      "path": "/pt/guides/practical/utilities-notes/",
+      "lang": "pt",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/practical/wells-fargo-notes.md",
+      "path": "/pt/guides/practical/wells-fargo-notes/",
+      "lang": "pt",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/resource/anki-notes.md",
+      "path": "/pt/guides/resource/anki-notes/",
+      "lang": "pt",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/resource/budget-bytes-notes.md",
+      "path": "/pt/guides/resource/budget-bytes-notes/",
+      "lang": "pt",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/resource/zotero-notes.md",
+      "path": "/pt/guides/resource/zotero-notes/",
+      "lang": "pt",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/pt/ride/cedar-rapids-daytrip.md",
+      "path": "/pt/guides/ride/cedar-rapids-daytrip/",
+      "lang": "pt",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/ride/cid-arrival.md",
+      "path": "/pt/guides/ride/cid-arrival/",
+      "lang": "pt",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/ride/coralville-fares.md",
+      "path": "/pt/guides/ride/coralville-fares/",
+      "lang": "pt",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/ride/downtown-to-irl.md",
+      "path": "/pt/guides/ride/downtown-to-irl/",
+      "lang": "pt",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/ride/first-city-bus.md",
+      "path": "/pt/guides/ride/first-city-bus/",
+      "lang": "pt",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/ride/mall-return.md",
+      "path": "/pt/guides/ride/mall-return/",
+      "lang": "pt",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/pt/ride/sunday-plan.md",
+      "path": "/pt/guides/ride/sunday-plan/",
+      "lang": "pt",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/day-party.md",
+      "path": "/sw/guides/event/day-party/",
+      "lang": "sw",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/downtown-block-party.md",
+      "path": "/sw/guides/event/downtown-block-party/",
+      "lang": "sw",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/friday-night-concert-series.md",
+      "path": "/sw/guides/event/friday-night-concert-series/",
+      "lang": "sw",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-arts-festival.md",
+      "path": "/sw/guides/event/iowa-arts-festival/",
+      "lang": "sw",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-city-book-festival.md",
+      "path": "/sw/guides/event/iowa-city-book-festival/",
+      "lang": "sw",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-city-farmers-market.md",
+      "path": "/sw/guides/event/iowa-city-farmers-market/",
+      "lang": "sw",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-city-holiday-markets.md",
+      "path": "/sw/guides/event/iowa-city-holiday-markets/",
+      "lang": "sw",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-city-jazz-festival.md",
+      "path": "/sw/guides/event/iowa-city-jazz-festival/",
+      "lang": "sw",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/event/iowa-city-pride.md",
+      "path": "/sw/guides/event/iowa-city-pride/",
+      "lang": "sw",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/handbook/fall-2026.md",
+      "path": "/sw/guides/handbook/fall-2026/",
+      "lang": "sw",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/journal/apartments-search.md",
+      "path": "/sw/guides/journal/apartments-search/",
+      "lang": "sw",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/journal/zillow-search.md",
+      "path": "/sw/guides/journal/zillow-search/",
+      "lang": "sw",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/sw/note/trip-amana.md",
       "path": "/sw/guides/note/trip-amana/",
       "lang": "sw",
@@ -952,6 +4416,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/sw/note/trip-davenport.md",
+      "path": "/sw/guides/note/trip-davenport/",
+      "lang": "sw",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/sw/note/trip-des-moines.md",
@@ -994,6 +4466,478 @@
       "edited": "2026-10-08"
     },
     {
+      "file": "content/sw/place/bread-garden.md",
+      "path": "/sw/guides/place/bread-garden/",
+      "lang": "sw",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/i-love-fufu.md",
+      "path": "/sw/guides/place/i-love-fufu/",
+      "lang": "sw",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/iowa-pho.md",
+      "path": "/sw/guides/place/iowa-pho/",
+      "lang": "sw",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/kandaka.md",
+      "path": "/sw/guides/place/kandaka/",
+      "lang": "sw",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/la-regia.md",
+      "path": "/sw/guides/place/la-regia/",
+      "lang": "sw",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/mesa503.md",
+      "path": "/sw/guides/place/mesa503/",
+      "lang": "sw",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/new-pioneer.md",
+      "path": "/sw/guides/place/new-pioneer/",
+      "lang": "sw",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/nodo.md",
+      "path": "/sw/guides/place/nodo/",
+      "lang": "sw",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/oasis.md",
+      "path": "/sw/guides/place/oasis/",
+      "lang": "sw",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/paradise-indian-market.md",
+      "path": "/sw/guides/place/paradise-indian-market/",
+      "lang": "sw",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/soseki.md",
+      "path": "/sw/guides/place/soseki/",
+      "lang": "sw",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/szechuan-house.md",
+      "path": "/sw/guides/place/szechuan-house/",
+      "lang": "sw",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/trader-joes.md",
+      "path": "/sw/guides/place/trader-joes/",
+      "lang": "sw",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/place/trumpet-blossom.md",
+      "path": "/sw/guides/place/trumpet-blossom/",
+      "lang": "sw",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/practical/aldi-shopping-notes.md",
+      "path": "/sw/guides/practical/aldi-shopping-notes/",
+      "lang": "sw",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/banking-notes.md",
+      "path": "/sw/guides/practical/banking-notes/",
+      "lang": "sw",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/bike-ebike-scooter-notes.md",
+      "path": "/sw/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "sw",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/bike-library-notes.md",
+      "path": "/sw/guides/practical/bike-library-notes/",
+      "lang": "sw",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/campus-parking-lots.md",
+      "path": "/sw/guides/practical/campus-parking-lots/",
+      "lang": "sw",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/campus-sports.md",
+      "path": "/sw/guides/practical/campus-sports/",
+      "lang": "sw",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/classes-and-peer-mentors.md",
+      "path": "/sw/guides/practical/classes-and-peer-mentors/",
+      "lang": "sw",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/practical/costco-shopping-gas-notes.md",
+      "path": "/sw/guides/practical/costco-shopping-gas-notes/",
+      "lang": "sw",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/counseling-support.md",
+      "path": "/sw/guides/practical/counseling-support/",
+      "lang": "sw",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/health-insurance.md",
+      "path": "/sw/guides/practical/health-insurance/",
+      "lang": "sw",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/health-records-and-coverage.md",
+      "path": "/sw/guides/practical/health-records-and-coverage/",
+      "lang": "sw",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/practical/housing-before-signing.md",
+      "path": "/sw/guides/practical/housing-before-signing/",
+      "lang": "sw",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/practical/library-resources.md",
+      "path": "/sw/guides/practical/library-resources/",
+      "lang": "sw",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/movie-nights.md",
+      "path": "/sw/guides/practical/movie-nights/",
+      "lang": "sw",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/night-rides-and-alerts.md",
+      "path": "/sw/guides/practical/night-rides-and-alerts/",
+      "lang": "sw",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/practical/outdoor-active.md",
+      "path": "/sw/guides/practical/outdoor-active/",
+      "lang": "sw",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/parking-permit-notes.md",
+      "path": "/sw/guides/practical/parking-permit-notes/",
+      "lang": "sw",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/student-support.md",
+      "path": "/sw/guides/practical/student-support/",
+      "lang": "sw",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/study-spaces.md",
+      "path": "/sw/guides/practical/study-spaces/",
+      "lang": "sw",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/theatre-live-shows.md",
+      "path": "/sw/guides/practical/theatre-live-shows/",
+      "lang": "sw",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/using-healthcare.md",
+      "path": "/sw/guides/practical/using-healthcare/",
+      "lang": "sw",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/utilities-notes.md",
+      "path": "/sw/guides/practical/utilities-notes/",
+      "lang": "sw",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/practical/wells-fargo-notes.md",
+      "path": "/sw/guides/practical/wells-fargo-notes/",
+      "lang": "sw",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/resource/anki-notes.md",
+      "path": "/sw/guides/resource/anki-notes/",
+      "lang": "sw",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/resource/budget-bytes-notes.md",
+      "path": "/sw/guides/resource/budget-bytes-notes/",
+      "lang": "sw",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/resource/zotero-notes.md",
+      "path": "/sw/guides/resource/zotero-notes/",
+      "lang": "sw",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/ride/cedar-rapids-daytrip.md",
+      "path": "/sw/guides/ride/cedar-rapids-daytrip/",
+      "lang": "sw",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/ride/cid-arrival.md",
+      "path": "/sw/guides/ride/cid-arrival/",
+      "lang": "sw",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/ride/coralville-fares.md",
+      "path": "/sw/guides/ride/coralville-fares/",
+      "lang": "sw",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/ride/downtown-to-irl.md",
+      "path": "/sw/guides/ride/downtown-to-irl/",
+      "lang": "sw",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/ride/first-city-bus.md",
+      "path": "/sw/guides/ride/first-city-bus/",
+      "lang": "sw",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/ride/mall-return.md",
+      "path": "/sw/guides/ride/mall-return/",
+      "lang": "sw",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/sw/ride/sunday-plan.md",
+      "path": "/sw/guides/ride/sunday-plan/",
+      "lang": "sw",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/day-party.md",
+      "path": "/vi/guides/event/day-party/",
+      "lang": "vi",
+      "key": "event/day-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/downtown-block-party.md",
+      "path": "/vi/guides/event/downtown-block-party/",
+      "lang": "vi",
+      "key": "event/downtown-block-party",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/friday-night-concert-series.md",
+      "path": "/vi/guides/event/friday-night-concert-series/",
+      "lang": "vi",
+      "key": "event/friday-night-concert-series",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-arts-festival.md",
+      "path": "/vi/guides/event/iowa-arts-festival/",
+      "lang": "vi",
+      "key": "event/iowa-arts-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-city-book-festival.md",
+      "path": "/vi/guides/event/iowa-city-book-festival/",
+      "lang": "vi",
+      "key": "event/iowa-city-book-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-city-farmers-market.md",
+      "path": "/vi/guides/event/iowa-city-farmers-market/",
+      "lang": "vi",
+      "key": "event/iowa-city-farmers-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-city-holiday-markets.md",
+      "path": "/vi/guides/event/iowa-city-holiday-markets/",
+      "lang": "vi",
+      "key": "event/iowa-city-holiday-markets",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-city-jazz-festival.md",
+      "path": "/vi/guides/event/iowa-city-jazz-festival/",
+      "lang": "vi",
+      "key": "event/iowa-city-jazz-festival",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/event/iowa-city-pride.md",
+      "path": "/vi/guides/event/iowa-city-pride/",
+      "lang": "vi",
+      "key": "event/iowa-city-pride",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/handbook/fall-2026.md",
+      "path": "/vi/guides/handbook/fall-2026/",
+      "lang": "vi",
+      "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/journal/apartments-search.md",
+      "path": "/vi/guides/journal/apartments-search/",
+      "lang": "vi",
+      "key": "journal/apartments-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/journal/zillow-search.md",
+      "path": "/vi/guides/journal/zillow-search/",
+      "lang": "vi",
+      "key": "journal/zillow-search",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
       "file": "content/vi/note/trip-amana.md",
       "path": "/vi/guides/note/trip-amana/",
       "lang": "vi",
@@ -1008,6 +4952,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/vi/note/trip-davenport.md",
+      "path": "/vi/guides/note/trip-davenport/",
+      "lang": "vi",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/vi/note/trip-des-moines.md",
@@ -1048,6 +5000,382 @@
       "key": "note/winter-clothing",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/vi/place/bread-garden.md",
+      "path": "/vi/guides/place/bread-garden/",
+      "lang": "vi",
+      "key": "place/bread-garden",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/i-love-fufu.md",
+      "path": "/vi/guides/place/i-love-fufu/",
+      "lang": "vi",
+      "key": "place/i-love-fufu",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/iowa-pho.md",
+      "path": "/vi/guides/place/iowa-pho/",
+      "lang": "vi",
+      "key": "place/iowa-pho",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/kandaka.md",
+      "path": "/vi/guides/place/kandaka/",
+      "lang": "vi",
+      "key": "place/kandaka",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/la-regia.md",
+      "path": "/vi/guides/place/la-regia/",
+      "lang": "vi",
+      "key": "place/la-regia",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/mesa503.md",
+      "path": "/vi/guides/place/mesa503/",
+      "lang": "vi",
+      "key": "place/mesa503",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/new-pioneer.md",
+      "path": "/vi/guides/place/new-pioneer/",
+      "lang": "vi",
+      "key": "place/new-pioneer",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/nodo.md",
+      "path": "/vi/guides/place/nodo/",
+      "lang": "vi",
+      "key": "place/nodo",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/oasis.md",
+      "path": "/vi/guides/place/oasis/",
+      "lang": "vi",
+      "key": "place/oasis",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/paradise-indian-market.md",
+      "path": "/vi/guides/place/paradise-indian-market/",
+      "lang": "vi",
+      "key": "place/paradise-indian-market",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/soseki.md",
+      "path": "/vi/guides/place/soseki/",
+      "lang": "vi",
+      "key": "place/soseki",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/szechuan-house.md",
+      "path": "/vi/guides/place/szechuan-house/",
+      "lang": "vi",
+      "key": "place/szechuan-house",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/trader-joes.md",
+      "path": "/vi/guides/place/trader-joes/",
+      "lang": "vi",
+      "key": "place/trader-joes",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/place/trumpet-blossom.md",
+      "path": "/vi/guides/place/trumpet-blossom/",
+      "lang": "vi",
+      "key": "place/trumpet-blossom",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/practical/aldi-shopping-notes.md",
+      "path": "/vi/guides/practical/aldi-shopping-notes/",
+      "lang": "vi",
+      "key": "practical/aldi-shopping-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/banking-notes.md",
+      "path": "/vi/guides/practical/banking-notes/",
+      "lang": "vi",
+      "key": "practical/banking-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/bike-ebike-scooter-notes.md",
+      "path": "/vi/guides/practical/bike-ebike-scooter-notes/",
+      "lang": "vi",
+      "key": "practical/bike-ebike-scooter-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/bike-library-notes.md",
+      "path": "/vi/guides/practical/bike-library-notes/",
+      "lang": "vi",
+      "key": "practical/bike-library-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/campus-parking-lots.md",
+      "path": "/vi/guides/practical/campus-parking-lots/",
+      "lang": "vi",
+      "key": "practical/campus-parking-lots",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/campus-sports.md",
+      "path": "/vi/guides/practical/campus-sports/",
+      "lang": "vi",
+      "key": "practical/campus-sports",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/classes-and-peer-mentors.md",
+      "path": "/vi/guides/practical/classes-and-peer-mentors/",
+      "lang": "vi",
+      "key": "practical/classes-and-peer-mentors",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/practical/costco-shopping-gas-notes.md",
+      "path": "/vi/guides/practical/costco-shopping-gas-notes/",
+      "lang": "vi",
+      "key": "practical/costco-shopping-gas-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/counseling-support.md",
+      "path": "/vi/guides/practical/counseling-support/",
+      "lang": "vi",
+      "key": "practical/counseling-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/health-insurance.md",
+      "path": "/vi/guides/practical/health-insurance/",
+      "lang": "vi",
+      "key": "practical/health-insurance",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/health-records-and-coverage.md",
+      "path": "/vi/guides/practical/health-records-and-coverage/",
+      "lang": "vi",
+      "key": "practical/health-records-and-coverage",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/practical/housing-before-signing.md",
+      "path": "/vi/guides/practical/housing-before-signing/",
+      "lang": "vi",
+      "key": "practical/housing-before-signing",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/practical/library-resources.md",
+      "path": "/vi/guides/practical/library-resources/",
+      "lang": "vi",
+      "key": "practical/library-resources",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/movie-nights.md",
+      "path": "/vi/guides/practical/movie-nights/",
+      "lang": "vi",
+      "key": "practical/movie-nights",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/night-rides-and-alerts.md",
+      "path": "/vi/guides/practical/night-rides-and-alerts/",
+      "lang": "vi",
+      "key": "practical/night-rides-and-alerts",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/practical/outdoor-active.md",
+      "path": "/vi/guides/practical/outdoor-active/",
+      "lang": "vi",
+      "key": "practical/outdoor-active",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/parking-permit-notes.md",
+      "path": "/vi/guides/practical/parking-permit-notes/",
+      "lang": "vi",
+      "key": "practical/parking-permit-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/student-support.md",
+      "path": "/vi/guides/practical/student-support/",
+      "lang": "vi",
+      "key": "practical/student-support",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/study-spaces.md",
+      "path": "/vi/guides/practical/study-spaces/",
+      "lang": "vi",
+      "key": "practical/study-spaces",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/theatre-live-shows.md",
+      "path": "/vi/guides/practical/theatre-live-shows/",
+      "lang": "vi",
+      "key": "practical/theatre-live-shows",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/using-healthcare.md",
+      "path": "/vi/guides/practical/using-healthcare/",
+      "lang": "vi",
+      "key": "practical/using-healthcare",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/utilities-notes.md",
+      "path": "/vi/guides/practical/utilities-notes/",
+      "lang": "vi",
+      "key": "practical/utilities-notes",
+      "checked": "2026-10-17",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/practical/wells-fargo-notes.md",
+      "path": "/vi/guides/practical/wells-fargo-notes/",
+      "lang": "vi",
+      "key": "practical/wells-fargo-notes",
+      "checked": "2026-10-18",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/resource/anki-notes.md",
+      "path": "/vi/guides/resource/anki-notes/",
+      "lang": "vi",
+      "key": "resource/anki-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/resource/budget-bytes-notes.md",
+      "path": "/vi/guides/resource/budget-bytes-notes/",
+      "lang": "vi",
+      "key": "resource/budget-bytes-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/resource/zotero-notes.md",
+      "path": "/vi/guides/resource/zotero-notes/",
+      "lang": "vi",
+      "key": "resource/zotero-notes",
+      "checked": "2026-11-06",
+      "edited": "2026-11-06"
+    },
+    {
+      "file": "content/vi/ride/cedar-rapids-daytrip.md",
+      "path": "/vi/guides/ride/cedar-rapids-daytrip/",
+      "lang": "vi",
+      "key": "ride/cedar-rapids-daytrip",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/ride/cid-arrival.md",
+      "path": "/vi/guides/ride/cid-arrival/",
+      "lang": "vi",
+      "key": "ride/cid-arrival",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/ride/coralville-fares.md",
+      "path": "/vi/guides/ride/coralville-fares/",
+      "lang": "vi",
+      "key": "ride/coralville-fares",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/ride/downtown-to-irl.md",
+      "path": "/vi/guides/ride/downtown-to-irl/",
+      "lang": "vi",
+      "key": "ride/downtown-to-irl",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/ride/first-city-bus.md",
+      "path": "/vi/guides/ride/first-city-bus/",
+      "lang": "vi",
+      "key": "ride/first-city-bus",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/ride/mall-return.md",
+      "path": "/vi/guides/ride/mall-return/",
+      "lang": "vi",
+      "key": "ride/mall-return",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
+    },
+    {
+      "file": "content/vi/ride/sunday-plan.md",
+      "path": "/vi/guides/ride/sunday-plan/",
+      "lang": "vi",
+      "key": "ride/sunday-plan",
+      "checked": "2026-10-17",
+      "edited": "2026-10-17"
     },
     {
       "file": "content/zh/event/day-party.md",
@@ -1160,6 +5488,14 @@
       "key": "note/trip-cedar-rapids",
       "checked": "2026-10-08",
       "edited": "2026-10-08"
+    },
+    {
+      "file": "content/zh/note/trip-davenport.md",
+      "path": "/zh/guides/note/trip-davenport/",
+      "lang": "zh",
+      "key": "note/trip-davenport",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/zh/note/trip-des-moines.md",

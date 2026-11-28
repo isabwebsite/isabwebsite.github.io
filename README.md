@@ -33,7 +33,7 @@ Saving an article rebuilds the local preview; refresh the browser to see the cha
 
 Each article is a plain-text Markdown file: a short information section at the top, followed by the article itself. Write in natural English, show useful sources and preserve image credits. School resource links are allowed; the journal must not claim to be an official school website.
 
-English and Chinese versions are maintained where available. Existing seasonal and weekend articles also include nine other languages. Missing translations are clearly identified; not every article has eleven translations.
+All current articles have editions in all eleven site languages. Existing seasonal translations are preserved. The other nine editions were prepared with machine translation and can be edited directly in their Markdown files. Shared interface translations live in `theme/languages/`. The original handbook PDF is in English.
 
 `dist/` contains generated webpages. Update the articles and rebuild instead of editing those pages. Do not rerun `tools/import_existing.py`, which records the original one-time import.
 

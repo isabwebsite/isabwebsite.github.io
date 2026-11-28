@@ -19,7 +19,12 @@
     location.replace('/'+resolvedLang+'/'+(topic==='home'?'':topic==='about'?'about/':'notes/'+(topic?'?topic='+topic:'')));return;
   }
   if (root && preferred && supported.includes(preferred) && preferred!==lang) {location.replace('/'+preferred+'/');return;}
-  document.getElementById('language')?.addEventListener('change',event=>{ location.href=event.target.value; });
+  document.getElementById('language')?.addEventListener('change', event => {
+    const target = new URL(event.target.value, location.origin);
+    const topic = new URLSearchParams(location.search).get('topic');
+    if (target.pathname.endsWith('/notes/') && topic) target.searchParams.set('topic', topic);
+    location.assign(target.href);
+  });
 
   const input=document.getElementById('search');
   const items=[...document.querySelectorAll('.catalog-item')];
@@ -33,7 +38,7 @@
       const words=normalize(input.value.trim()).split(/\s+/).filter(Boolean);let count=0;
       for(const item of items){const match=(topic==='all'||item.dataset.category===topic)&&words.every(w=>normalize(item.dataset.search).includes(w));item.hidden=!match;if(match)count++;}
       for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.topic===topic));
-      document.getElementById('results-count').textContent=count+(zh?' 篇笔记':' notes');
+      document.getElementById('results-count').textContent=count+(zh?' 篇笔记':' '+document.body.dataset.notes);
       document.getElementById('empty-state').hidden=count>0;
       const url=new URL(location.href);url.searchParams.delete('topic');url.searchParams.delete('q');
       if(topic!=='all')url.searchParams.set('topic',topic);
@@ -48,12 +53,12 @@
   for(const element of document.querySelectorAll('[data-event-end]')){
     const past=element.dataset.eventState==='past'||Boolean(element.dataset.eventEnd&&element.dataset.eventEnd<today);
     if(element.hasAttribute('data-event-notice'))element.hidden=!past;
-    else if(past)element.textContent=zh?'往期回顾':'Past edition';
+    else if(past)element.textContent=zh?'往期回顾':document.body.dataset.past;
   }
   document.querySelector('[data-print]')?.addEventListener('click',()=>window.print());
   document.querySelector('[data-copy-url]')?.addEventListener('click',async()=>{
     const status=document.getElementById('copy-status');
-    try{await navigator.clipboard.writeText(location.href.split('#')[0]);status.textContent=zh?'链接已复制。':'Link copied.';}
-    catch{status.textContent=zh?'暂时无法复制，可复制浏览器中的网址。':'Copy the address from your browser instead.';}
+    try{await navigator.clipboard.writeText(location.href.split('#')[0]);status.textContent=zh?'链接已复制。':document.body.dataset.copied;}
+    catch{status.textContent=zh?'暂时无法复制，可复制浏览器中的网址。':document.body.dataset.copyError;}
   });
 })();
