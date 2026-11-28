@@ -19,12 +19,36 @@
     location.replace('/'+resolvedLang+'/'+(topic==='home'?'':topic==='about'?'about/':'notes/'+(topic?'?topic='+topic:'')));return;
   }
   if (root && preferred && supported.includes(preferred) && preferred!==lang) {location.replace('/'+preferred+'/');return;}
-  document.getElementById('language')?.addEventListener('change', event => {
-    const target = new URL(event.target.value, location.origin);
-    const topic = new URLSearchParams(location.search).get('topic');
-    if (target.pathname.endsWith('/notes/') && topic) target.searchParams.set('topic', topic);
-    location.assign(target.href);
-  });
+  const languages = document.querySelector('.language-menu');
+  if (languages) {
+    const updateLanguageLinks = () => {
+      const current = new URL(location.href);
+      for (const link of languages.querySelectorAll('a[hreflang]')) {
+        const target = new URL(link.href);
+        target.search = '';
+        if (target.pathname.endsWith('/notes/') && current.searchParams.has('topic')) {
+          target.searchParams.set('topic', current.searchParams.get('topic'));
+        }
+        if (target.pathname.endsWith('/explore/events/') && /^#m\d{4}-\d{2}$/.test(current.hash)) {
+          target.hash = current.hash;
+        } else {
+          target.hash = '';
+        }
+        link.href = target.href;
+      }
+    };
+    languages.addEventListener('toggle', () => { if (languages.open) updateLanguageLinks(); });
+    window.addEventListener('hashchange', updateLanguageLinks);
+    document.addEventListener('click', event => {
+      if (languages.open && !languages.contains(event.target)) languages.open = false;
+    });
+    languages.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        languages.open = false;
+        languages.querySelector('summary').focus();
+      }
+    });
+  }
 
   const input=document.getElementById('search');
   const items=[...document.querySelectorAll('.catalog-item')];

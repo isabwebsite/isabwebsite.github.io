@@ -1,8 +1,9 @@
-# ISAB Everyday Journal · Iowa City International Student Guide
+# ISAB Everyday Journal · UIowa International Student Life Guide
 
 Student editors from the International Student Advisory Board (ISAB) maintain this independent guide for University of Iowa students. Find food, shopping, student movie tickets, campus resources and monthly events in Iowa City, Coralville and North Liberty.
 
-- [Open the Iowa City international student guide](https://isabwebsite.github.io/) · [爱荷华大学留学生生活指南](https://isabwebsite.github.io/zh/) · [All 11 languages](https://isabwebsite.github.io/directory/)
+- [UIowa international student life guide](https://isabwebsite.github.io/) · [爱荷华大学留学生生活指南](https://isabwebsite.github.io/zh/) · [All 11 languages](https://isabwebsite.github.io/directory/)
+- [UIowa international student handbook](https://isabwebsite.github.io/en/handbook/) · [中文新生手册](https://isabwebsite.github.io/zh/handbook/) — these links open the edition selected by the current committee.
 - **Latest project files:** [club repository](https://github.com/isabwebsite/isabwebsite.github.io)
 - **Check an update:** [automatic checks and publishing](https://github.com/isabwebsite/isabwebsite.github.io/actions)
 
