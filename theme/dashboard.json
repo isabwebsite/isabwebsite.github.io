@@ -24,9 +24,9 @@
     "monthly": "Monthly events",
     "winter": "Winter break",
     "summer": "Summer break",
-    "film": "Independent, international and documentary films at the Chauncey and Ped Mall. Standard student admission $11. UI students pay $4 at eligible Friday screenings after 8 pm.",
+    "film": "Independent, international and documentary films at the Chauncey and Ped Mall. Standard student admission $11. UI students pay $4 at eligible Friday screenings after 8 pm. During the academic year, show your UI student ID at the box office to claim the Friday offer.",
     "bijou": "Student-curated classics, international and genre films at FilmScene. Bijou programs are free for UI students; reserve a seat.",
-    "marcus": "New releases and mainstream films. At participating Marcus locations, eligible Thursday shows are $7.50 with a student or faculty ID. Premiere and select second-Thursday screenings are excluded; premium formats may cost extra.",
+    "marcus": "New releases and mainstream films. At participating Marcus locations, eligible Thursday shows are $7.50 with a student or faculty ID. Premiere and select second-Thursday screenings are excluded; premium formats may cost extra. Buy the Thursday offer at the box office.",
     "handshake": "Search for internships, jobs, career fairs and employer events. Sign in through Iowa.",
     "grad": "Graduate career planning, fellowship applications and one-to-one appointments.",
     "pom": "Career coaching, résumé feedback and interview preparation. Check eligibility for the appointment you need.",
@@ -64,7 +64,8 @@
       "November {year}",
       "December {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "FilmScene screenings with on-screen captions"
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -91,9 +92,9 @@
     "monthly": "每月活动",
     "winter": "寒假去哪儿",
     "summer": "暑假去哪儿",
-    "film": "Chauncey 和 Ped Mall 放映独立电影、国际片和纪录片。普通学生票 $11；UI 学生周五晚 8 点后的指定场次 $4。",
+    "film": "Chauncey 和 Ped Mall 放映独立电影、国际片和纪录片。普通学生票 $11；UI 学生周五晚 8 点后的指定场次 $4。学年期间，周五优惠票需本人在售票处出示 UI 学生证购买。",
     "bijou": "学生策展，在 FilmScene 放映经典片、国际电影和类型片。UI 学生看 Bijou 项目免费，建议提前订座。",
-    "marcus": "主流院线新片。参加活动的 Marcus 影院周四指定场次凭学生证或教职工证 $7.50。首映及部分影片第二个周四不适用，特殊影厅可能加价。",
+    "marcus": "主流院线新片。参加活动的 Marcus 影院周四指定场次凭学生证或教职工证 $7.50。首映及部分影片第二个周四不适用，特殊影厅可能加价。周四优惠票仅在影院售票处出售。",
     "handshake": "用 Iowa 账号登录，查实习、工作、招聘会和雇主活动。",
     "grad": "研究生求职规划、fellowship 申请和一对一预约。",
     "pom": "职业规划、简历反馈和面试准备；预约前查看服务对象。",
@@ -131,7 +132,8 @@
       "{year}年11月",
       "{year}年12月"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "FilmScene 公开字幕场次"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -158,9 +160,9 @@
     "monthly": "Agenda mensual",
     "winter": "Vacaciones de invierno",
     "summer": "Vacaciones de verano",
-    "film": "Cine independiente, internacional y documental en Chauncey y Ped Mall. Entrada de estudiante $11; para estudiantes de UI, $4 en funciones participantes los viernes después de las 20 h.",
+    "film": "Cine independiente, internacional y documental en Chauncey y Ped Mall. Entrada de estudiante $11; para estudiantes de UI, $4 en funciones participantes los viernes después de las 20 h. Durante el curso, presenta tu carné de UI en la taquilla para obtener el descuento del viernes.",
     "bijou": "Clásicos, cine internacional y de género en FilmScene. Programación Bijou gratuita para estudiantes de UI; reserva asiento.",
-    "marcus": "Estrenos comerciales. Jueves participantes en Marcus a $7.50 con identificación de estudiante o docente. Se excluyen estrenos y algunos segundos jueves; los formatos especiales pueden costar más.",
+    "marcus": "Estrenos comerciales. Jueves participantes en Marcus a $7.50 con identificación de estudiante o docente. Se excluyen estrenos y algunos segundos jueves; los formatos especiales pueden costar más. La oferta del jueves se compra en taquilla.",
     "handshake": "Accede con Iowa y busca prácticas, empleo, ferias y actividades de empresas.",
     "grad": "Orientación de posgrado, solicitudes de becas y citas individuales.",
     "pom": "Orientación profesional, revisión de currículum y entrevistas. Consulta a quién se dirige cada cita.",
@@ -198,7 +200,8 @@
       "noviembre de {year}",
       "diciembre de {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "Sesiones de FilmScene con subtítulos en pantalla"
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -225,9 +228,9 @@
     "monthly": "الفعاليات الشهرية",
     "winter": "العطلة الشتوية",
     "summer": "العطلة الصيفية",
-    "film": "أفلام مستقلة وعالمية ووثائقية في Chauncey وPed Mall. تذكرة الطالب العادية 11 دولارًا، ولطلاب UI عروض مختارة الجمعة بعد الثامنة مساءً بأربعة دولارات.",
+    "film": "أفلام مستقلة وعالمية ووثائقية في Chauncey وPed Mall. تذكرة الطالب العادية 11 دولارًا، ولطلاب UI عروض مختارة الجمعة بعد الثامنة مساءً بأربعة دولارات. خلال العام الدراسي، أبرز بطاقة الطالب بجامعة آيوا عند شباك التذاكر للحصول على عرض الجمعة.",
     "bijou": "أفلام كلاسيكية وعالمية وأفلام نوعية يختارها الطلاب في FilmScene. برامج Bijou مجانية لطلاب UI؛ احجز مقعدًا.",
-    "marcus": "أحدث الأفلام التجارية. الخميس في عروض Marcus المشاركة 7.50 دولار ببطاقة الطالب أو المدرّس. تُستثنى العروض الأولى وبعض عروض الخميس الثاني وقد تزيد أسعار الصالات الخاصة.",
+    "marcus": "أحدث الأفلام التجارية. الخميس في عروض Marcus المشاركة 7.50 دولار ببطاقة الطالب أو المدرّس. تُستثنى العروض الأولى وبعض عروض الخميس الثاني وقد تزيد أسعار الصالات الخاصة. تُشترى تذاكر عرض الخميس من شباك التذاكر.",
     "handshake": "ادخل بحساب Iowa وابحث عن التدريب والوظائف ومعارض التوظيف وفعاليات أصحاب العمل.",
     "grad": "تخطيط مهني لطلاب الدراسات العليا وطلبات الزمالات ومواعيد فردية.",
     "pom": "إرشاد مهني ومراجعة السيرة الذاتية والاستعداد للمقابلات. تحقق من أهلية الموعد.",
@@ -265,7 +268,8 @@
       "نوفمبر {year}",
       "ديسمبر {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "عروض FilmScene المصحوبة بنصّ ظاهر على الشاشة"
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -292,9 +296,9 @@
     "monthly": "मासिक कार्यक्रम",
     "winter": "सर्दियों की छुट्टियाँ",
     "summer": "गर्मियों की छुट्टियाँ",
-    "film": "Chauncey और Ped Mall में स्वतंत्र, अंतरराष्ट्रीय और वृत्तचित्र फ़िल्में। छात्र टिकट $11; UI छात्रों के लिए शुक्रवार रात 8 बजे के बाद चुनिंदा शो $4।",
+    "film": "Chauncey और Ped Mall में स्वतंत्र, अंतरराष्ट्रीय और वृत्तचित्र फ़िल्में। छात्र टिकट $11; UI छात्रों के लिए शुक्रवार रात 8 बजे के बाद चुनिंदा शो $4। शैक्षणिक वर्ष के दौरान शुक्रवार की छूट के लिए टिकट काउंटर पर अपना UI छात्र पहचान पत्र दिखाएँ।",
     "bijou": "FilmScene में छात्रों द्वारा चुनी गई क्लासिक, अंतरराष्ट्रीय और शैली-विशेष की फ़िल्में। UI छात्रों के लिए Bijou कार्यक्रम मुफ़्त हैं; सीट बुक करें।",
-    "marcus": "नई मुख्यधारा की फ़िल्में। भाग लेने वाले Marcus सिनेमाघरों में गुरुवार के पात्र शो छात्र या शिक्षक पहचानपत्र पर $7.50 हैं। प्रीमियर और कुछ फ़िल्मों का दूसरा गुरुवार शामिल नहीं है; विशेष स्क्रीन महँगी हो सकती है।",
+    "marcus": "नई मुख्यधारा की फ़िल्में। भाग लेने वाले Marcus सिनेमाघरों में गुरुवार के पात्र शो छात्र या शिक्षक पहचानपत्र पर $7.50 हैं। प्रीमियर और कुछ फ़िल्मों का दूसरा गुरुवार शामिल नहीं है; विशेष स्क्रीन महँगी हो सकती है। गुरुवार की रियायती टिकट सिनेमाघर के काउंटर से खरीदें।",
     "handshake": "Iowa खाते से प्रवेश कर इंटर्नशिप, नौकरी, करियर मेले और नियोक्ता कार्यक्रम खोजें।",
     "grad": "स्नातकोत्तर करियर योजना, फ़ेलोशिप आवेदन और व्यक्तिगत सलाह।",
     "pom": "करियर सलाह, रिज़्यूमे समीक्षा और साक्षात्कार की तैयारी। नियुक्ति की पात्रता देखें।",
@@ -332,7 +336,8 @@
       "नवंबर {year}",
       "दिसंबर {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "FilmScene के शो जिनमें संवाद स्क्रीन पर लिखे दिखते हैं"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -359,9 +364,9 @@
     "monthly": "월별 행사",
     "winter": "겨울방학",
     "summer": "여름방학",
-    "film": "Chauncey와 Ped Mall에서 독립·해외 영화와 다큐멘터리를 상영합니다. 일반 학생 요금은 $11이며 UI 학생은 금요일 오후 8시 이후 지정 회차를 $4에 볼 수 있습니다.",
+    "film": "Chauncey와 Ped Mall에서 독립·해외 영화와 다큐멘터리를 상영합니다. 일반 학생 요금은 $11이며 UI 학생은 금요일 오후 8시 이후 지정 회차를 $4에 볼 수 있습니다. 학기 중 금요일 할인을 받으려면 현장 매표소에서 UI 학생증을 보여 주세요.",
     "bijou": "학생들이 선정한 고전·해외·장르 영화를 FilmScene에서 상영합니다. UI 학생은 Bijou 프로그램이 무료이며 좌석 예약을 권합니다.",
-    "marcus": "주류 신작 영화. 참여하는 Marcus 극장은 목요일 지정 회차에 학생증이나 교직원증을 제시하면 $7.50입니다. 첫 상영과 일부 작품의 둘째 목요일은 제외되며 특별관은 추가 요금이 붙을 수 있습니다.",
+    "marcus": "주류 신작 영화. 참여하는 Marcus 극장은 목요일 지정 회차에 학생증이나 교직원증을 제시하면 $7.50입니다. 첫 상영과 일부 작품의 둘째 목요일은 제외되며 특별관은 추가 요금이 붙을 수 있습니다. 목요일 할인 티켓은 현장 매표소에서 구매하세요.",
     "handshake": "Iowa 계정으로 로그인해 인턴십, 일자리, 채용박람회와 기업 행사를 찾으세요.",
     "grad": "대학원생 진로 설계, 펠로십 신청과 일대일 상담.",
     "pom": "진로 상담, 이력서 검토와 면접 준비. 예약 대상자를 확인하세요.",
@@ -399,7 +404,8 @@
       "{year}년 11월",
       "{year}년 12월"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "FilmScene 화면 자막 상영 일정"
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -426,9 +432,9 @@
     "monthly": "Sự kiện theo tháng",
     "winter": "Kỳ nghỉ đông",
     "summer": "Kỳ nghỉ hè",
-    "film": "Hai rạp Chauncey và Ped Mall chiếu phim độc lập, quốc tế và tài liệu. Vé sinh viên $11; sinh viên UI trả $4 ở suất phù hợp sau 20 giờ thứ Sáu.",
+    "film": "Hai rạp Chauncey và Ped Mall chiếu phim độc lập, quốc tế và tài liệu. Vé sinh viên $11; sinh viên UI trả $4 ở suất phù hợp sau 20 giờ thứ Sáu. Trong năm học, hãy xuất trình thẻ sinh viên UI tại quầy vé để nhận ưu đãi thứ Sáu.",
     "bijou": "Sinh viên tuyển chọn phim kinh điển, quốc tế và phim thể loại tại FilmScene. Chương trình Bijou miễn phí cho sinh viên UI; nên đặt chỗ.",
-    "marcus": "Phim thương mại mới. Tại rạp Marcus tham gia, suất thứ Năm đủ điều kiện có giá $7.50 với thẻ sinh viên hoặc giảng viên. Không áp dụng cho suất đầu tiên và một số thứ Năm thứ hai; phòng đặc biệt có thể phụ thu.",
+    "marcus": "Phim thương mại mới. Tại rạp Marcus tham gia, suất thứ Năm đủ điều kiện có giá $7.50 với thẻ sinh viên hoặc giảng viên. Không áp dụng cho suất đầu tiên và một số thứ Năm thứ hai; phòng đặc biệt có thể phụ thu. Vé ưu đãi thứ Năm được bán tại quầy.",
     "handshake": "Đăng nhập qua Iowa để tìm thực tập, việc làm, hội chợ nghề nghiệp và sự kiện tuyển dụng.",
     "grad": "Tư vấn nghề nghiệp sau đại học, hồ sơ học bổng và hẹn tư vấn cá nhân.",
     "pom": "Tư vấn nghề nghiệp, góp ý CV và chuẩn bị phỏng vấn. Kiểm tra đối tượng được đặt hẹn.",
@@ -466,7 +472,8 @@
       "tháng 11 năm {year}",
       "tháng 12 năm {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "Suất chiếu FilmScene có phụ đề hiển thị trên màn hình"
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -493,9 +500,9 @@
     "monthly": "Agenda mensuel",
     "winter": "Vacances d’hiver",
     "summer": "Vacances d’été",
-    "film": "Cinéma indépendant, international et documentaire au Chauncey et au Ped Mall. Tarif étudiant ordinaire de 11 $. Pour les étudiants de l’UI, certaines séances du vendredi après 20 h coûtent 4 $.",
+    "film": "Cinéma indépendant, international et documentaire au Chauncey et au Ped Mall. Tarif étudiant ordinaire de 11 $. Pour les étudiants de l’UI, certaines séances du vendredi après 20 h coûtent 4 $. Pendant l’année universitaire, présentez votre carte étudiante de l’UI au guichet pour bénéficier du tarif du vendredi.",
     "bijou": "Classiques, cinéma international et de genre choisis par des étudiants à FilmScene. Les séances Bijou sont gratuites pour les étudiants de l’UI. Réservez votre place.",
-    "marcus": "Films grand public et nouveautés. Le jeudi, certaines séances Marcus sont à 7,50 $ sur présentation d’une carte étudiante ou enseignante. Premières et certains deuxièmes jeudis exclus; supplément possible pour les formats spéciaux.",
+    "marcus": "Films grand public et nouveautés. Le jeudi, certaines séances Marcus sont à 7,50 $ sur présentation d’une carte étudiante ou enseignante. Premières et certains deuxièmes jeudis exclus; supplément possible pour les formats spéciaux. Les billets au tarif du jeudi s’achètent au guichet.",
     "handshake": "Connectez-vous via Iowa pour trouver des stages, des emplois, des salons et des rencontres avec des employeurs.",
     "grad": "Orientation des étudiants de deuxième et troisième cycles, demandes de bourses et rendez-vous individuels.",
     "pom": "Conseil professionnel, relecture de CV et préparation aux entretiens. Vérifiez le public de chaque rendez-vous.",
@@ -533,7 +540,8 @@
       "novembre {year}",
       "décembre {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "Séances FilmScene avec sous-titres affichés à l’écran"
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -560,9 +568,9 @@
     "monthly": "মাসিক অনুষ্ঠান",
     "winter": "শীতের ছুটি",
     "summer": "গ্রীষ্মের ছুটি",
-    "film": "Chauncey ও Ped Mall-এ স্বাধীন, আন্তর্জাতিক ও প্রামাণ্য চলচ্চিত্র। সাধারণ শিক্ষার্থী টিকিট $11। UI শিক্ষার্থীদের জন্য শুক্রবার রাত ৮টার পর নির্দিষ্ট শো $4।",
+    "film": "Chauncey ও Ped Mall-এ স্বাধীন, আন্তর্জাতিক ও প্রামাণ্য চলচ্চিত্র। সাধারণ শিক্ষার্থী টিকিট $11। UI শিক্ষার্থীদের জন্য শুক্রবার রাত ৮টার পর নির্দিষ্ট শো $4। শিক্ষাবর্ষ চলাকালীন শুক্রবারের ছাড় পেতে টিকিট কাউন্টারে UI-এর শিক্ষার্থী পরিচয়পত্র দেখান।",
     "bijou": "FilmScene-এ শিক্ষার্থীদের বেছে নেওয়া ক্লাসিক, আন্তর্জাতিক ও বিভিন্ন ঘরানার ছবি। UI শিক্ষার্থীদের Bijou প্রদর্শনী বিনা মূল্যে; আসন বুক করুন।",
-    "marcus": "নতুন মূলধারার সিনেমা। অংশগ্রহণকারী Marcus হলে বৃহস্পতিবার নির্দিষ্ট শোতে ছাত্র বা শিক্ষকের পরিচয়পত্রে $7.50। প্রিমিয়ার এবং কিছু ছবির দ্বিতীয় বৃহস্পতিবার বাদ; বিশেষ ফরম্যাটে অতিরিক্ত খরচ হতে পারে।",
+    "marcus": "নতুন মূলধারার সিনেমা। অংশগ্রহণকারী Marcus হলে বৃহস্পতিবার নির্দিষ্ট শোতে ছাত্র বা শিক্ষকের পরিচয়পত্রে $7.50। প্রিমিয়ার এবং কিছু ছবির দ্বিতীয় বৃহস্পতিবার বাদ; বিশেষ ফরম্যাটে অতিরিক্ত খরচ হতে পারে। বৃহস্পতিবারের ছাড়ের টিকিট সিনেমা হলের কাউন্টারে কিনুন।",
     "handshake": "Iowa অ্যাকাউন্টে ঢুকে ইন্টার্নশিপ, চাকরি, ক্যারিয়ার মেলা ও নিয়োগকর্তার অনুষ্ঠান খুঁজুন।",
     "grad": "স্নাতকোত্তর শিক্ষার্থীদের কর্মপরিকল্পনা, ফেলোশিপ আবেদন ও ব্যক্তিগত পরামর্শ।",
     "pom": "পেশা নির্বাচন, জীবনবৃত্তান্ত পর্যালোচনা ও সাক্ষাৎকারের প্রস্তুতি। কারা অ্যাপয়েন্টমেন্ট নিতে পারেন দেখুন।",
@@ -600,7 +608,8 @@
       "নভেম্বর {year}",
       "ডিসেম্বর {year}"
     ],
-    "digits": "০১২৩৪৫৬৭৮৯"
+    "digits": "০১২৩৪৫৬৭৮৯",
+    "captions": "FilmScene-এ পর্দায় ক্যাপশনসহ প্রদর্শনী"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -627,9 +636,9 @@
     "monthly": "Agenda mensal",
     "winter": "Férias de inverno",
     "summer": "Férias de verão",
-    "film": "Cinema independente, internacional e documentários no Chauncey e no Ped Mall. Ingresso normal de estudante $11; estudantes da UI pagam $4 em sessões participantes às sextas após as 20h.",
+    "film": "Cinema independente, internacional e documentários no Chauncey e no Ped Mall. Ingresso normal de estudante $11; estudantes da UI pagam $4 em sessões participantes às sextas após as 20h. Durante o ano letivo, mostre sua carteira de estudante da UI na bilheteria para obter o desconto de sexta-feira.",
     "bijou": "Clássicos, filmes internacionais e de gênero selecionados por estudantes no FilmScene. A programação Bijou é gratuita para estudantes da UI; reserve seu lugar.",
-    "marcus": "Lançamentos comerciais. Nas unidades Marcus participantes, sessões elegíveis às quintas custam $7.50 com identificação de estudante ou professor. Estreias e algumas segundas quintas estão excluídas; formatos especiais podem ter acréscimo.",
+    "marcus": "Lançamentos comerciais. Nas unidades Marcus participantes, sessões elegíveis às quintas custam $7.50 com identificação de estudante ou professor. Estreias e algumas segundas quintas estão excluídas; formatos especiais podem ter acréscimo. O ingresso com desconto de quinta-feira é vendido na bilheteria.",
     "handshake": "Entre pela Iowa e procure estágios, empregos, feiras e encontros com empresas.",
     "grad": "Planejamento de carreira na pós-graduação, candidaturas a bolsas e orientação individual.",
     "pom": "Orientação de carreira, revisão de currículo e preparação para entrevistas. Verifique a elegibilidade de cada atendimento.",
@@ -667,7 +676,8 @@
       "novembro de {year}",
       "dezembro de {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "Sessões da FilmScene com legendas na tela"
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -694,9 +704,9 @@
     "monthly": "Matukio ya kila mwezi",
     "winter": "Likizo ya baridi",
     "summer": "Likizo ya kiangazi",
-    "film": "Filamu huru, za kimataifa na za makala katika Chauncey na Ped Mall. Tiketi ya kawaida ya mwanafunzi ni $11; wanafunzi wa UI hulipa $4 kwa maonyesho yanayostahiki Ijumaa baada ya 20:00.",
+    "film": "Filamu huru, za kimataifa na za makala katika Chauncey na Ped Mall. Tiketi ya kawaida ya mwanafunzi ni $11; wanafunzi wa UI hulipa $4 kwa maonyesho yanayostahiki Ijumaa baada ya 20:00. Wakati wa mwaka wa masomo, onyesha kitambulisho chako cha mwanafunzi wa UI kwenye kaunta ya tiketi ili kupata punguzo la Ijumaa.",
     "bijou": "Filamu za zamani, za kimataifa na za aina mbalimbali zilizochaguliwa na wanafunzi katika FilmScene. Maonyesho ya Bijou ni bure kwa wanafunzi wa UI; weka nafasi.",
-    "marcus": "Filamu mpya maarufu. Alhamisi katika kumbi za Marcus zinazoshiriki, maonyesho yanayostahiki ni $7.50 kwa kitambulisho cha mwanafunzi au mwalimu. Maonyesho ya uzinduzi na baadhi ya Alhamisi za pili hayajumuishwi; kumbi maalumu zinaweza kugharimu zaidi.",
+    "marcus": "Filamu mpya maarufu. Alhamisi katika kumbi za Marcus zinazoshiriki, maonyesho yanayostahiki ni $7.50 kwa kitambulisho cha mwanafunzi au mwalimu. Maonyesho ya uzinduzi na baadhi ya Alhamisi za pili hayajumuishwi; kumbi maalumu zinaweza kugharimu zaidi. Nunua tiketi ya punguzo la Alhamisi kwenye kaunta ya sinema.",
     "handshake": "Ingia kupitia Iowa utafute mafunzo ya kazi, ajira, maonyesho ya kazi na mikutano ya waajiri.",
     "grad": "Mipango ya kazi kwa wanafunzi wa uzamili, maombi ya ufadhili na ushauri wa mtu mmoja mmoja.",
     "pom": "Ushauri wa kazi, mapitio ya wasifu na maandalizi ya usaili. Angalia nani anastahiki miadi.",
@@ -734,6 +744,7 @@
       "Novemba {year}",
       "Desemba {year}"
     ],
-    "digits": "0123456789"
+    "digits": "0123456789",
+    "captions": "Maonyesho ya FilmScene yenye manukuu kwenye skrini"
   }
 }
