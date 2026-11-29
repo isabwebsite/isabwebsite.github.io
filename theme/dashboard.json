@@ -95,7 +95,11 @@
     "student_portal": "Hawkeye student tickets",
     "student_balcony": "Student and youth tickets are US${price} for a limited number of upper-balcony seats. Fees may apply.",
     "calendar_months": "Jump to a month",
-    "calendar_empty": "No events in this category are listed for this month yet."
+    "calendar_empty": "No events in this category are listed for this month yet.",
+    "gym": "Campus gyms",
+    "football": "American football",
+    "basketball": "Basketball",
+    "kickoff_pending": "Kickoff time has not been announced."
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -198,7 +202,11 @@
     "student_portal": "Hawkeyes 学生票入口",
     "student_balcony": "学生和青少年票每张 {price} 美元，仅限上层楼座，数量有限，可能另收手续费。",
     "calendar_months": "选择月份",
-    "calendar_empty": "本月暂未收录这类活动。"
+    "calendar_empty": "本月暂未收录这类活动。",
+    "gym": "校园健身房",
+    "football": "美式橄榄球",
+    "basketball": "篮球",
+    "kickoff_pending": "开球时间尚未公布。"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -296,7 +304,11 @@
     "student_portal": "Entradas de los Hawkeyes para estudiantes",
     "student_balcony": "Las entradas para estudiantes y jóvenes cuestan {price} dólares y solo se ofrecen en el balcón superior. Hay pocas localidades y pueden aplicarse cargos adicionales.",
     "calendar_months": "Elegir un mes",
-    "calendar_empty": "Todavía no hay actividades de esta categoría para este mes."
+    "calendar_empty": "Todavía no hay actividades de esta categoría para este mes.",
+    "gym": "Gimnasios del campus",
+    "football": "Fútbol americano",
+    "basketball": "Baloncesto",
+    "kickoff_pending": "Aún no se ha anunciado la hora de inicio."
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -394,7 +406,11 @@
     "student_portal": "تذاكر هوك آيز للطلاب",
     "student_balcony": "سعر التذكرة للطلاب واليافعين {price} دولارًا، وهي متاحة لعدد محدود من مقاعد الشرفة العلوية فقط. قد تُضاف رسوم.",
     "calendar_months": "اختر الشهر",
-    "calendar_empty": "لا توجد فعاليات مدرجة ضمن هذه الفئة لهذا الشهر حتى الآن."
+    "calendar_empty": "لا توجد فعاليات مدرجة ضمن هذه الفئة لهذا الشهر حتى الآن.",
+    "gym": "صالات الرياضة في الحرم الجامعي",
+    "football": "كرة القدم الأمريكية",
+    "basketball": "كرة السلة",
+    "kickoff_pending": "لم يُعلن موعد انطلاق المباراة بعد."
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -492,7 +508,11 @@
     "student_portal": "हॉकआइज़ के छात्र टिकट",
     "student_balcony": "छात्रों और युवाओं के लिए टिकट {price} अमेरिकी डॉलर का है। इस दर पर केवल ऊपरी बालकनी की कुछ सीटें उपलब्ध हैं। अतिरिक्त शुल्क लग सकता है।",
     "calendar_months": "महीना चुनें",
-    "calendar_empty": "इस महीने के लिए इस श्रेणी में अभी कोई कार्यक्रम दर्ज नहीं है।"
+    "calendar_empty": "इस महीने के लिए इस श्रेणी में अभी कोई कार्यक्रम दर्ज नहीं है।",
+    "gym": "कैंपस के जिम",
+    "football": "अमेरिकी फ़ुटबॉल",
+    "basketball": "बास्केटबॉल",
+    "kickoff_pending": "मैच शुरू होने का समय अभी घोषित नहीं हुआ है।"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -590,7 +610,11 @@
     "student_portal": "호크아이즈 학생 티켓",
     "student_balcony": "학생·청소년 티켓은 {price}달러이며 상층 발코니의 일부 좌석에만 적용됩니다. 수수료가 추가될 수 있습니다.",
     "calendar_months": "월 선택",
-    "calendar_empty": "이번 달에는 이 분류에 등록된 행사가 아직 없습니다."
+    "calendar_empty": "이번 달에는 이 분류에 등록된 행사가 아직 없습니다.",
+    "gym": "교내 체육시설",
+    "football": "미식축구",
+    "basketball": "농구",
+    "kickoff_pending": "킥오프 시간은 아직 발표되지 않았습니다."
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -688,7 +712,11 @@
     "student_portal": "Vé Hawkeyes dành cho sinh viên",
     "student_balcony": "Vé dành cho học sinh, sinh viên và thanh thiếu niên có giá {price} USD, chỉ áp dụng cho một số ghế ở ban công tầng trên. Có thể có phụ phí.",
     "calendar_months": "Chọn tháng",
-    "calendar_empty": "Tháng này chưa có sự kiện nào được liệt kê trong mục này."
+    "calendar_empty": "Tháng này chưa có sự kiện nào được liệt kê trong mục này.",
+    "gym": "Phòng tập trong trường",
+    "football": "Bóng bầu dục Mỹ",
+    "basketball": "Bóng rổ",
+    "kickoff_pending": "Giờ bắt đầu trận đấu chưa được công bố."
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -786,7 +814,11 @@
     "student_portal": "Billetterie étudiante des Hawkeyes",
     "student_balcony": "Les billets pour les étudiants et les jeunes coûtent {price} dollars et sont réservés à un nombre limité de places au balcon supérieur. Des frais peuvent s’ajouter.",
     "calendar_months": "Choisir un mois",
-    "calendar_empty": "Aucun événement de cette catégorie n’est encore répertorié pour ce mois."
+    "calendar_empty": "Aucun événement de cette catégorie n’est encore répertorié pour ce mois.",
+    "gym": "Salles de sport du campus",
+    "football": "Football américain",
+    "basketball": "Basket-ball",
+    "kickoff_pending": "L’heure du coup d’envoi n’a pas encore été annoncée."
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -884,7 +916,11 @@
     "student_portal": "হকআইজের শিক্ষার্থী টিকিট",
     "student_balcony": "শিক্ষার্থী ও কিশোর-কিশোরীদের টিকিটের দাম {price} মার্কিন ডলার। এই দামে কেবল ওপরের ব্যালকনিতে সীমিতসংখ্যক আসন পাওয়া যায়। অতিরিক্ত ফি প্রযোজ্য হতে পারে।",
     "calendar_months": "মাস বেছে নিন",
-    "calendar_empty": "এই মাসে এই বিভাগে এখনো কোনো অনুষ্ঠান তালিকাভুক্ত হয়নি।"
+    "calendar_empty": "এই মাসে এই বিভাগে এখনো কোনো অনুষ্ঠান তালিকাভুক্ত হয়নি।",
+    "gym": "ক্যাম্পাসের জিম",
+    "football": "আমেরিকান ফুটবল",
+    "basketball": "বাস্কেটবল",
+    "kickoff_pending": "খেলা শুরুর সময় এখনো ঘোষণা করা হয়নি।"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -982,7 +1018,11 @@
     "student_portal": "Ingressos dos Hawkeyes para estudantes",
     "student_balcony": "O ingresso para estudantes e jovens custa {price} dólares e vale apenas para um número limitado de lugares no balcão superior. Pode haver taxas adicionais.",
     "calendar_months": "Escolher um mês",
-    "calendar_empty": "Ainda não há eventos desta categoria listados para este mês."
+    "calendar_empty": "Ainda não há eventos desta categoria listados para este mês.",
+    "gym": "Academias do campus",
+    "football": "Futebol americano",
+    "basketball": "Basquete",
+    "kickoff_pending": "O horário de início ainda não foi anunciado."
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -1080,6 +1120,10 @@
     "student_portal": "Tiketi za Hawkeyes kwa wanafunzi",
     "student_balcony": "Tiketi za wanafunzi na vijana zinagharimu dola {price} za Marekani na zinapatikana kwa viti vichache tu kwenye roshani ya juu. Ada za ziada zinaweza kutozwa.",
     "calendar_months": "Chagua mwezi",
-    "calendar_empty": "Bado hakuna matukio yaliyoorodheshwa katika aina hii kwa mwezi huu."
+    "calendar_empty": "Bado hakuna matukio yaliyoorodheshwa katika aina hii kwa mwezi huu.",
+    "gym": "Kumbi za mazoezi chuoni",
+    "football": "Mpira wa miguu wa Marekani",
+    "basketball": "Mpira wa kikapu",
+    "kickoff_pending": "Muda wa kuanza kwa mechi bado haujatangazwa."
   }
 }

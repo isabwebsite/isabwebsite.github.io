@@ -1,0 +1,28 @@
+{
+  "2027": [
+    {
+      "title": "Iowa Hawkeyes vs. North Dakota",
+      "city": "Iowa City",
+      "venue": "Kinnick Stadium",
+      "sessions": [
+        {
+          "date": "2027-08-28"
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/football/schedule/season/2027-28",
+      "time_notice": "kickoff_pending"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Ball State",
+      "city": "Iowa City",
+      "venue": "Kinnick Stadium",
+      "sessions": [
+        {
+          "date": "2027-09-04"
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/football/schedule/season/2027-28",
+      "time_notice": "kickoff_pending"
+    }
+  ]
+}
