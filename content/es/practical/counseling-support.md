@@ -55,7 +55,7 @@ Tras la primera consulta, usted y el terapeuta decidirán qué se ajusta mejor a
 - [UCS · Terapia individual breve](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
 - [UCS · Opciones actuales de terapia grupal](https://counseling.uiowa.edu/clinical-services/group-therapy)
 
-## Para recibir atención continua, solicite la ayuda de un Asesor de Salud Mental para conectar las diferentes opciones.
+## Cómo encontrar apoyo psicológico a largo plazo con un asesor de UCS
 
 Si desea terapia a largo plazo, una especialidad en particular o ayuda para encontrar a alguien que se ajuste a sus preferencias lingüísticas y culturales, la siguiente cita con el Asesor de Salud Mental es muy útil. Un asesor puede hablar sobre seguros, ayudarle a contactar con la aseguradora, sugerirle proveedores comunitarios, ayudarle con la primera cita y hacer un seguimiento de los obstáculos. Traiga su tarjeta de seguro y explique las limitaciones prácticas, como el transporte, los horarios y el costo. El servicio de orientación puede brindarle apoyo mientras se conecta con la atención médica; no se trata de una terapia continua.
 

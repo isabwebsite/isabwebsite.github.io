@@ -6,7 +6,7 @@ category: care
 title: Where to start when everyday life gets difficult
 summary: Find a route for unexpected difficulties, food and meal support, writing, presentations and legal questions.
 takeaway: Find a route for unexpected difficulties, food and meal support, writing, presentations and legal questions.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Student support routes
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ Use each provider’s own appointment, upload and contact routes for personal re
 
 ## Sources & useful links
 
-- [Student Care and Assistance · Support and contact / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [Basic Needs · Advisor and resources / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Food Pantry · Current visit rules and hours / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [Food Pantry FAQ · Eligibility / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Hawkeye Meal Share · Requests / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [Student Life Emergency Fund · Eligibility / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [Writing Center · Current booking entry / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [Writing Center FAQ · Writing and presentations / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [Former Speaking Center · Move announcement / 迁移公告](https://uiowa.mywconline.net/)
-- [Student Legal Services · Appointment instructions / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [Student Care and Assistance · Support and contact](https://dos.uiowa.edu/assistance)
+- [Basic Needs · Advisor and resources](https://dos.uiowa.edu/basic-needs)
+- [Food Pantry · Current visit rules and hours](https://foodpantry.org.uiowa.edu/)
+- [Food Pantry FAQ · Eligibility](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Hawkeye Meal Share · Requests](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [Student Life Emergency Fund · Eligibility](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [Writing Center · Current booking entry](https://writingcenter.uiowa.edu/)
+- [Writing Center FAQ · Writing and presentations](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [Former Speaking Center · Move announcement](https://uiowa.mywconline.net/)
+- [Student Legal Services · Appointment instructions](https://studentlegal.uiowa.edu/schedule)

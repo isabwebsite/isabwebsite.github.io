@@ -3,29 +3,37 @@ lang: sw
 kind: ride
 slug: cid-arrival
 category: move
-title: Kutoka Cedar Rapids au Chicago O'Hare hadi Iowa City
-summary: Linganisha ndege ya kuelekea CID na moja hadi ORD, na upange safari kutoka kwa kuchukua mizigo hadi mlangoni pako.
-takeaway: Kwa CID, angalia tarehe za usafiri wa wanafunzi au uhifadhi usafiri wa ardhini. Kwa ORD, acha muda wa kufika kituo cha basi cha Chicago kilichochapishwa kwenye tiketi yako.
-edited: 2026-11-28
-checked: 2026-11-28
+title: Jinsi ya kufika Iowa City kutoka uwanja wa ndege wa Cedar Rapids au Chicago O’Hare
+summary: Kabla ya kukata tiketi ya ndege, angalia jinsi utakavyofika unakokwenda baada ya kutua na kuchukua mizigo.
+takeaway: Ukitua CID, angalia kama basi la wanafunzi litaenda chuoni siku hiyo. Ukitua ORD, hakikisha unajua anwani ya kituo ambako utapanda basi huko Chicago.
+edited: 2026-11-29
+checked: 2026-11-29
 url: https://international.uiowa.edu/ISSS/new-students/pre-arrival/travel-iowa-city
 site: Mwongozo wa usafiri wa ISSS
 tags: uwanja wa ndege, CID, ORD, Chicago, O'Hare, Cedar Rapids, USG, GPSG, usafiri wa mapumziko, 380 Express, Airport Express, Door E, kuwasili, kitabu cha mwongozo
 related: practical/housing-before-signing, ride/cedar-rapids-daytrip, ride/first-city-bus
 ---
 
-## Kutua katika Uwanja wa Ndege wa Mashariki mwa Iowa (CID)
+## Ukitua Cedar Rapids (CID)
 
-Angalia kama usafiri wa wanafunzi wa USG/GPSG unahudumia **tarehe na mwelekeo wako**. Hufanya kazi wakati wa madirisha ya mapumziko yaliyowekwa. Angalia tarehe ya mwisho ya kuhifadhi nafasi, sehemu ya kuchukuliwa na maagizo ya malipo kabla ya kuhesabu kiti. [Tazama kalenda ya usafiri wa wanafunzi](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program).
+Basi la wanafunzi la USG na GPSG hufanya safari siku maalumu mwanzoni na mwishoni mwa likizo za chuo. Tafuta safari ya kutoka uwanja wa ndege kwenda chuoni siku utakayotua. Kabla ya kuhifadhi nafasi, angalia tarehe ya mwisho ya kujiandikisha, mahali pa kupandia na jinsi ya kulipa.
 
-Kwa tarehe zingine, linganisha [chaguo za usafiri wa ardhini wa uwanja wa ndege](https://flycid.com/travel/ground-transportation/). Ukichagua Airport Express, subiri uthibitisho wa kuweka nafasi. Mhudumu huyo anaorodhesha Mlango wa Kudai Mizigo E kama sehemu yake ya kukutana katika CID. Waendeshaji wengine hutoa maagizo yao wenyewe. [Angalia maelezo ya kuchukua nafasi ya Airport Express](https://www.cidairportshuttle.com/how-it-works).
+[Ratiba ya basi la wanafunzi](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program)
 
-380 Express inaunganisha miji ya Cedar Rapids, Coralville na Iowa City. **Haiishii kwenye kituo cha CID.** Angalia [vituo](https://www.380express.com/routeandstops/) na [ratiba](https://www.380express.com/schedule/) ikiwa unafikiria kwa sehemu nyingine ya safari yako.
+Kwa siku nyingine, angalia kampuni za usafiri zilizoorodheshwa kwenye tovuti ya uwanja wa ndege. Ukichagua Airport Express, subiri barua pepe ya kuthibitisha nafasi yako. Utakutana na dereva kwenye mlango E wa ukumbi wa kuchukulia mizigo (Baggage Claim Door E). Ukisafiri na kampuni nyingine, fuata maelekezo yake.
 
-## Kutua Chicago O'Hare (ORD)
+[Usafiri kutoka uwanja wa ndege](https://flycid.com/travel/ground-transportation/) · [Mahali pa kupandia Airport Express](https://www.cidairportshuttle.com/how-it-works)
 
-Tafuta basi la kati ya miji kwa tarehe baada ya ndege yako kutua. Soma anwani zote mbili za vituo kabla ya kununua. Tikiti iliyoandikwa "Chicago" inaweza kuondoka kutoka kituo cha katikati mwa jiji. Toa muda wa kukusanya mizigo, taratibu zozote za kuwasili na uhamisho hadi kituo cha basi. Angalia kama mahali pa kwenda ni Iowa City au Coralville iliyo karibu. [Angalia chaguzi za basi la Chicago-Iowa City](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia).
+Basi la 380 Express hupitia Cedar Rapids, Coralville na Iowa City. Halisimami kwenye jengo la abiria la CID. Ukitaka kulitumia baadaye safarini, angalia vituo na ratiba yake.
 
-## Safari ya mwisho hadi mlangoni pako
+[Vituo vya 380 Express](https://www.380express.com/routeandstops/) · [Ratiba ya 380 Express](https://www.380express.com/schedule/)
 
-Hifadhi anwani kamili ya mtaa, maagizo ya kuingia na uthibitisho wowote wa safari nje ya mtandao. Uliza kuhusu mizigo na safari za ndege zilizochelewa kabla ya kulipa. Ukitarajia kufika baada ya dawati la ufunguo kufungwa, panga jinsi ya kuingia kabla ya kuondoka.
+## Ukitua Chicago O’Hare (ORD)
+
+Chagua basi utakaloweza kuwahi baada ya ndege kutua. Tiketi inaweza kuonyesha Chicago, lakini basi likaondoka katikati ya jiji. Kabla ya kununua tiketi, hakikisha unajua anwani ya kituo cha kuondokea na kama utashukia Iowa City au Coralville. Panga muda wa kupitia ukaguzi wa uhamiaji ikihitajika, kuchukua mizigo na kufika kituoni.
+
+[Mabasi kutoka Chicago](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia)
+
+## Kupata funguo ukifika
+
+Hifadhi anwani kamili, maelekezo ya kuingia mahali utakapokaa na uthibitisho wa usafiri kwenye simu ili uyaone hata bila intaneti. Kabla ya kulipa, uliza kuhusu mizigo na utaratibu wa kufuata iwapo ndege itachelewa. Ukifika baada ya ofisi kufungwa, panga mapema jinsi utakavyopata funguo.

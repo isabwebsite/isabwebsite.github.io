@@ -6,7 +6,7 @@ category: move
 title: Linganisha kibali cha maegesho na ratiba yako halisi
 summary: Linganisha kibali na chako kustahiki, sahani na ratiba ya kila siku. Angalia tarehe zake na masharti ya kughairi kabla ya kununua.
 takeaway: Njia kamili ya ununuzi, kutoka kwa ustahiki wa mwanafunzi na maelezo ya gari hadi bili ya muhula, ufikiaji wa usiku na kughairiwa.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: Vibali vya maegesho · Jiji la Iowa
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ Kwa safari fupi ya katikati mwa jiji au maktaba, kuchagua njia panda inayofaa za
 
 ## Vyanzo na viungo muhimu
 
-- [Chuo · Ustahiki wa mwanafunzi, kuagiza na bili / Usajili wa wanafunzi](https://transportation.uiowa.edu/parking/student-parking)
-- [Kampasi · Tovuti ya Maegesho / 校园停车购证入口](https://parking.uiowa.edu/)
-- [Kampasi · Uagizaji wa tovuti na mafunzo ya gari / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [Kampasi · Sahani na vibali pepe / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [Chuo · Kustahiki kwa Nafasi 85 / Mengi 85 通勤许可资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [Kampasi · Jedwali la viwango vya sasa / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [Kampasi · Sheria za Wikendi ya Usiku wa Mwanafunzi / 学生夜间周末许可规则](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [Jiji la Iowa · Vibali na njia ya kununua ofisi / 城市许可与办理入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [Iowa City · Msimbo wa ada ya sasa ya maegesho / 城市现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [Jiji la Iowa · Maeneo njia panda na hatua za malipo / 停车楼位置和缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [Chuo · Ustahiki wa mwanafunzi, kuagiza na bili](https://transportation.uiowa.edu/parking/student-parking)
+- [Kampasi · Tovuti ya Maegesho](https://parking.uiowa.edu/)
+- [Kampasi · Uagizaji wa tovuti na mafunzo ya gari](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [Kampasi · Sahani na vibali pepe](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [Chuo · Kustahiki kwa Nafasi 85](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Kampasi · Jedwali la viwango vya sasa](https://transportation.uiowa.edu/parking-rates)
+- [Kampasi · Sheria za Wikendi ya Usiku wa Mwanafunzi](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [Jiji la Iowa · Vibali na njia ya kununua ofisi](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [Iowa City · Msimbo wa ada ya sasa ya maegesho](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [Jiji la Iowa · Maeneo njia panda na hatua za malipo](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)

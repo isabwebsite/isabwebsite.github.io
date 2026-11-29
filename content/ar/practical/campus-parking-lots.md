@@ -5,8 +5,8 @@ slug: campus-parking-lots
 category: move
 title: أماكن ركن السيارات لرحلاتك اليومية
 summary: فكّر جيدًا في المشي، واستخدام خدمة النقل، والعودة إلى المنزل قبل مقارنة مواقع مواقف السيارات، وشروطها، وتكلفتها.
-takeaway: قارن بين المواقف 85، 65، 55، 56، 38، و39 من حيث الموقع وشروطها، ثم اربط الموقف بالمبنى الذي تستخدمه فعليًا. قارن بين المواقف 85، 65، 55، 56، 38، و39 من حيث الموقع وشروطها، ثم اربط الموقف بالمبنى الذي تستخدمه فعليًا.
-edited: 2026-11-06
+takeaway: قارن بين المواقف 85، 65، 55، 56، 38، و39 من حيث الموقع وشروطها، ثم اربط الموقف بالمبنى الذي تستخدمه فعليًا.
+edited: 2026-11-29
 checked: 2026-10-18
 site: مواقف سيارات واجهة المستخدم · المرافق
 url: https://transportation.uiowa.edu/parking/facilities
@@ -35,7 +35,7 @@ related: practical/parking-permit-notes
 | ٣٩ · تخزين هوكاي | أوقف سيارتك في سكن الطلاب غرب الحرم الجامعي | لطلاب سكن الطلاب الحاليين فقط | $55 / $247.50 |
 
 - [افتح خريطة مواقف السيارات التفاعلية في الحرم الجامعي](https://experience.arcgis.com/experience/2fe7b2488d43433cb387e72238f96152)
-- [جدول أسعار تصاريح الطلاب الحالي](https://transportation.uiowa.edu/parking-rates)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
 
 ## الموقف رقم ٨٥ · هوكاي: أقل سعر للمواصلات هنا، مع إمكانية استخدام الحافلة
 
@@ -47,8 +47,8 @@ related: practical/parking-permit-notes
 
 ![صفحة موقف السيارات الرسمية في الحرم الجامعي: الموقع، رقم الموقف، ومعلومات الاستخدام؛ تم التقاط صورة للصفحة بتاريخ ١٨ أكتوبر ٢٠٢٦.](/assets/journal/campus-lot85.jpg)
 
-- [موقع الموقف رقم ٨٥/٣٩، خريطة التوزيع، والمأوى الحالي](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [أهلية طلاب جامعة هوك آي للتنقل](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [موقع الموقف رقم ٨٥](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
 
 ## الموقف رقم ٦٥ · فينكباين: قارنه ضمن برنامجك اليومي في الحرم الجامعي الغربي
 
@@ -60,8 +60,8 @@ related: practical/parking-permit-notes
 
 ![صفحة موقف السيارات الرسمية في الحرم الجامعي: الموقع، رقم الموقف، ومعلومات الاستخدام؛ تم التقاط صورة للصفحة بتاريخ ١٨ أكتوبر ٢٠٢٦.](/assets/journal/campus-lot65.jpg)
 
-- [موقع فينكباين، صورة، وركن الدفع العام](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [أهلية الحصول على تصريح فينكباين للطلاب](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
 
 ## الموقف 55 · هانشر: مفيد للمقارنة مع الحرم الجامعي للفنون، ولكن تحقق من الأهلية
 
@@ -73,19 +73,19 @@ related: practical/parking-permit-notes
 
 ![صفحة موقف السيارات الرسمية في الحرم الجامعي: الموقع، رقم الموقف، ومعلومات الاستخدام؛ تم التقاط صورة للصفحة بتاريخ ١٨ أكتوبر ٢٠٢٦.](/assets/journal/campus-lot55.jpg)
 
-- [معلومات عن موقع موقف هانشر ومرافقه](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [اقرأ شروط أهلية الطلاب في هانشر](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [مواعيد خدمة 54 هانشر - طريق نيوتن](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
 ## هل تسكن في سكن جامعي؟ اطلع على خدمات التخزين والمنتجات الخاصة بالسكن
 
 بالنسبة لسيارة السكن الجامعي المستخدمة بشكل أساسي للتسوق والرحلات، قارن بين خدمات التخزين ومسافة الوصول لاستلام السيارة. يتطلب استخدام موقف التخزين رقم 39 في هاوكاي الإقامة الحالية في سكن الجامعة؛ وتنتهي هذه الأهلية عند الانتقال. يُشترى هذا الموقف بشكل منفصل عن موقف السيارات رقم 85 المخصص للطلاب، على الرغم من أنهما يقعان في نفس الموقع الكبير.
 
-الموقف خلف مايفلاور هو الموقف رقم 56، وليس 54. يمكن لسكان مايفلاور الحاليين شراء هذا الموقف واستخدام بطاقة دخول البوابة؛ وعند نفاد المساحة، يُرجى استخدام قائمة الانتظار في البوابة الإلكترونية. رهناً بتوفر المساحة، قد يُعرض على سكان مايفلاور موقف التخزين رقم 38 في مايفلاور. كما يتوفر للموقف رقم 38 موقف منفصل لسكان باركلاون، لذا فإن اسم الموقف الكامل يوضح الترتيب. يتطلب الانتقال من مايفلاور تغيير التصريح؛ وتشرح الصفحة كيفية استبداله بموقف هاوكاي للتخزين. يتوفر موقف التخزين رقم 38 في هاوكاي بشكل منفصل لسكان باركلاون، لذا فإن اسم الموقف الكامل يوضح الترتيب.
+الموقف خلف مايفلاور هو الموقف رقم 56، وليس 54. يمكن لسكان مايفلاور الحاليين شراء هذا الموقف واستخدام بطاقة دخول البوابة؛ وعند نفاد المساحة، يُرجى استخدام قائمة الانتظار في البوابة الإلكترونية. رهناً بتوفر المساحة، قد يُعرض على سكان مايفلاور موقف التخزين رقم 38 في مايفلاور. كما يتوفر للموقف رقم 38 موقف منفصل لسكان باركلاون، لذا فإن اسم الموقف الكامل يوضح الترتيب. يتطلب الانتقال من مايفلاور تغيير التصريح؛ وتشرح الصفحة كيفية استبداله بموقف هاوكاي للتخزين.
 
-- [قواعد موقف التخزين رقم 39 في سكن الطلاب (هاوكاي)](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
 - [قوائم انتظار موقفَي التخزين رقم 56 و38 في مايفلاور](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [اختر سكنك الطلابي/تصنيفك](https://transportation.uiowa.edu/parking/student-parking)
+- [اختر سكنك الطلابي](https://transportation.uiowa.edu/parking/student-parking)
 
 ## هل ستأتي بالسيارة للدراسة فقط؟ قارن أسعار مواقف السيارات بالساعة
 
@@ -95,7 +95,7 @@ related: practical/parking-permit-notes
 
 - [الدخول والدفع إلى موقف المكتبة رقم 3](https://transportation.uiowa.edu/parking/facilities/library-lot)
 - [الدخول والدفع إلى موقف السيارات رقم 60 في مبنى IMU](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [رابط مواقف السيارات العامة في الحرم الجامعي ومعلومات التوافر المباشر](https://transportation.uiowa.edu/parking/facilities)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
 
 ## بعد الشراء: رقم لوحة سيارتك والمنطقة الصحيحة وحافلة العودة كلها مهمة
 
@@ -111,28 +111,28 @@ related: practical/parking-permit-notes
 
 يمكن لطالب دراسات عليا لديه مختبر في الحرم الجامعي الغربي مقارنة خياري 65 و85 من حيث مواعيد الوصول الصباحية والمسائية. كما يمكن لطالب جامعي مؤهل يتنقل من خارج حدود المدينة إلى محاضرات الفنون مقارنة خياري 55 و85، بما في ذلك المسافة المتبقية سيرًا على الأقدام. أما طالب السكن الجامعي الذي يستخدم سيارته بشكل أساسي لشراء البقالة، فيمكنه مقارنة إمكانية الوصول إلى مواقف السيارات والمسافة اللازمة لاستعادة السيارة. وينبغي على الطالب الجامعي المقيم داخل مدينة آيوا/كورالفيل التحقق من خيارات النقل العام والخيارات المتاحة بالساعة، مع التأكد من الشروط التي تسمح بها فئة الطالب الخاصة به. تساعد هذه الأمثلة في توضيح المقارنة؛ مع العلم أن التوافر يختلف باختلاف المنتج.
 
-عند الاتصال بقسم المواقف والنقل على الرقم 319-335-1475، يُرجى تجهيز معلوماتك الشخصية (كطالب)، وعنوانك الحالي الكامل، ومكان الموقف الذي ترغب في ركن السيارة فيه، وأبكر موعد للوصول وآخر موعد للمغادرة. استفسر عن أهليتك لهذا المنتج تحديدًا، أو عن بديل لموقف كامل، أو عن أي تصريح إضافي للمساء أو عطلة نهاية الأسبوع. بمجرد تحديد الموقع، ستجد في مذكرة شراء التصريح المرفقة شرحًا لكيفية استخدام البوابة الإلكترونية، والدفع، والإلغاء. اسأل عن أهليتك لهذا المنتج تحديدًا، أو عن بديل لموقف كامل، أو عن أي تصريح إضافي للمساء أو عطلة نهاية الأسبوع.
+عند الاتصال بقسم المواقف والنقل على الرقم 319-335-1475، يُرجى تجهيز معلوماتك الشخصية (كطالب)، وعنوانك الحالي الكامل، ومكان الموقف الذي ترغب في ركن السيارة فيه، وأبكر موعد للوصول وآخر موعد للمغادرة. استفسر عن أهليتك لهذا المنتج تحديدًا، أو عن بديل لموقف كامل، أو عن أي تصريح إضافي للمساء أو عطلة نهاية الأسبوع. بمجرد تحديد الموقع، ستجد في مذكرة شراء التصريح المرفقة شرحًا لكيفية استخدام البوابة الإلكترونية، والدفع، والإلغاء.
 
 - [نقطة انطلاق مواقف الطلاب الرسمية](https://transportation.uiowa.edu/parking/student-parking)
 - [بوابة المواقف: عرض المنتجات المتاحة](https://parking.uiowa.edu/)
 
-> تم التحرير بشكل مستقل بواسطة ISAB · تم التحقق من المصادر في 18 أكتوبر 2026. تتولى الجامعة إدارة مواقف السيارات في الحرم الجامعي؛ يشرح هذا الدليل الخيارات المتاحة من وجهة نظر الطالب. يُرجى التأكد من الأهلية الحالية، وتوافر المواقف، والأسعار، والقيود اليومية مع الجهة المشغلة قبل الشراء. نقطة انطلاق مواقف الطلاب الرسمية يشرح هذا الدليل الخيارات المتاحة من وجهة نظر الطالب.
+> تم التحرير بشكل مستقل بواسطة ISAB · تم التحقق من المصادر في 18 أكتوبر 2026. تتولى الجامعة إدارة مواقف السيارات في الحرم الجامعي؛ يشرح هذا الدليل الخيارات المتاحة من وجهة نظر الطالب. يُرجى التأكد من الأهلية الحالية، وتوافر المواقف، والأسعار، والقيود اليومية مع الجهة المشغلة قبل الشراء.
 
 ## مصادر وروابط مفيدة
 
-- [مرافق وقوف السيارات في الحرم الجامعي](https://transportation.uiowa.edu/parking/facilities)
-- [تصنيفات مواقف السيارات للطلاب / 学生身份与住宿分类](https://transportation.uiowa.edu/parking/student-parking)
-- [معدلات تصاريح الطلاب للسنة المالية 2027 / 2026 في 7 أيام عمل](https://transportation.uiowa.edu/parking-rates)
-- [Hawkeye للركاب والتخزين / المجموعة 85 إلى 39 شخصًا](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [الطالب هوك ركاب / المجموعة 85 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [فينكباين كوميوتر / الكثير 65 设施](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [الطالب فينكباين / المجموعة 65 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
-- [هانشر / لوط 55 设施](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [الطالب هانشر / المجموعة 55 资格原文](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
-- [تخزين هوك / المجموعة 39 住校存车](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
-- [ماي فلاور / لوط 56 与 38 产品](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [قطعة المكتبة / القطعة 3 图书馆临停](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [منحدر اتحاد آيوا التذكاري / IMU Lot 60 اليوم](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [طرق CAMBUS وتقويم الخدمة / 公交路线与服务日历](https://transportation.uiowa.edu/cambus/routes)
-- [54 طريق هانشر-نيوتن / هانشر](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
-- [مكوكات كرة القدم والتحويلات 2026 / 比赛日接驳与绕行](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
+- [تصنيفات مواقف السيارات للطلاب](https://transportation.uiowa.edu/parking/student-parking)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
+- [Hawkeye للركاب والتخزين](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [ماي فلاور](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
+- [قطعة المكتبة](https://transportation.uiowa.edu/parking/facilities/library-lot)
+- [منحدر اتحاد آيوا التذكاري](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [طرق CAMBUS وتقويم الخدمة](https://transportation.uiowa.edu/cambus/routes)
+- [54 طريق هانشر-نيوتن](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
+- [مكوكات كرة القدم والتحويلات 2026](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)

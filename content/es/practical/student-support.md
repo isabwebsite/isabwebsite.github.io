@@ -6,7 +6,7 @@ category: care
 title: Por dónde empezar cuando la vida cotidiana se vuelve difícil
 summary: Encuentre una ruta para dificultades inesperadas, apoyo alimentario y alimentario, redacción, presentaciones y preguntas legales.
 takeaway: Encuentre una ruta para dificultades inesperadas, apoyo alimentario y alimentario, redacción, presentaciones y preguntas legales.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Rutas de apoyo al estudiante
 url: https://dos.uiowa.edu/assistance
@@ -74,7 +74,7 @@ Los enlaces de manuales antiguos pueden dirigir a un calendario independiente de
 - [Preguntas frecuentes del Centro de Escritura · Qué llevar y apoyo para presentaciones](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
 - [Antiguo Centro de Oratoria · Aviso sobre el traslado](https://uiowa.mywconline.net/)
 
-## ¿Tienes un contrato de arrendamiento u otra pregunta legal? Solicita una consulta con los Servicios Legales Estudiantiles
+## Student Legal Services: consultas sobre alquileres y otros asuntos legales
 
 Los Servicios Legales Estudiantiles ofrecen a los estudiantes matriculados consultas gratuitas con abogados colegiados, tanto presenciales como por Zoom. En su página de citas, debes enviar un correo electrónico a student-legal@uiowa.edu con una descripción del problema y tu número de identificación estudiantil, y luego completar el proceso de admisión. Puedes proporcionar contratos de arrendamiento, mensajes o fotografías relevantes directamente al servicio antes de la reunión.
 
@@ -92,13 +92,13 @@ Utilice los canales de citas, carga de documentos y contacto de cada proveedor p
 
 ## Fuentes y enlaces útiles
 
-- [Atención y asistencia al estudiante · Soporte y contacto / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [Necesidades Básicas · Asesor y recursos / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Despensa de alimentos · Reglas y horarios de visita actuales / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [Preguntas frecuentes sobre Food Pantry · Elegibilidad / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Compartir comida Hawkeye · Solicitudes / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [Fondo de Emergencia para Vida Estudiantil · Elegibilidad / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [Centro de escritura · Entrada de reserva actual / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [Preguntas frecuentes sobre el Centro de escritura · Redacción y presentaciones / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [Antiguo centro de oratoria · Anuncio de traslado / 迁移公告](https://uiowa.mywconline.net/)
-- [Servicios legales para estudiantes · Instrucciones para citas / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [Atención y asistencia al estudiante · Soporte y contacto](https://dos.uiowa.edu/assistance)
+- [Necesidades Básicas · Asesor y recursos](https://dos.uiowa.edu/basic-needs)
+- [Despensa de alimentos · Reglas y horarios de visita actuales](https://foodpantry.org.uiowa.edu/)
+- [Preguntas frecuentes sobre Food Pantry · Elegibilidad](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Compartir comida Hawkeye · Solicitudes](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [Fondo de Emergencia para Vida Estudiantil · Elegibilidad](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [Centro de escritura · Entrada de reserva actual](https://writingcenter.uiowa.edu/)
+- [Preguntas frecuentes sobre el Centro de escritura · Redacción y presentaciones](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [Antiguo centro de oratoria · Anuncio de traslado](https://uiowa.mywconline.net/)
+- [Servicios legales para estudiantes · Instrucciones para citas](https://studentlegal.uiowa.edu/schedule)

@@ -6,7 +6,7 @@ category: weekend
 title: Three parks for a change of pace
 summary: City Park for a flexible walk, Terry Trueblood for a lake loop, Hickory Hill for woodland paths, plus practical return-trip and rental details.
 takeaway: City Park for a flexible walk, Terry Trueblood for a lake loop, Hickory Hill for woodland paths, plus practical return-trip and rental details.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Iowa City outdoor notes
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ If renting equipment, make the reservation and transport arrangements before inv
 
 ## Sources & useful links
 
-- [Iowa City · Parks, maps and current notices / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [Iowa City · City Park / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [Iowa City · Park directory / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [Iowa City · South District plan / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [Recreation · Outdoor Rental Center / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [Iowa City · Parks, maps and current notices](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [Iowa City · City Park](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [Iowa City · Park directory](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [Iowa City · South District plan](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [Recreation · Outdoor Rental Center](https://recserv.uiowa.edu/outdoor-rental-center)

@@ -6,7 +6,7 @@ category: weekend
 title: 기분 전환을 위한 세 곳의 공원
 summary: 자유로운 산책을 위한 시티 파크, 호수를 따라 걷는 테리 트루블러드, 숲길을 즐길 수 있는 히코리 힐, 그리고 편리한 왕복 경로 및 장비 대여 정보까지 제공합니다.
 takeaway: 자유로운 산책을 위한 시티 파크, 호수를 따라 걷는 테리 트루블러드, 숲길을 즐길 수 있는 히코리 힐, 그리고 편리한 왕복 경로 및 장비 대여 정보까지 제공합니다.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · 아이오와 시티 야외 활동 정보
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ related:
 
 ## 출처 및 유용한 링크
 
-- [아이오와 시티 · 공원, 지도 및 최신 공지 사항 / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [아이오와 시티 · 도시 공원 / citycity公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [아이오와 시티 · 공원 디렉토리 / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [아이오와시티 · 남부지구 계획 / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [레크리에이션 · 야외 대여 센터 / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [아이오와 시티 · 공원, 지도 및 최신 공지 사항](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [아이오와 시티 · 도시 공원](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [아이오와 시티 · 공원 디렉토리](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [아이오와시티 · 남부지구 계획](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [레크리에이션 · 야외 대여 센터](https://recserv.uiowa.edu/outdoor-rental-center)

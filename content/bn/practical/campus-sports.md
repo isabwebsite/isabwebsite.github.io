@@ -6,7 +6,7 @@ category: weekend
 title: আপনার সপ্তাহের সাথে খাপ খায় এমন একটি উপায় খুঁজে বের করুন
 summary: সঠিক বিল্ডিং খুঁজুন, আপনার সদস্যতা পরীক্ষা করুন, একটি সাঁতার বা ক্লাসের জন্য প্যাক করুন এবং অন্তর্মুখী খেলাধুলার জন্য আলাদা সাইন-আপ বুঝুন।
 takeaway: সঠিক বিল্ডিং খুঁজুন, আপনার সদস্যতা পরীক্ষা করুন, একটি সাঁতার বা ক্লাসের জন্য প্যাক করুন এবং অন্তর্মুখী খেলাধুলার জন্য আলাদা সাইন-আপ বুঝুন।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · ক্যাম্পাস বিনোদন নোট
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ related:
 
 ## উৎস ও দরকারি লিঙ্ক
 
-- [CRWC · সুবিধা এবং সময় / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [ফিল্ড হাউস · আদালত এবং অবস্থান / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [বিনোদন · সদস্যপদ / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [বিনোদন · অফিসিয়াল অ্যাপ / 官方 অ্যাপ](https://recserv.uiowa.edu/RecServApp)
-- [জলজ · পুল সময়সূচী / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [গ্রুপ ফিটনেস · অংশগ্রহণ / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [অন্তর্মুখী খেলাধুলা · নিবন্ধন এবং ফি / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [স্পোর্ট ক্লাব · সক্রিয় ডিরেক্টরি / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · সুবিধা এবং সময়](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [ফিল্ড হাউস · আদালত এবং অবস্থান](https://recserv.uiowa.edu/field-house)
+- [বিনোদন · সদস্যপদ](https://recserv.uiowa.edu/memberships)
+- [বিনোদন · অফিসিয়াল অ্যাপ](https://recserv.uiowa.edu/RecServApp)
+- [জলজ · পুল সময়সূচী](https://recserv.uiowa.edu/aquatics)
+- [গ্রুপ ফিটনেস · অংশগ্রহণ](https://recserv.uiowa.edu/groupfit)
+- [অন্তর্মুখী খেলাধুলা · নিবন্ধন এবং ফি](https://recserv.uiowa.edu/intramural-sports)
+- [স্পোর্ট ক্লাব · সক্রিয় ডিরেক্টরি](https://recserv.uiowa.edu/sport-clubs)

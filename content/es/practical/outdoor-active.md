@@ -6,7 +6,7 @@ category: weekend
 title: Tres parques para un cambio de aires
 summary: Parque de la Ciudad para un paseo flexible, Terry Trueblood para un circuito alrededor del lago, Hickory Hill para senderos boscosos, además de información práctica sobre el viaje de regreso y el alquiler.
 takeaway: Parque de la Ciudad para un paseo flexible, Terry Trueblood para un circuito alrededor del lago, Hickory Hill para senderos boscosos, además de información práctica sobre el viaje de regreso y el alquiler.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Notas sobre actividades al aire libre en Iowa City
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ Si va a alquilar equipo, haga la reserva y organice el transporte antes de invit
 
 ## Fuentes y enlaces útiles
 
-- [Iowa City · Parques, mapas y avisos actuales / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [Iowa City · Parque de la ciudad / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [Iowa City · Directorio de parques / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [Iowa City · Plan del Distrito Sur / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [Recreación · Centro de alquiler al aire libre / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [Iowa City · Parques, mapas y avisos actuales](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [Iowa City · Parque de la ciudad](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [Iowa City · Directorio de parques](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [Iowa City · Plan del Distrito Sur](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [Recreación · Centro de alquiler al aire libre](https://recserv.uiowa.edu/outdoor-rental-center)

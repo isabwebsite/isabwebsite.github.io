@@ -42,7 +42,7 @@ Du 1er septembre 2026 au 31 août 2027, la prime mensuelle complète publiée po
 
 - [Prestations · Tarifs actuels de l'assurance étudiante](https://hr.uiowa.edu/benefits/ui-student-insurance/student-insurance-overview/student-insurance-premium-rates)
 
-## L'obtention d'une bourse d'assistant n'a d'incidence sur la prime que si les conditions d'admissibilité et le calendrier sont réunis.
+## Poste d’assistant : qui a droit à une aide pour l’assurance, et à partir de quand ?
 
 Les étudiants de cycles supérieurs inscrits peuvent bénéficier d'une contribution universitaire s'ils occupent un poste d'assistant à temps partiel (au moins 25 %) ou s'ils reçoivent une bourse d'au moins 5 000 $ par semestre ou 10 000 $ par année universitaire. Aux tarifs actuels applicables aux étudiants seulement, un étudiant de cycles supérieurs salarié admissible paie 31,20 $ par mois pour le régime SHIP ou 49,50 $ pour le régime UIGRADCare, plus 3,75 $ s'il choisit l'assurance dentaire. Le service des avantages sociaux précise que la contribution débute le premier jour du mois suivant la nomination et l'inscription sur MyUI. Veuillez confirmer ces informations auprès de votre département et du service des avantages sociaux ; une prise d'effet en août peut entraîner une prise d'effet au tarif plein dès le premier mois.
 

@@ -6,7 +6,7 @@ category: move
 title: अपने वास्तविक पार्किंग परमिट से मिलान करें अनुसूची
 summary: परमिट को अपनी पात्रता, प्लेट और दैनिक कार्यक्रम से मिलाएं। खरीदने से पहले इसकी तारीखें और रद्दीकरण की शर्तें जांच लें।
 takeaway: छात्र पात्रता और वाहन विवरण से लेकर सेमेस्टर बिलिंग, रात्रि प्रवेश और रद्दीकरण तक एक संपूर्ण खरीद मार्ग।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: पार्किंग परमिट · आयोवा सिटी
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ related: practical/campus-parking-lots
 
 ## स्रोत और उपयोगी लिंक
 
-- [कैंपस · छात्र पात्रता, ऑर्डर और बिलिंग / 校园学生购证说明](https://transportation.uiowa.edu/parking/student-parking)
-- [कैम्पस · पार्किंग पोर्टल / 校园停车购证入口](https://parking.uiowa.edu/)
-- [कैम्पस · पोर्टल ऑर्डरिंग और वाहन ट्यूटोरियल / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [कैम्पस · प्लेट्स और वर्चुअल परमिट / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [कैम्पस · लॉट 85 पात्रता / लॉट 85 通勤许可资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [कैम्पस · वर्तमान दर तालिका / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [कैम्पस · छात्र रात्रि सप्ताहांत नियम / 学生夜间周末许可规则](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [आयोवा सिटी · परमिट और कार्यालय खरीद मार्ग / 城市许可与办理入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [आयोवा सिटी · वर्तमान पार्किंग शुल्क कोड / 城市现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [आयोवा शहर · रैंप स्थान और भुगतान चरण / 停车楼位置和缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [कैंपस · छात्र पात्रता, ऑर्डर और बिलिंग](https://transportation.uiowa.edu/parking/student-parking)
+- [कैम्पस · पार्किंग पोर्टल](https://parking.uiowa.edu/)
+- [कैम्पस · पोर्टल ऑर्डरिंग और वाहन ट्यूटोरियल](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [कैम्पस · प्लेट्स और वर्चुअल परमिट](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [कैम्पस · लॉट 85 पात्रता](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [कैम्पस · वर्तमान दर तालिका](https://transportation.uiowa.edu/parking-rates)
+- [कैम्पस · छात्र रात्रि सप्ताहांत नियम](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [आयोवा सिटी · परमिट और कार्यालय खरीद मार्ग](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [आयोवा सिटी · वर्तमान पार्किंग शुल्क कोड](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [आयोवा शहर · रैंप स्थान और भुगतान चरण](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)

@@ -6,7 +6,7 @@ category: care
 title: जब रोजमर्रा की जिंदगी मुश्किल हो जाए तो कहां से शुरू करें?
 summary: अप्रत्याशित कठिनाइयों, भोजन और भोजन सहायता, लेखन, प्रस्तुतियों और कानूनी प्रश्नों के लिए मार्ग खोजें।
 takeaway: अप्रत्याशित कठिनाइयों, भोजन और भोजन सहायता, लेखन, प्रस्तुतियों और कानूनी प्रश्नों के लिए मार्ग खोजें।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: आईएसएबी · छात्र सहायता मार्ग
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ related:
 
 ## स्रोत और उपयोगी लिंक
 
-- [विद्यार्थी की देखभाल और सहायता · सहायता और संपर्क / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [बुनियादी जरूरतें · सलाहकार और संसाधन / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [फ़ूड पैंट्री · वर्तमान विज़िट नियम और घंटे / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [फ़ूड पैंट्री अक्सर पूछे जाने वाले प्रश्न · पात्रता / विवरण](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [हॉकआई भोजन शेयर · अनुरोध / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [छात्र जीवन आपातकालीन निधि · पात्रता / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [लेखन केंद्र · वर्तमान बुकिंग प्रविष्टि / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [लेखन केंद्र अक्सर पूछे जाने वाले प्रश्न · लेखन और प्रस्तुतियाँ / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [पूर्व भाषण केंद्र · स्थानांतरण घोषणा / 迁移公告](https://uiowa.mywconline.net/)
-- [छात्र कानूनी सेवाएँ · नियुक्ति निर्देश / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [विद्यार्थी की देखभाल और सहायता · सहायता और संपर्क](https://dos.uiowa.edu/assistance)
+- [बुनियादी जरूरतें · सलाहकार और संसाधन](https://dos.uiowa.edu/basic-needs)
+- [फ़ूड पैंट्री · वर्तमान विज़िट नियम और घंटे](https://foodpantry.org.uiowa.edu/)
+- [फ़ूड पैंट्री अक्सर पूछे जाने वाले प्रश्न · पात्रता](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [हॉकआई भोजन शेयर · अनुरोध](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [छात्र जीवन आपातकालीन निधि · पात्रता](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [लेखन केंद्र · वर्तमान बुकिंग प्रविष्टि](https://writingcenter.uiowa.edu/)
+- [लेखन केंद्र अक्सर पूछे जाने वाले प्रश्न · लेखन और प्रस्तुतियाँ](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [पूर्व भाषण केंद्र · स्थानांतरण घोषणा](https://uiowa.mywconline.net/)
+- [छात्र कानूनी सेवाएँ · नियुक्ति निर्देश](https://studentlegal.uiowa.edu/schedule)

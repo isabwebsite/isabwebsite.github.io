@@ -6,7 +6,7 @@ category: weekend
 title: Bustani tatu za kubadilisha mwendo
 summary: Bustani ya Jiji kwa ajili ya kutembea kwa urahisi, Terry Trueblood kwa ajili ya mzunguko wa ziwa, Hickory Hill kwa njia za misitu, pamoja na maelezo ya safari ya kurudi na kukodisha.
 takeaway: Bustani ya Jiji kwa ajili ya kutembea kwa urahisi, Terry Trueblood kwa ajili ya mzunguko wa ziwa, Hickory Hill kwa njia za misitu, pamoja na maelezo ya safari ya kurudi na kukodisha.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Maelezo ya nje ya Jiji la Iowa
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ Ikiwa unakodisha vifaa, fanya mipango ya kuhifadhi nafasi na usafiri kabla ya ku
 
 ## Vyanzo na viungo muhimu
 
-- [Iowa City · Viwanja, ramani na arifa za sasa / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [Jiji la Iowa · Mbuga ya Jiji / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [Jiji la Iowa · Saraka ya Hifadhi / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [Jiji la Iowa · Mpango wa Wilaya ya Kusini / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [Burudani · Kituo cha Kukodisha kwa Nje / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [Iowa City · Viwanja, ramani na arifa za sasa](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [Jiji la Iowa · Mbuga ya Jiji](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [Jiji la Iowa · Saraka ya Hifadhi](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [Jiji la Iowa · Mpango wa Wilaya ya Kusini](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [Burudani · Kituo cha Kukodisha kwa Nje](https://recserv.uiowa.edu/outdoor-rental-center)

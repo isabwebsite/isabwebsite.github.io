@@ -6,7 +6,7 @@ category: weekend
 title: Tìm cách di chuyển phù hợp với tuần của bạn
 summary: Tìm tòa nhà phù hợp, kiểm tra tư cách thành viên của bạn, chuẩn bị đồ đi bơi hoặc tham gia lớp học và hiểu cách đăng ký riêng cho các môn thể thao nội bộ.
 takeaway: Tìm tòa nhà phù hợp, kiểm tra tư cách thành viên của bạn, chuẩn bị đồ đi bơi hoặc tham gia lớp học và hiểu cách đăng ký riêng cho các môn thể thao nội bộ.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Ghi chú giải trí trong khuôn viên trường
 url: https://recserv.uiowa.edu/
@@ -19,7 +19,7 @@ related:
 
 Các hoạt động thể thao trong khuôn viên trường có thể phù hợp với lịch trình hàng tuần mà không cần tham gia đội tuyển thi đấu. Bạn có thể sử dụng máy chạy bộ giữa các giờ học, bơi sau giờ thực hành hoặc thử một lớp học nhóm với bạn bè. Điểm khởi đầu hữu ích là hoạt động và ngày bạn muốn tham gia: điều đó sẽ xác định tòa nhà, giờ mở cửa và bất kỳ đăng ký bổ sung nào. Hướng dẫn ISAB này sẽ hướng dẫn bạn qua các lựa chọn đó để chuyến thăm đầu tiên của bạn cảm thấy quen thuộc.
 
-## Trung tâm Thể thao và Sức khỏe Sinh viên (CRWC) dành cho việc tập luyện ở khu vực trung tâm; Nhà thi đấu (Field House) dành cho các hoạt động ở phía tây khuôn viên trường
+## Tập luyện ở đâu? CRWC ở trung tâm, Field House ở phía tây khuôn viên trường
 
 Trung tâm Thể thao và Sức khỏe Sinh viên, thường được viết tắt là CRWC, nằm ở số 309 đường S Madison. Nơi đây kết hợp các thiết bị tập luyện sức mạnh và tim mạch, đường chạy trong nhà, sân thể thao, phòng học nhóm và bể bơi, vì vậy đây là một địa điểm lý tưởng để khám phá nếu bạn học tập gần trung tâm thành phố. Nhà thi đấu (Field House), ở số 225 đường S Grand Avenue phía tây khuôn viên trường, cũng có không gian tập thể dục và nhiều sân thể thao, bao gồm cả khu vực cầu lông/pickleball. Các sân thể thao có thể sử dụng tự do khi không được đặt trước cho các chương trình.
 
@@ -90,11 +90,11 @@ Nếu máy móc, trang đặt chỗ hoặc thông báo về điều kiện tham 
 
 ## Nguồn & liên kết hữu ích
 
-- [CRWC · Cơ sở vật chất và giờ làm việc / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Field House · Tòa án và địa điểm / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Giải trí · Tư cách thành viên / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Giải trí · Ứng dụng chính thức / Ứng dụng 官方](https://recserv.uiowa.edu/RecServApp)
-- [Thể thao dưới nước · Lịch trình bơi lội / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Nhóm Fitness · Tham gia / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Thể thao nội bộ · Đăng ký và lệ phí / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Câu lạc bộ thể thao · Active Directory / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Cơ sở vật chất và giờ làm việc](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Field House · Tòa án và địa điểm](https://recserv.uiowa.edu/field-house)
+- [Giải trí · Tư cách thành viên](https://recserv.uiowa.edu/memberships)
+- [Giải trí · Ứng dụng chính thức](https://recserv.uiowa.edu/RecServApp)
+- [Thể thao dưới nước · Lịch trình bơi lội](https://recserv.uiowa.edu/aquatics)
+- [Nhóm Fitness · Tham gia](https://recserv.uiowa.edu/groupfit)
+- [Thể thao nội bộ · Đăng ký và lệ phí](https://recserv.uiowa.edu/intramural-sports)
+- [Câu lạc bộ thể thao · Active Directory](https://recserv.uiowa.edu/sport-clubs)

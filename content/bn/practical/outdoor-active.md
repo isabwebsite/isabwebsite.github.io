@@ -6,7 +6,7 @@ category: weekend
 title: একঘেয়েমি দূর করার জন্য তিনটি পার্ক
 summary: আরামদায়ক হাঁটার জন্য সিটি পার্ক, হ্রদের ধারে চক্রাকার পথের জন্য টেরি ট্রুব্লাড, এবং বনভূমির পথের জন্য হিকরি হিল, সাথে ফিরতি যাত্রা ও ভাড়ার প্রয়োজনীয় বিবরণ।
 takeaway: আরামদায়ক হাঁটার জন্য সিটি পার্ক, হ্রদের ধারে চক্রাকার পথের জন্য টেরি ট্রুব্লাড, এবং বনভূমির পথের জন্য হিকরি হিল, সাথে ফিরতি যাত্রা ও ভাড়ার প্রয়োজনীয় বিবরণ।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: আইএসএবি · আইওয়া সিটির বহিরাঙ্গন বিষয়ক নোট
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ related:
 
 ## উৎস ও দরকারি লিঙ্ক
 
-- [আইওয়া সিটি · পার্ক, মানচিত্র এবং বর্তমান বিজ্ঞপ্তি / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [আইওয়া সিটি · সিটি পার্ক / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [আইওয়া সিটি · পার্ক ডিরেক্টরি / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [আইওয়া সিটি · দক্ষিণ জেলা পরিকল্পনা / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [বিনোদন · আউটডোর ভাড়া কেন্দ্র / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [আইওয়া সিটি · পার্ক, মানচিত্র এবং বর্তমান বিজ্ঞপ্তি](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [আইওয়া সিটি · সিটি পার্ক](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [আইওয়া সিটি · পার্ক ডিরেক্টরি](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [আইওয়া সিটি · দক্ষিণ জেলা পরিকল্পনা](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [বিনোদন · আউটডোর ভাড়া কেন্দ্র](https://recserv.uiowa.edu/outdoor-rental-center)

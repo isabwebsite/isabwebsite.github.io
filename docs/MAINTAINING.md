@@ -32,6 +32,12 @@ The sports page includes an American football season preview in `theme/football.
 >
 > Sources or notes I can provide: …
 
+## Write for readers in each language
+
+Read a translated page on its own. Its heading should tell a student what they can do, and the first paragraph should explain where to start. Use the same form of address in the title, summary, and instructions. Read adjacent sentences together, especially around links: translating a sentence in pieces can change its meaning.
+
+Keep the names readers will actually see on a sign, ticket, or campus form. Explain a term in the local language on first use when needed. Check airport codes, destinations, amounts, eligibility, and deadlines against the source after rewriting. Review a short passage on the published page as well as in the manuscript.
+
 ## Update an article
 
 1. Open the latest version of the [club repository](https://github.com/isabwebsite/isabwebsite.github.io) in your AI tool. A tool that can only read a link may not be able to save changes.

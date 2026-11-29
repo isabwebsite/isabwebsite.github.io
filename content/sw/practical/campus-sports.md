@@ -6,7 +6,7 @@ category: weekend
 title: Tafuta njia ya kusonga ambayo inafaa wiki yako
 summary: Tafuta jengo linalofaa, angalia uanachama wako, pakiti kwa ajili ya kuogelea au darasa, na uelewe kujiandikisha tofauti kwa michezo ya ndani.
 takeaway: Tafuta jengo linalofaa, angalia uanachama wako, pakiti kwa ajili ya kuogelea au darasa, na uelewe kujiandikisha tofauti kwa michezo ya ndani.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Madokezo ya burudani ya chuo
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ Ikiwa mashine, ukurasa wa kuweka nafasi au ujumbe wa ustahiki haueleweki vizuri,
 
 ## Vyanzo na viungo muhimu
 
-- [CRWC · Vifaa na saa / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Shamba House · Mahakama na eneo / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Burudani · Uanachama / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Burudani · Programu rasmi / Programu ya 官方](https://recserv.uiowa.edu/RecServApp)
-- [Majini · Ratiba za bwawa / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Usawa wa Kikundi · Kushiriki / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Michezo ya Ndani · Usajili na ada / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Vilabu vya Michezo · Saraka inayotumika / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Vifaa na saa](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Shamba House · Mahakama na eneo](https://recserv.uiowa.edu/field-house)
+- [Burudani · Uanachama](https://recserv.uiowa.edu/memberships)
+- [Burudani · Programu rasmi](https://recserv.uiowa.edu/RecServApp)
+- [Majini · Ratiba za bwawa](https://recserv.uiowa.edu/aquatics)
+- [Usawa wa Kikundi · Kushiriki](https://recserv.uiowa.edu/groupfit)
+- [Michezo ya Ndani · Usajili na ada](https://recserv.uiowa.edu/intramural-sports)
+- [Vilabu vya Michezo · Saraka inayotumika](https://recserv.uiowa.edu/sport-clubs)

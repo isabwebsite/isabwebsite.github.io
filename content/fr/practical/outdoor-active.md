@@ -6,7 +6,7 @@ category: weekend
 title: Trois parcs pour varier les plaisirs
 summary: City Park pour une promenade libre, Terry Trueblood pour un tour du lac, Hickory Hill pour des sentiers forestiers, ainsi que des informations pratiques pour les allers-retours et la location de matériel.
 takeaway: City Park pour une promenade libre, Terry Trueblood pour un tour du lac, Hickory Hill pour des sentiers forestiers, ainsi que des informations pratiques pour les allers-retours et la location de matériel.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Notes sur les activités de plein air à Iowa City
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ Si vous louez du matériel, effectuez la réservation et organisez le transport 
 
 ## Sources et liens utiles
 
-- [Iowa City · Parcs, cartes et avis actuels / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [Iowa City · Parc municipal / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [Iowa City · Répertoire des parcs / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [Iowa City · Plan du district sud / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [Loisirs · Centre de location de plein air / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [Iowa City · Parcs, cartes et avis actuels](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [Iowa City · Parc municipal](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [Iowa City · Répertoire des parcs](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [Iowa City · Plan du district sud](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [Loisirs · Centre de location de plein air](https://recserv.uiowa.edu/outdoor-rental-center)

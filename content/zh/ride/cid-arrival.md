@@ -4,28 +4,36 @@ kind: ride
 slug: cid-arrival
 category: move
 title: 从 Cedar Rapids 或芝加哥 O’Hare 机场到 Iowa City
-summary: 比较 CID 和 ORD 两种抵达方式，把取行李后到住处的路也安排好。
-takeaway: 飞 CID 可以先查学生假期接驳车或预订机场地面交通。飞 ORD 要给机场到长途车上车点这一段留够时间。
-edited: 2026-11-28
-checked: 2026-11-28
+summary: 订机票前，先看看落地后怎么从机场到住处。两个机场的接车方式不同。
+takeaway: 飞 CID，先查当天有没有从机场回学校的学生接驳车。飞 ORD，买长途车票时看清芝加哥的上车地址。
+edited: 2026-11-29
+checked: 2026-11-29
 url: https://international.uiowa.edu/ISSS/new-students/pre-arrival/travel-iowa-city
 site: ISSS 抵达交通指南
 tags: 机场, 接机, 接驳车, 假期, 芝加哥, 长途车, CID, ORD, USG, GPSG, O'Hare, 380 Express, Airport Express, Door E, 新生手册
 related: practical/housing-before-signing, ride/cedar-rapids-daytrip, ride/first-city-bus
 ---
 
-## 飞 Eastern Iowa Airport（CID）
+## 在 Cedar Rapids 的东爱荷华机场（CID）落地
 
-先看 USG/GPSG 的学生假期接驳车是否覆盖**你出行的日期和方向**。服务只在公布的假期时段运行。核对预订截止日、接车点和付款方式，再确定这一段行程。[查看学生接驳车日历](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program)。
+USG/GPSG 学生接驳车只在学校假期前后的指定日期运行。查班次时，选你落地那天从机场回校园的方向，再看预约截止时间、上车地点和付款方式。
 
-其他日期可以比较[机场列出的地面交通](https://flycid.com/travel/ground-transportation/)。如果预订 Airport Express，要等到确认邮件。该运营商公布的 CID 会合点是行李提取区 Door E。使用其他服务时按各自的确认信息走。[查看 Airport Express 接车说明](https://www.cidairportshuttle.com/how-it-works)。
+[学生接驳车班次](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program)
 
-380 Express 连接 Cedar Rapids、Coralville 和 Iowa City 三座城市，**不在 CID 航站楼停靠**。想用它走其中一段，可以先查[站点](https://www.380express.com/routeandstops/)和[时刻表](https://www.380express.com/schedule/)。
+其他日期可以查机场列出的接送服务。订了 Airport Express，要等邮件确认，再到行李提取区 E 门（Baggage Claim Door E）找司机。订了别家的车，就按对方发来的地点等车。
 
-## 飞芝加哥 O’Hare（ORD）
+[机场接送服务](https://flycid.com/travel/ground-transportation/) · [Airport Express 接车地点](https://www.cidairportshuttle.com/how-it-works)
 
-按航班抵达后的日期查城际长途车，买票前把起点和终点的完整地址都看一遍。票上写 Chicago，发车点可能在市中心。把入境手续、领行李和从机场去车站的时间算进去。终点也要核对是 Iowa City 还是附近的 Coralville。[查询芝加哥到 Iowa City 的长途车](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia)。
+380 Express 往返 Cedar Rapids、Coralville 和 Iowa City，沿途不经过 CID 航站楼。如果打算在后半程搭这趟车，可以先查站点和时刻表。
 
-## 从下车点到家门口
+[380 Express 站点](https://www.380express.com/routeandstops/) · [380 Express 时刻表](https://www.380express.com/schedule/)
 
-把住处的完整地址、入住方式和接车确认信息离线保存。付款前问清能带几件行李、航班延误怎么处理。若预计在钥匙交接处关门后才到，出发前先约好怎么进门。
+## 在芝加哥 O’Hare 机场（ORD）落地
+
+查航班落地后赶得上的长途车。车票上写着 Chicago，上车点可能在市中心。买票前核对上车地址，也看清下车地点是 Iowa City 还是 Coralville。把入境手续（如需办理）、取行李和去车站的时间都算进去。
+
+[从芝加哥出发的长途车](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia)
+
+## 到住处后怎么拿钥匙
+
+提前把住处地址、入住说明和接车确认单存到手机里，没网时也能看。订车前问清能带多少行李、航班晚点怎么处理。如果到达时前台已经下班，出发前就和住处约好拿钥匙的方式。

@@ -6,7 +6,7 @@ category: weekend
 title: Encuentre una forma de moverse que se adapte a su semana
 summary: Encuentre el edificio adecuado, verifique su membresía, haga las maletas para nadar o tomar una clase y comprenda la inscripción separada para deportes intramuros.
 takeaway: Encuentre el edificio adecuado, verifique su membresía, haga las maletas para nadar o tomar una clase y comprenda la inscripción separada para deportes intramuros.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Apuntes de recreación en el campus
 url: https://recserv.uiowa.edu/
@@ -72,7 +72,7 @@ Los precios de membresía publicados son de $30 por un semestre de otoño o prim
 
 - [Listado de deportes, entrada a IMLeagues y opciones de membresía](https://recserv.uiowa.edu/intramural-sports)
 
-## Clubes deportivos: contacta directamente con el club para obtener información sobre entrenamientos y compromiso.
+## Clubes deportivos: horarios de entrenamiento y cuánto tiempo hay que dedicarles
 
 Un club deportivo es una organización estudiantil que practica, compite o realiza actividades recreativas en conjunto. Muchos compiten contra clubes de otras universidades; otros se centran en el aprendizaje y la participación social. El directorio de clubes activos es un buen punto de partida para deportes como el bádminton o un equipo deportivo. Consulta la ficha del club y pregunta sobre la inscripción para principiantes, las pruebas de selección, las cuotas, el equipamiento, los desplazamientos y el horario de entrenamiento.
 
@@ -90,11 +90,11 @@ Si tienes dudas sobre una máquina, la página de reservas o un mensaje sobre lo
 
 ## Fuentes y enlaces útiles
 
-- [CRWC · Instalaciones y horarios / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Casa de Campo · Canchas y ubicación / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Recreación · Membresías / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Recreación · Aplicación oficial / 官方 App](https://recserv.uiowa.edu/RecServApp)
-- [Acuáticos · Horarios de piscina / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Fitness grupal · Participación / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Deportes Intramuros · Inscripciones y cuotas / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Clubes deportivos · Directorio activo / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Instalaciones y horarios](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Casa de Campo · Canchas y ubicación](https://recserv.uiowa.edu/field-house)
+- [Recreación · Membresías](https://recserv.uiowa.edu/memberships)
+- [Recreación · Aplicación oficial](https://recserv.uiowa.edu/RecServApp)
+- [Acuáticos · Horarios de piscina](https://recserv.uiowa.edu/aquatics)
+- [Fitness grupal · Participación](https://recserv.uiowa.edu/groupfit)
+- [Deportes Intramuros · Inscripciones y cuotas](https://recserv.uiowa.edu/intramural-sports)
+- [Clubes deportivos · Directorio activo](https://recserv.uiowa.edu/sport-clubs)

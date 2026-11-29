@@ -6,7 +6,7 @@ category: move
 title: Combine uma autorização de estacionamento com o seu real agendar
 summary: Combine a licença com sua elegibilidade, placa e programação diária. Verifique suas datas e condições de cancelamento antes de comprar.
 takeaway: Um roteiro de compra completo, desde a elegibilidade do aluno e detalhes do veículo até o faturamento semestral, acesso noturno e cancelamento.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: Autorizações de estacionamento · Iowa City
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ Para uma curta viagem ao centro da cidade ou à biblioteca, escolher a rampa mai
 
 ## Fontes e links úteis
 
-- [Campus · Elegibilidade, pedidos e cobrança de estudantes / 校园学生购证说明](https://transportation.uiowa.edu/parking/student-parking)
-- [Campus · Portal de estacionamento / 校园停车购证入口](https://parking.uiowa.edu/)
-- [Campus · Pedidos de portal e tutoriais de veículos / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [Campus · Matrículas e licenças virtuais / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [Campus · Elegibilidade do Lote 85 / Lote 85 通勤许可资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [Campus · Tabela de taxas atuais / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [Campus · Regras do fim de semana noturno estudantil / 学生夜间周末许可规则](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [Iowa City · Permissões e rota de compra de escritórios / 城市许可与办理入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [Iowa City · Código atual da taxa de estacionamento / 城市现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [Iowa City · Locais de rampa e etapas de pagamento / 停车楼位置和缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [Campus · Elegibilidade, pedidos e cobrança de estudantes](https://transportation.uiowa.edu/parking/student-parking)
+- [Campus · Portal de estacionamento](https://parking.uiowa.edu/)
+- [Campus · Pedidos de portal e tutoriais de veículos](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [Campus · Matrículas e licenças virtuais](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [Campus · Elegibilidade do Lote 85](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Campus · Tabela de taxas atuais](https://transportation.uiowa.edu/parking-rates)
+- [Campus · Regras do fim de semana noturno estudantil](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [Iowa City · Permissões e rota de compra de escritórios](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [Iowa City · Código atual da taxa de estacionamento](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [Iowa City · Locais de rampa e etapas de pagamento](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)

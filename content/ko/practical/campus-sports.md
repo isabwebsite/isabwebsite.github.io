@@ -6,7 +6,7 @@ category: weekend
 title: 일주일 일정에 맞는 운동 방법을 찾아보세요
 summary: 적절한 건물을 찾고, 회원권을 확인하고, 수영이나 수업을 위한 준비물을 챙기고, 교내 스포츠 별도 등록 절차를 숙지하세요.
 takeaway: 적절한 건물을 찾고, 회원권을 확인하고, 수영이나 수업을 위한 준비물을 챙기고, 교내 스포츠 별도 등록 절차를 숙지하세요.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · 캠퍼스 레크리에이션 안내
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ related:
 
 ## 출처 및 유용한 링크
 
-- [CRWC · 시설 및 시간 / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [필드 하우스 · 코트 및 위치 / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [레크리에이션 · 멤버십 / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [레크리에이션 · 공식 앱 / 官方 앱](https://recserv.uiowa.edu/RecServApp)
-- [수영 · 수영장 일정 / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [그룹 피트니스 · 참여 / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [교내 스포츠 · 등록 및 수수료 / 比赛报name与费用](https://recserv.uiowa.edu/intramural-sports)
-- [스포츠 클럽 · 활성 디렉토리 / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · 시설 및 시간](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [필드 하우스 · 코트 및 위치](https://recserv.uiowa.edu/field-house)
+- [레크리에이션 · 멤버십](https://recserv.uiowa.edu/memberships)
+- [레크리에이션 · 공식 앱](https://recserv.uiowa.edu/RecServApp)
+- [수영 · 수영장 일정](https://recserv.uiowa.edu/aquatics)
+- [그룹 피트니스 · 참여](https://recserv.uiowa.edu/groupfit)
+- [교내 스포츠 · 등록 및 수수료](https://recserv.uiowa.edu/intramural-sports)
+- [스포츠 클럽 · 활성 디렉토리](https://recserv.uiowa.edu/sport-clubs)
