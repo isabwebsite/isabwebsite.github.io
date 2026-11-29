@@ -118,6 +118,9 @@ def main():
                     expected.append((chosen, target))
             if pages[page_path].language_links != expected:
                 errors.append(f'Language menu loses its destination: /{code}/{section}')
+    adjacent = inline('[超市](/zh/explore/groceries/)，再查[公交](/zh/explore/transit/)。')
+    if adjacent.count('<a href=') != 2 or 'href="/zh/explore/groceries/"' not in adjacent:
+        errors.append('Adjacent links in prose must keep their separate destinations')
     # Markdown input never becomes executable HTML or JavaScript links.
     if '<script>' in inline('<script>alert(1)</script>'):errors.append('Raw HTML not escaped')
     try:inline('[bad](javascript:alert)');errors.append('Unsafe link accepted')

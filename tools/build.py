@@ -60,7 +60,7 @@ def inline(text):
         if not safe_url(url): raise ValueError('Unsupported link: '+url)
         ext=' target="_blank" rel="noopener noreferrer"' if url.startswith(('https:','http:')) else ''
         return token('<a href="'+escape(url,quote=True)+'"'+ext+'>'+escape(label)+'</a>')
-    text=re.sub(r'\[([^\]]+)\]\(([^\s]+)\)',link,text)
+    text=re.sub(r'\[([^\]]+)\]\(((?:[^\s()]|\([^\s()]*\))+)\)',link,text)
     text=escape(text)
     text=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',text)
     text=re.sub(r'`([^`]+)`',r'<code>\1</code>',text)
@@ -75,7 +75,7 @@ def markdown(body,lang):
         if h:
             anchor+=1;ident='section-'+str(anchor);level=len(h[1]);headings.append((ident,h[2],level))
             out.append(f'<h{level} id="{ident}">{inline(h[2])}</h{level}>');i+=1;continue
-        im=re.fullmatch(r'!\[([^\]]*)\]\(([^\s]+)\)',s)
+        im=re.fullmatch(r'!\[([^\]]*)\]\(((?:[^\s()]|\([^\s()]*\))+)\)',s)
         if im:
             alt,src=im.groups()
             if not src.startswith('/assets/'):raise ValueError('Images must use /assets/: '+src)
