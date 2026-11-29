@@ -13,6 +13,11 @@ tags: First week checklist, handbook
 related: handbook/fall-2026
 ---
 
+## Two things to do the day you arrive
+
+1. **MMR** — Check your vaccination records. If proof of a required MMR dose is missing, call Student Health at 319-335-8394 yourself to ask what to submit and arrange vaccination if needed. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
+2. **HawkID / Iowa One Card** — Test your HawkID by signing in to MyUI. Contact ITS if you need help. For your physical Iowa One Card, check MyUI for pickup instructions and bring an accepted, valid government photo ID to the card office. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
+
 - [Transportation, driving and buying a car](/en/guides/handbook/driving/)
 - [Phone, Wi-Fi and campus apps](/en/guides/handbook/phone-internet/)
 - [Health, vaccination and insurance](/en/guides/handbook/student-health/)
