@@ -6,7 +6,7 @@ category: care
 title: দৈনন্দিন জীবন কঠিন হয়ে গেলে কোথা থেকে শুরু করবেন
 summary: অপ্রত্যাশিত অসুবিধা, খাবার এবং খাবার সহায়তা, লেখা, উপস্থাপনা এবং আইনি প্রশ্নগুলির জন্য একটি রুট খুঁজুন।
 takeaway: অপ্রত্যাশিত অসুবিধা, খাবার এবং খাবার সহায়তা, লেখা, উপস্থাপনা এবং আইনি প্রশ্নগুলির জন্য একটি রুট খুঁজুন।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · ছাত্র সমর্থন রুট
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ related:
 
 ## উৎস ও দরকারি লিঙ্ক
 
-- [ছাত্র যত্ন এবং সহায়তা · সমর্থন এবং যোগাযোগ / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [মৌলিক চাহিদা · উপদেষ্টা এবং সম্পদ / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [খাবার প্যান্ট্রি · বর্তমান পরিদর্শনের নিয়ম এবং সময় / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [খাদ্য প্যান্ট্রি FAQ · যোগ্যতা / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [হকি খাবার শেয়ার · অনুরোধ / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [ছাত্র জীবন জরুরী তহবিল · যোগ্যতা / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [লেখার কেন্দ্র · বর্তমান বুকিং এন্ট্রি / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [রাইটিং সেন্টার FAQ · লেখা এবং উপস্থাপনা / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [প্রাক্তন স্পিকিং সেন্টার · সরানোর ঘোষণা / 迁移公告](https://uiowa.mywconline.net/)
-- [ছাত্র আইনি পরিষেবা · নিয়োগ নির্দেশাবলী / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [ছাত্র যত্ন এবং সহায়তা · সমর্থন এবং যোগাযোগ](https://dos.uiowa.edu/assistance)
+- [মৌলিক চাহিদা · উপদেষ্টা এবং সম্পদ](https://dos.uiowa.edu/basic-needs)
+- [খাবার প্যান্ট্রি · বর্তমান পরিদর্শনের নিয়ম এবং সময়](https://foodpantry.org.uiowa.edu/)
+- [খাদ্য প্যান্ট্রি FAQ · যোগ্যতা](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [হকি খাবার শেয়ার · অনুরোধ](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [ছাত্র জীবন জরুরী তহবিল · যোগ্যতা](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [লেখার কেন্দ্র · বর্তমান বুকিং এন্ট্রি](https://writingcenter.uiowa.edu/)
+- [রাইটিং সেন্টার FAQ · লেখা এবং উপস্থাপনা](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [প্রাক্তন স্পিকিং সেন্টার · সরানোর ঘোষণা](https://uiowa.mywconline.net/)
+- [ছাত্র আইনি পরিষেবা · নিয়োগ নির্দেশাবলী](https://studentlegal.uiowa.edu/schedule)
