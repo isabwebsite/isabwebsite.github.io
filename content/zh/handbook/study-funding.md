@@ -13,6 +13,13 @@ tags: 上课、助教助研与科研资助, handbook
 related: handbook/fall-2026
 ---
 
+## RA／TA 入职：接受聘书后就约 HR
+
+主动联系聘书上的院系 HR，确认第一天工作的日期，预约 I-9 身份与工作资格核验，并询问需要携带哪些可接受的文件。最晚在第一天有薪工作时填写 I-9 第一部分；通常由雇主在随后三个工作日内完成第二部分。若找不到联系人，在 Employee Self-Service 中查 My HR Rep。
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [八月底开学，八月保险怎么算？](/zh/guides/handbook/student-health/)
+
 ## 办理入口与延伸阅读
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

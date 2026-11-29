@@ -13,6 +13,16 @@ tags: 银行、信用记录、SSN 与报税, handbook
 related: handbook/fall-2026
 ---
 
+## 学生信用卡：按平时怎么花钱选返现
+
+这三张卡均无年费。先用本来就要买的东西比较回报。比如 $100 符合条件的餐饮消费，3% 返 $3，1.5% 返 $1.50。商户分类决定实际返现；Savor 的超市档不含 Walmart、Target 等超级卖场。
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 每笔合资格消费固定返 1.5%，适合不想记类别的人。
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 合资格超市、餐饮、娱乐和指定流媒体返 3%，其他普通消费返 1%。
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — 每季度主动激活后，当季指定类别在限额内返 5%，其他消费和超额部分返 1%。首年 Cashback Match 按活动条款在第一年结束后匹配已赚返现。
+
+开卡礼单独看当日申请页的消费门槛和期限。设置到期日前全额支付 statement balance；如果商户收刷卡费，先比较手续费和返现。
+
 ## 办理入口与延伸阅读
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)
