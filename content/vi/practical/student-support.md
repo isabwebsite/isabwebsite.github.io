@@ -6,7 +6,7 @@ category: care
 title: Bắt đầu từ đâu khi cuộc sống hàng ngày trở nên khó khăn
 summary: Tìm lộ trình cho những khó khăn bất ngờ, hỗ trợ ăn uống, viết lách, thuyết trình và các câu hỏi pháp lý.
 takeaway: Tìm lộ trình cho những khó khăn bất ngờ, hỗ trợ ăn uống, viết lách, thuyết trình và các câu hỏi pháp lý.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Các tuyến hỗ trợ sinh viên
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ Sử dụng quy trình đặt lịch hẹn, tải lên và liên hệ riêng c�
 
 ## Nguồn & liên kết hữu ích
 
-- [Chăm sóc và hỗ trợ sinh viên · Hỗ trợ và liên hệ / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [Nhu cầu cơ bản · Cố vấn và nguồn lực / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Phòng đựng thức ăn · Quy tắc và giờ ghé thăm hiện tại / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [Câu hỏi thường gặp về Phòng đựng thức ăn · Đủ điều kiện / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Chia sẻ bữa ăn Hawkeye · Yêu cầu / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [Quỹ khẩn cấp đời sống sinh viên · Đủ điều kiện / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [Trung tâm viết lách · Mục đặt chỗ hiện tại / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [Trung tâm Viết văn Câu hỏi thường gặp · Viết và thuyết trình / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [Cựu Trung tâm Diễn thuyết · Thông báo di chuyển / 迁移公告](https://uiowa.mywconline.net/)
-- [Dịch vụ pháp lý sinh viên · Hướng dẫn cuộc hẹn / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [Chăm sóc và hỗ trợ sinh viên · Hỗ trợ và liên hệ](https://dos.uiowa.edu/assistance)
+- [Nhu cầu cơ bản · Cố vấn và nguồn lực](https://dos.uiowa.edu/basic-needs)
+- [Phòng đựng thức ăn · Quy tắc và giờ ghé thăm hiện tại](https://foodpantry.org.uiowa.edu/)
+- [Câu hỏi thường gặp về Phòng đựng thức ăn · Đủ điều kiện](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Chia sẻ bữa ăn Hawkeye · Yêu cầu](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [Quỹ khẩn cấp đời sống sinh viên · Đủ điều kiện](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [Trung tâm viết lách · Mục đặt chỗ hiện tại](https://writingcenter.uiowa.edu/)
+- [Trung tâm Viết văn Câu hỏi thường gặp · Viết và thuyết trình](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [Cựu Trung tâm Diễn thuyết · Thông báo di chuyển](https://uiowa.mywconline.net/)
+- [Dịch vụ pháp lý sinh viên · Hướng dẫn cuộc hẹn](https://studentlegal.uiowa.edu/schedule)

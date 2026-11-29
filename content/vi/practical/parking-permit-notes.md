@@ -6,7 +6,7 @@ category: move
 title: Ghép giấy phép đậu xe với thực tế của bạn lịch trình
 summary: Hãy ghép giấy phép với tính đủ điều kiện, biển số và lịch trình hàng ngày của bạn. Kiểm tra ngày và điều khoản hủy trước khi mua.
 takeaway: Lộ trình mua hàng hoàn chỉnh, từ tính đủ điều kiện của sinh viên và thông tin chi tiết về phương tiện đến việc thanh toán học kỳ, quyền sử dụng và hủy bỏ ban đêm.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: Giấy phép đậu xe · Thành phố Iowa
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ Các bãi đỗ xe của thành phố niêm yết giờ đầu tiên miễn phí
 
 ## Nguồn & liên kết hữu ích
 
-- [Khuôn viên trường · Điều kiện, đặt hàng & thanh toán dành cho sinh viên / 校园学生购证说明](https://transportation.uiowa.edu/parking/student-parking)
-- [Khuôn viên · Cổng đỗ xe / 校园停车购证入口](https://parking.uiowa.edu/)
-- [Khuôn viên · Cổng đặt hàng & hướng dẫn phương tiện / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [Khuôn viên · Biển số & giấy phép ảo / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [Khuôn viên · Đủ điều kiện ở Lô 85 / Lô 85 通勤许可资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [Khuôn viên trường · Bảng giá hiện tại / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [Khuôn viên trường · Đêm sinh viên Nội quy cuối tuần / 学生夜间周末许可规则](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [Thành phố Iowa · Giấy phép & lộ trình mua văn phòng / 城市许可与办理入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [Thành phố Iowa · Mã phí đỗ xe hiện tại / 城市现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [Thành phố Iowa · Vị trí đoạn đường nối & các bước thanh toán / 停车楼位置和缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [Khuôn viên trường · Điều kiện, đặt hàng & thanh toán dành cho sinh viên](https://transportation.uiowa.edu/parking/student-parking)
+- [Khuôn viên · Cổng đỗ xe](https://parking.uiowa.edu/)
+- [Khuôn viên · Cổng đặt hàng & hướng dẫn phương tiện](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [Khuôn viên · Biển số & giấy phép ảo](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [Khuôn viên · Đủ điều kiện ở Lô 85](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Khuôn viên trường · Bảng giá hiện tại](https://transportation.uiowa.edu/parking-rates)
+- [Khuôn viên trường · Đêm sinh viên Nội quy cuối tuần](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [Thành phố Iowa · Giấy phép & lộ trình mua văn phòng](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [Thành phố Iowa · Mã phí đỗ xe hiện tại](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [Thành phố Iowa · Vị trí đoạn đường nối & các bước thanh toán](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)

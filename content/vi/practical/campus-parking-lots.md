@@ -6,7 +6,7 @@ category: move
 title: Nơi đỗ xe cho chuyến đi hàng ngày của bạn
 summary: Hãy cân nhắc kỹ quãng đường đi bộ, xe đưa đón và chuyến đi về nhà trước khi so sánh các địa điểm đỗ xe, điều kiện và chi phí.
 takeaway: So sánh các lô 85, 65, 55, 56, 38 và 39 theo vị trí và điều kiện, sau đó kết nối không gian đó với tòa nhà mà bạn thực sự sử dụng.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: UI Đỗ xe · Cơ sở vật chất
 url: https://transportation.uiowa.edu/parking/facilities
@@ -35,7 +35,7 @@ Hãy xác định vị trí điểm đến và từng bãi đỗ xe trên bản 
 | 39 · Kho chứa đồ Hawkeye | Để xe ký túc xá ở phía tây khuôn viên trường | Chỉ dành cho sinh viên đang ở ký túc xá của trường đại học | $55 / $247.50 |
 
 - [Mở bản đồ bãi đậu xe tương tác trong khuôn viên trường](https://experience.arcgis.com/experience/2fe7b2488d43433cb387e72238f96152)
-- [Bảng giá giấy phép đậu xe dành cho sinh viên hiện tại](https://transportation.uiowa.edu/parking-rates)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
 
 ## Lô 85 · Hawkeye: giá thấp nhất cho người đi làm, có tuyến xe buýt
 
@@ -47,8 +47,8 @@ Hành trình tiếp theo là một phần của việc sử dụng Bãi đỗ xe
 
 ![Trang chính thức về cơ sở đỗ xe của trường: vị trí, số bãi đỗ xe và thông tin sử dụng; Trang web được chụp ngày 18 tháng 10 năm 2026.](/assets/journal/campus-lot85.jpg)
 
-- [Vị trí Bãi đỗ xe 85/39, bản đồ phân bổ và nhà chờ hiện tại](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [Điều kiện đỗ xe cho sinh viên Hawkeye đi lại hàng ngày](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Vị trí Bãi đỗ xe 85](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
 
 ## Bãi đỗ xe 65 · Finkbine: so sánh với lịch trình hàng ngày ở khu vực phía tây khuôn viên trường
 
@@ -60,8 +60,8 @@ Bãi đỗ xe Finkbine 65 nằm tại số 201 Finkbine Commuter Drive, phía đ
 
 ![Trang chính thức về cơ sở đỗ xe của trường: vị trí, số bãi đỗ xe và thông tin sử dụng; Trang web được chụp ngày 18 tháng 10 năm 2026.](/assets/journal/campus-lot65.jpg)
 
-- [Vị trí Finkbine, hình ảnh và góc thanh toán công cộng](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [Điều kiện để được cấp giấy phép Finkbine cho sinh viên](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
 
 ## Bãi đậu xe 55 · Hancher: hữu ích để so sánh với Khuôn viên Nghệ thuật, nhưng hãy kiểm tra điều kiện
 
@@ -73,8 +73,8 @@ Cần lưu ý rằng quy định chính thức về điều kiện đủ điều
 
 ![Trang chính thức về cơ sở đỗ xe của trường: vị trí, số bãi đỗ xe và thông tin sử dụng; Trang web được chụp ngày 18 tháng 10 năm 2026.](/assets/journal/campus-lot55.jpg)
 
-- [Thông tin về vị trí và tiện nghi bãi đỗ xe Hancher](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [Đọc kỹ quy định về điều kiện đủ điều kiện của sinh viên tại Hancher](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [Thời gian phục vụ tại 54 Hancher–Newton Road](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
 ## Sống trong ký túc xá? Hãy xem xét các sản phẩm lưu trữ và sản phẩm dành riêng cho ký túc xá
@@ -83,9 +83,9 @@ Cần lưu ý rằng quy định chính thức về điều kiện đủ điều
 
 Lô đất phía sau Mayflower là Lô 56, không phải Lô 54. Cư dân hiện tại của Mayflower có thể mua sản phẩm này và sử dụng thẻ ra vào cổng; khi hết chỗ, hãy sử dụng danh sách chờ trên Cổng thông tin tương ứng. Tùy thuộc vào chỗ trống, cư dân Mayflower có thể được đề nghị sử dụng Kho lưu trữ Mayflower Lô 38. Lô 38 cũng có sản phẩm riêng dành cho cư dân Parklawn, vì vậy tên sản phẩm đầy đủ sẽ xác định rõ thỏa thuận. Việc chuyển ra khỏi Mayflower yêu cầu thay đổi giấy phép; trang này mô tả việc chuyển sang Kho lưu trữ Hawkeye.
 
-- [Quy tắc Kho lưu trữ Hawkeye dành cho ký túc xá, Lô 39](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
 - [Danh sách chờ Lô 56 và Lô 38 của Mayflower](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [Chọn loại nhà ở/phân loại sinh viên của bạn](https://transportation.uiowa.edu/parking/student-parking)
+- [Chọn loại nhà ở](https://transportation.uiowa.edu/parking/student-parking)
 
 ## Chỉ lái xe đến để học bài? So sánh phí đỗ xe theo giờ thực tế
 
@@ -94,8 +94,8 @@ Lô đất phía sau Mayflower là Lô 56, không phải Lô 54. Cư dân hiện
 Mở bảng điều khiển tình trạng chỗ trống trực tiếp từ trang tiện ích trước khi lái xe đến bãi đỗ xe trung tâm nhỏ. Khi đến nơi, hãy làm theo quy trình vào bãi theo giờ và giữ lại vé hoặc giấy tờ cần thiết để rời đi. Nếu bạn có sản phẩm Night Weekend riêng, hãy sử dụng danh sách địa điểm tham gia và quy tắc thời gian của sản phẩm đó để xác định xem nó có áp dụng hay không. Giá giờ đầu tiên tại bãi đỗ xe công cộng của thành phố thuộc về một nhà điều hành khác.
 
 - [Vào và thanh toán tại Bãi đỗ xe Thư viện số 3](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [Vào và thanh toán tại Bãi đỗ xe IMU Ramp / Bãi đỗ xe số 60](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [Liên kết đến các tiện ích đỗ xe công cộng trong khuôn viên trường và tình trạng chỗ trống trực tiếp](https://transportation.uiowa.edu/parking/facilities)
+- [Vào và thanh toán tại Bãi đỗ xe IMU Ramp](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
 
 ## Sau khi mua: biển số xe, khu vực chính xác và xe buýt trở về đều quan trọng
 
@@ -120,19 +120,19 @@ Khi gọi cho Bộ phận Đỗ xe & Vận chuyển theo số 319-335-1475, hãy
 
 ## Nguồn & liên kết hữu ích
 
-- [Bãi đỗ xe trong khuôn viên trường / 校园停车设施与地图入口](https://transportation.uiowa.edu/parking/facilities)
-- [Phân loại bãi đậu xe dành cho sinh viên / 学生身份与住宿分类](https://transportation.uiowa.edu/parking/student-parking)
-- [Tỷ lệ giấy phép sinh viên năm tài khóa 2027 / 2026 年 7 月起学生价目表](https://transportation.uiowa.edu/parking-rates)
-- [Hawkeye Đi lại & Kho bãi / Lô 85 与 39 设施](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [Sinh viên Hawkeye Đi lại / Lô 85 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [Người đi làm Finkbine / Lô 65 设施](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [Sinh viên Finkbine / Lô 65 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
-- [Hancher / Lô 55 设施](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [Sinh viên Hancher / Lô 55 资格原文](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
-- [Kho Hawkeye / Lô 39 住校存车](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
-- [Mayflower / Lô 56 与 38 产品](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [Thư viện Lô / Lô 3 图书馆临停](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [Đường dốc Liên minh Tưởng niệm Iowa / IMU Lô 60 临停](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [CAMBUS tuyến đường và lịch dịch vụ / 公交路线与服务日历](https://transportation.uiowa.edu/cambus/routes)
-- [54 Đường Hancher–Newton / 高峰接驳时段](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
-- [2026 bóng đá con thoi và đường vòng / 比赛日接驳与绕行](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
+- [Phân loại bãi đậu xe dành cho sinh viên](https://transportation.uiowa.edu/parking/student-parking)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
+- [Hawkeye Đi lại & Kho bãi](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Mayflower](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
+- [Thư viện Lô](https://transportation.uiowa.edu/parking/facilities/library-lot)
+- [Đường dốc Liên minh Tưởng niệm Iowa](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [CAMBUS tuyến đường và lịch dịch vụ](https://transportation.uiowa.edu/cambus/routes)
+- [54 Đường Hancher–Newton](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
+- [2026 bóng đá con thoi và đường vòng](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)

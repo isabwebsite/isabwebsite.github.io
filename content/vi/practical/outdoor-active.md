@@ -6,7 +6,7 @@ category: weekend
 title: Ba công viên để thay đổi không khí
 summary: Công viên Thành phố để đi bộ thoải mái, Terry Trueblood để đi bộ vòng quanh hồ, Hickory Hill để đi bộ đường mòn trong rừng, cùng với thông tin thực tế về đường về và cho thuê đồ dùng.
 takeaway: Công viên Thành phố để đi bộ thoải mái, Terry Trueblood để đi bộ vòng quanh hồ, Hickory Hill để đi bộ đường mòn trong rừng, cùng với thông tin thực tế về đường về và cho thuê đồ dùng.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Ghi chú về hoạt động ngoài trời tại Iowa City
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ Nếu thuê thiết bị, hãy đặt chỗ và sắp xếp phương tiện di c
 
 ## Nguồn & liên kết hữu ích
 
-- [Thành phố Iowa · Công viên, bản đồ và thông báo hiện tại / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [Thành phố Iowa · Công viên thành phố / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [Thành phố Iowa · Thư mục công viên / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [Thành phố Iowa · Quy hoạch quận Nam / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [Giải trí · Trung tâm cho thuê ngoài trời / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [Thành phố Iowa · Công viên, bản đồ và thông báo hiện tại](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [Thành phố Iowa · Công viên thành phố](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [Thành phố Iowa · Thư mục công viên](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [Thành phố Iowa · Quy hoạch quận Nam](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [Giải trí · Trung tâm cho thuê ngoài trời](https://recserv.uiowa.edu/outdoor-rental-center)

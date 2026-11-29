@@ -6,7 +6,7 @@ category: weekend
 title: Tìm cách di chuyển phù hợp với tuần của bạn
 summary: Tìm tòa nhà phù hợp, kiểm tra tư cách thành viên của bạn, chuẩn bị đồ đi bơi hoặc tham gia lớp học và hiểu cách đăng ký riêng cho các môn thể thao nội bộ.
 takeaway: Tìm tòa nhà phù hợp, kiểm tra tư cách thành viên của bạn, chuẩn bị đồ đi bơi hoặc tham gia lớp học và hiểu cách đăng ký riêng cho các môn thể thao nội bộ.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Ghi chú giải trí trong khuôn viên trường
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ Nếu máy móc, trang đặt chỗ hoặc thông báo về điều kiện tham 
 
 ## Nguồn & liên kết hữu ích
 
-- [CRWC · Cơ sở vật chất và giờ làm việc / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Field House · Tòa án và địa điểm / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Giải trí · Tư cách thành viên / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Giải trí · Ứng dụng chính thức / Ứng dụng 官方](https://recserv.uiowa.edu/RecServApp)
-- [Thể thao dưới nước · Lịch trình bơi lội / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Nhóm Fitness · Tham gia / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Thể thao nội bộ · Đăng ký và lệ phí / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Câu lạc bộ thể thao · Active Directory / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Cơ sở vật chất và giờ làm việc](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Field House · Tòa án và địa điểm](https://recserv.uiowa.edu/field-house)
+- [Giải trí · Tư cách thành viên](https://recserv.uiowa.edu/memberships)
+- [Giải trí · Ứng dụng chính thức](https://recserv.uiowa.edu/RecServApp)
+- [Thể thao dưới nước · Lịch trình bơi lội](https://recserv.uiowa.edu/aquatics)
+- [Nhóm Fitness · Tham gia](https://recserv.uiowa.edu/groupfit)
+- [Thể thao nội bộ · Đăng ký và lệ phí](https://recserv.uiowa.edu/intramural-sports)
+- [Câu lạc bộ thể thao · Active Directory](https://recserv.uiowa.edu/sport-clubs)
