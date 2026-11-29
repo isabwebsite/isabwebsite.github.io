@@ -13,6 +13,17 @@ tags: Banque, crédit, SSN et impôts, handbook
 related: handbook/fall-2026
 ---
 
+## Cartes de crédit dans deux agences du centre d’Iowa City
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — Pour une première carte de crédit américaine. Sans cotisation annuelle, avec une remise de base de 1,5 % sur les achats. Selon Chase, un solde total d’au moins 250 $ sur ses comptes courants ou d’épargne peut améliorer les chances d’acceptation.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — Sans cotisation annuelle, avec 2 % de remise sans plafond sur les achats admissibles. Sur 300 $ d’achats ordinaires admissibles, cela rapporte 6 $, contre 4,50 $ à 1,5 %.
+
+Avant de vous déplacer, demandez quelles pièces d’identité et quels justificatifs de domicile sont acceptés et si la carte exige un SSN ou accepte un ITIN. Ouvrir un compte courant et demander une carte de crédit sont deux démarches distinctes. Vérifiez l’offre en vigueur.
+
 ## Cartes étudiantes et remises en argent
 
 Ces trois cartes sont sans cotisation annuelle. Pour 100 $ au restaurant admissible, 3 % rapportent 3 $, et 1,5 % rapporte 1,50 $. Les grandes surfaces comme Walmart et Target sont exclues de la catégorie épicerie de Savor.

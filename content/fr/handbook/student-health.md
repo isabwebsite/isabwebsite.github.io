@@ -20,6 +20,31 @@ Pour un étudiant international inscrit au SHIP dont les cours commencent en ao�
 - [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
 - [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
 
+## Consultations sur rendez-vous ou sans rendez-vous
+
+Les étudiants inscrits peuvent appeler le 319-335-8394 pour prendre rendez-vous à Westlawn. Précisez vos symptômes et leur date de début. En cas de doute, appelez le service infirmier au 319-335-9704. Nurse Care (IMU W300) reçoit sans rendez-vous pour les vaccins, les tests cutanés de tuberculose et les formulaires des filières de santé. Pour une maladie ou une blessure légère si vous ne trouvez pas de rendez-vous à temps, vérifiez l’attente à UI Health Care Quick Care, puis présentez-vous ou réservez une place. En cas d’urgence vitale, appelez le 911.
+
+- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
+- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+- [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
+
+## Bilan annuel et santé gynécologique
+
+Au même numéro, demandez un « preventive physical ». Signalez tout nouveau symptôme dès la prise de rendez-vous. Les frais de santé étudiants couvrent généralement la consultation ordinaire à Student Health. Bilans, analyses, vaccins et interventions sont facturés séparément. Vérifiez le réseau et le reste à charge auprès de votre assurance.
+
+Demandez un « gynecology appointment » pour discuter du cycle menstruel, d’une contraception (y compris le stérilet) ou d’un dépistage des IST. Demandez quand effectuer le prochain dépistage du col de l’utérus (Pap test) selon vos antécédents.
+
+- [Student Health - Primary Care](https://studenthealth.uiowa.edu/services/primary-care)
+- [Student Health - Gynecology](https://studenthealth.uiowa.edu/services/gynecology)
+- [Student Health - Health Fee and Costs](https://studenthealth.uiowa.edu/appointments/health-fee-and-costs)
+
+## Soutien psychologique et suivi hors campus
+
+Pour une première consultation, les étudiants inscrits peuvent appeler University Counseling Service (UCS) au 319-335-7294. La thérapie individuelle brève dure généralement de 3 à 8 séances. Si vous souhaitez un suivi prolongé, demandez de l’aide pour trouver un thérapeute hors campus dès la première consultation ou en cours de suivi. Vérifiez le réseau, le reste à charge par séance et les éventuelles conditions d’orientation auprès de votre assurance.
+
+- [UCS - Brief Individual Therapy](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
+- [UCS - Community Provider Database](https://cpd.counseling.uiowa.edu/faqs.aspx)
+
 ## Ressources
 
 - [Student Health](https://studenthealth.uiowa.edu/)
