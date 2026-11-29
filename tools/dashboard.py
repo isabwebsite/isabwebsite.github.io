@@ -241,7 +241,7 @@ def explore(builder,lang):
             ]
             content = ''.join(f'<section class="cinema-group"><h2>{link(name, url)}</h2><p>{escape(detail)}</p>'
                               f'<p>{link(label, info)}</p></section>' for name, url, detail, label, info in showcase)
-            venues = [('Sycamore Cinema · Iowa City', 'https://www.marcustheatres.com/theatre-locations/sycamore-cinema', '1602 Sycamore Street'),
+            venues = [('Sycamore Cinema · Iowa City', 'https://www.marcustheatres.com/theatre-locations/sycamore-cinema', '1602 Sycamore Street · ' + t['sycamore_program']),
                       ('Coral Ridge Cinema · Coralville', 'https://www.marcustheatres.com/theatre-locations/coral-ridge-cinema', '1451 Coral Ridge Avenue')]
             content += ('<section class="cinema-group"><h2>Marcus Theatres</h2>'
                         f'<p>{escape(t["marcus_formats"])}</p><p>{escape(t["marcus"])}</p>'
