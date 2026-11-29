@@ -77,7 +77,7 @@ A redação oficial sobre os critérios de elegibilidade requer atenção: a tab
 - [Leia a redação sobre os critérios de elegibilidade para estudantes do estacionamento Hancher](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [Horários de serviço da 54 Hancher–Newton Road](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
-## Mora em uma residência estudantil? Confira as opções de armazenamento e os produtos específicos para residências estudantis
+## Onde deixar o carro se você mora em uma residência estudantil
 
 Para um carro da residência estudantil usado principalmente para compras e viagens, compare as opções de armazenamento e o trajeto para buscar o carro. O estacionamento Hawkeye Storage Lot 39 exige residência atual em uma residência estudantil da universidade; Essa elegibilidade termina quando você se muda. A compra é feita separadamente do estacionamento para quem usa transporte público no Lote 85, mesmo que ambos estejam no mesmo local.
 

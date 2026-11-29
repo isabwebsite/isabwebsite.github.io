@@ -74,7 +74,7 @@ Links antigos do manual podem direcionar para um calendário separado do Centro 
 - [Perguntas frequentes do Centro de Redação · O que trazer e suporte para apresentações](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
 - [Antigo Centro de Oratória · Aviso sobre a mudança](https://uiowa.mywconline.net/)
 
-## Questões sobre contrato de aluguel ou outros assuntos jurídicos: solicite uma consulta com o Serviço Jurídico Estudantil
+## Student Legal Services: orientação sobre aluguel e outras questões jurídicas
 
 O Serviço Jurídico Estudantil oferece aos alunos matriculados consultas gratuitas com advogados licenciados, presenciais ou via Zoom. A página de agendamento atual solicita que você envie um e-mail para student-legal@uiowa.edu com uma descrição do problema e seu número de matrícula, e então complete o processo de cadastro do serviço. Contratos de aluguel, mensagens ou fotografias relevantes podem ser enviados diretamente ao serviço antes da reunião.
 
