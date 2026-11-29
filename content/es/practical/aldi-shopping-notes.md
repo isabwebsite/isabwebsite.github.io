@@ -3,71 +3,55 @@ lang: es
 kind: practical
 slug: aldi-shopping-notes
 category: food
-title: Su primera visita a ALDI: dos cosas que debe llevar
-summary: Elija una sucursal cercana, lleve una moneda de 25 centavos y bolsas, haga una pequeña compra práctica y familiarícese con la caja.
-takeaway: Lleve bolsas y una moneda de 25 centavos, compre lo necesario para algunas comidas y planifique el viaje de regreso a casa antes de llenar el carrito.
-edited: 2026-11-06
+title: Tu primera compra en ALDI
+summary: Lleva una moneda de 25 centavos para sacar el carrito y bolsas para guardar la compra después de pagar.
+takeaway: Si vuelves en autobús, localiza la parada antes de entrar y calcula cuánto puedes cargar desde allí hasta casa.
+edited: 2026-11-29
 checked: 2026-10-18
 site: ALDI · Iowa City/Coralville
 url: https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs
 tags: tienda de comestibles, comestibles, compras, ALDI, Aldi, supermercado, presupuesto, 买菜, 超市, 购物, 25美分, 购物车, 装袋, 省钱, 生活
 cover: assets/journal/aldi-shopping.jpg
-cover_alt: Su primera visita a ALDI: dos cosas que debe llevar
+cover_alt: Guía de ALDI sobre los carritos y las bolsas. Captura del 18 de octubre de 2026.
 cover_caption:
 related:
 ---
 
-ALDI puede ser un lugar útil para comprar la compra diaria una vez que conozcas algunas rutinas básicas. El depósito reembolsable del carrito y la zona de embolsado separada pueden resultar extraños al principio, pero son fáciles de usar. Piensa en tu primera visita como si fueras a comprar para varias comidas: elige alimentos que ya sabes usar, reserva presupuesto para lo esencial y compra lo que puedas llevar cómodamente a casa.
+## ¿Qué tienda te queda mejor para volver a casa?
 
-## Elige la sucursal que te quede más cerca
+La tienda de Iowa City está en 760 Ruppert Road y la de Coralville, en 2750 Heartland Drive. Consulta el horario y la ruta en los enlaces de cada tienda. La web de reparto puede elegir la sucursal según tu código postal, así que comprueba la dirección. Si vas en autobús, guarda la parada y el horario de vuelta. Deja tiempo para pagar, llenar las bolsas y llegar a la parada.
 
-Las dos sucursales locales están en 760 Ruppert Road en Iowa City y en 2750 Heartland Drive en Coralville. Consulta la página de cada tienda (enlace abajo) para ver su horario y cómo llegar. La sucursal que seleccione un sitio de entrega a domicilio puede simplemente usar tu código postal, así que confirma la dirección tú mismo.
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
 
-Al comparar ubicaciones, ten en cuenta el viaje de vuelta a casa con la compra. Un trayecto de ida un poco más corto puede ser menos útil si el regreso implica una larga caminata o una conexión complicada. Si vas en autobús, anota la parada de regreso y el horario antes de ir de compras, y sal con tiempo suficiente para empacar tus compras y llegar a tiempo.
+## Guarda una moneda de 25 centavos en la bolsa
 
-- [ALDI · Sucursal de Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Sucursal de Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+Para sacar un carrito, introduce una moneda de 25 centavos (un quarter) en el cierre. Al devolverlo, engánchalo al de la fila y recupera la moneda. Guárdala para la próxima compra. Lleva tus propias bolsas o cómpralas allí si se te olvidan.
 
-## Lleva una moneda de 25 centavos con tus bolsas de la compra
+![Guía de ALDI sobre los carritos y las bolsas. Captura del 18 de octubre de 2026.](/assets/journal/aldi-shopping.jpg)
 
-Lleva una moneda de 25 centavos de dólar estadounidense para liberar un carrito de la fila exterior. La moneda es un depósito reembolsable: cuando termines, devuelve el carrito y colócalo de nuevo en la fila para recuperar la moneda. Guardar una moneda en una bolsa de la compra reutilizable te ahorrará tener que buscar cambio la próxima vez.
+## Piensa en las próximas comidas
 
-Lleva también bolsas de casa, ya que empacarás tus propias compras. Si olvidas las tuyas, puedes comprarlas. Una mochila y una bolsa resistente son una buena opción para una primera compra pequeña, sobre todo si vas a caminar desde la parada del autobús.
+Para empezar, puedes comprar avena o pan para el desayuno y arroz o pasta para la cena. Añade huevos, legumbres o tofu si hay, dos verduras, una fruta y leche o la alternativa que suelas tomar. Si pruebas algo nuevo, lee los ingredientes y las indicaciones de la etiqueta, y elige un envase pequeño. Acuérdate de las salsas. Si todavía tienes margen, mira los aperitivos y los artículos de temporada que van cambiando.
 
+## ¿Es el precio por libra o por paquete?
 
+La etiqueta puede indicar el precio por libra (per lb), por onza (per oz), por unidad o por paquete. Compara precios expresados en la misma unidad. Una libra equivale a unos 454 gramos. Si el precio es por libra, multiplícalo por el peso en libras para saber cuánto pagarás. Un envase grande solo compensa si cabe en el refrigerador y vas a terminarlo. Si tienes dudas, haz una foto del precio y pregunta antes de llegar a la caja.
 
-![Preguntas frecuentes sobre compras en ALDI (18 de octubre de 2026): depósito del carrito y cómo empacar tus propias compras.](/assets/journal/aldi-shopping.jpg)
+## Paga en caja y luego llena las bolsas
 
-## Crea una cesta con comidas que puedas preparar tú mismo.
+En una caja con personal, quien te atiende escanea los productos y los coloca en un carrito. Después de pagar, llévalo a la zona de al lado para llenar tus bolsas. Pon las latas y los envases pesados debajo, y la fruta más delicada encima. En una caja de autoservicio, sigue las instrucciones de la pantalla. ALDI acepta efectivo, la mayoría de las tarjetas de débito, Visa, Mastercard, Discover, American Express, Apple Pay y Google Pay. Revisa los símbolos del terminal y lleva otra forma de pago por si acaso.
 
-Una forma sencilla de empezar es visualizar los próximos desayunos y cenas. La avena o el pan pueden servir para el desayuno; el arroz o la pasta pueden ser la base de las comidas posteriores. Añade una proteína que consumas habitualmente, como huevos, legumbres o tofu, si los tienes a mano; luego, dos verduras, una fruta y leche o una alternativa adecuada. La elección exacta depende de la disponibilidad y de tus necesidades dietéticas.
+## ¿Cuánto puedes cargar?
 
-Elige paquetes pequeños que ya conozcas y lee los ingredientes y la información nutricional antes de comprar algo nuevo. Añade las salsas que necesitarás para preparar comidas con esos ingredientes. Una vez que esta parte de la cesta se ajuste a tu presupuesto, echa un vistazo a los snacks y a los productos no alimenticios que van cambiando; es más fácil decidir qué añadir cuando la cena ya está resuelta.
-
-## Utiliza el precio unitario para entender el significado de la etiqueta.
-
-Las etiquetas de los estantes pueden mostrar el precio por libra, por onza, por unidad o por el paquete completo. Compara las unidades equivalentes antes de decidir qué opción es más económica. Una libra equivale aproximadamente a 454 gramos, por lo que el precio por libra debe multiplicarse por el peso del paquete, en lugar de considerarse como el costo de toda la bolsa.
-
-Para un refrigerador pequeño, la cantidad útil es la que consumirá. Un paquete grande con un precio unitario más bajo puede resultar más caro a largo plazo si parte del contenido queda sin usar. Si una etiqueta le resulta confusa, fotografíela y pregunte a un empleado antes de llegar a la caja, mientras aún es fácil cambiar la cantidad.
-
-## En una caja atendida por personal, pague antes de empacar.
-
-En una caja atendida por personal, el cajero escanea los productos y los coloca en un carrito. Después de pagar, diríjase al área de empaque para clasificarlos a su propio ritmo. Coloque las latas y cajas pesadas en la parte inferior y las frutas y verduras delicadas en la parte superior. Si elige una caja de autopago, siga las instrucciones de la máquina para escanear y pagar.
-
-En las preguntas frecuentes sobre pagos de ALDI se indica que se aceptan efectivo, la mayoría de las tarjetas de débito, Visa, Mastercard, Discover, American Express, Apple Pay y Google Pay. Consulta la señalización del terminal y ten a mano un método de pago alternativo. Una vez realizado el pago y tu carrito esté fuera de la caja, puedes organizar la compra para la siguiente parte del trayecto.
-
-## Compra lo que te llevarás a casa
-
-Para tu primer viaje sin coche, una mochila y una bolsa te facilitarán calcular lo que puedes llevar cómodamente. Es mejor reservar cajas de bebidas, una bolsa grande de arroz o varios botes de productos de limpieza para un viaje con transporte adecuado. Una bolsa térmica es útil para las compras refrigeradas; regresa directamente a casa una vez que las hayas empacado.
-
-Si eliges la opción de entrega a domicilio o recogida en tienda, compara el total final online con el de tu visita a la tienda. Los precios de los artículos, los gastos de envío o recogida y los cargos por bolsas pueden afectar el resultado. La página de ayuda de ALDI para pedidos online explica estos cargos, así que utiliza el importe final en lugar del subtotal del producto al planificar tu presupuesto de compra.
+Para una primera compra a pie o en autobús, prueba con una mochila y una bolsa resistente. Deja las cajas de bebidas, los sacos de arroz y los envases pesados de limpieza para cuando puedas ir en auto. Guarda los refrigerados en una bolsa térmica y vuelve directamente a casa. Si prefieres la entrega a domicilio o recoger un pedido, compara el total al pagar con el coste de ir a la tienda. Pueden cambiar los precios y sumarse cargos por entrega, recogida o bolsas.
 
 > Editado de forma independiente por ISAB · Fuentes consultadas el 18 de octubre de 2026. Confirma los horarios, precios y condiciones aplicables a través de las fuentes enlazadas antes de viajar o comprar.
 
-## Fuentes y enlaces útiles
+## Tiendas y condiciones de compra
 
-- [ALDI · Sucursal de Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Sucursal de Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
-- [ALDI · Preguntas frecuentes sobre depósito de carrito, bolsas y pago](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
-- [ALDI · Métodos de pago en tienda](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
-- [ALDI · Comisiones por pedidos en línea](https://help.aldi.us/faqs/article/Online-Ordering-Fees)
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+- [ALDI · Carritos, bolsas y cajas](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
+- [ALDI · Formas de pago en tienda](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
+- [ALDI · Cargos de los pedidos en línea](https://help.aldi.us/faqs/article/Online-Ordering-Fees)
