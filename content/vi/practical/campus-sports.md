@@ -19,7 +19,7 @@ related:
 
 Các hoạt động thể thao trong khuôn viên trường có thể phù hợp với lịch trình hàng tuần mà không cần tham gia đội tuyển thi đấu. Bạn có thể sử dụng máy chạy bộ giữa các giờ học, bơi sau giờ thực hành hoặc thử một lớp học nhóm với bạn bè. Điểm khởi đầu hữu ích là hoạt động và ngày bạn muốn tham gia: điều đó sẽ xác định tòa nhà, giờ mở cửa và bất kỳ đăng ký bổ sung nào. Hướng dẫn ISAB này sẽ hướng dẫn bạn qua các lựa chọn đó để chuyến thăm đầu tiên của bạn cảm thấy quen thuộc.
 
-## Trung tâm Thể thao và Sức khỏe Sinh viên (CRWC) dành cho việc tập luyện ở khu vực trung tâm; Nhà thi đấu (Field House) dành cho các hoạt động ở phía tây khuôn viên trường
+## Tập luyện ở đâu? CRWC ở trung tâm, Field House ở phía tây khuôn viên trường
 
 Trung tâm Thể thao và Sức khỏe Sinh viên, thường được viết tắt là CRWC, nằm ở số 309 đường S Madison. Nơi đây kết hợp các thiết bị tập luyện sức mạnh và tim mạch, đường chạy trong nhà, sân thể thao, phòng học nhóm và bể bơi, vì vậy đây là một địa điểm lý tưởng để khám phá nếu bạn học tập gần trung tâm thành phố. Nhà thi đấu (Field House), ở số 225 đường S Grand Avenue phía tây khuôn viên trường, cũng có không gian tập thể dục và nhiều sân thể thao, bao gồm cả khu vực cầu lông/pickleball. Các sân thể thao có thể sử dụng tự do khi không được đặt trước cho các chương trình.
 
