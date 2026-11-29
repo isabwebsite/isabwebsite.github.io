@@ -1,0 +1,33 @@
+---
+lang: ar
+kind: handbook
+slug: arrival-checklist
+category: home
+title: قائمة الأسبوع الأول
+summary: احفظ عنوان السكن وطريقة استلام المفاتيح والطريق من المطار. عند الوصول راجع مهامك وموعد اللقاء التعريفي في iHawk.
+takeaway: اتصل بشبكة eduroam وراجع سجل اللقاحات وتاريخ بدء التأمين وحافلة العودة من المتجر. إذا كان لديك عمل فراجع إرشادات SSN.
+edited: 2026-11-28
+checked: 2026-11-28
+site: ISAB
+tags: قائمة الأسبوع الأول, handbook
+related: handbook/fall-2026
+---
+
+- [المواصلات ورخصة القيادة وشراء سيارة](/ar/guides/handbook/driving/)
+- [الهاتف والإنترنت وتطبيق الجامعة](/ar/guides/handbook/phone-internet/)
+- [الصحة واللقاحات والتأمين](/ar/guides/handbook/student-health/)
+- [البنوك والائتمان وSSN والضرائب](/ar/guides/handbook/banking-tax/)
+- [تقييم الإنجليزية: القراءة والاستماع والكتابة والمحادثة](/ar/guides/handbook/english-assessments/)
+- [المنظمات الطلابية وإرشاد الأقران](/ar/guides/handbook/organizations/)
+
+## روابط وموارد
+
+- [ISSS · iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)
+- [ما يجب التحقق منه قبل توقيع عقد إيجار في مدينة آيوا](/ar/guides/practical/housing-before-signing/)
+- [من سيدار رابيدز أو مطار شيكاغو أوهير إلى مدينة آيوا](/ar/guides/ride/cid-arrival/)
+- [ما هي السجلات الصحية المطلوبة قبل بدء الدراسة؟](/ar/guides/practical/health-records-and-coverage/)
+- [الهاتف والإنترنت وتطبيق الجامعة](/ar/guides/handbook/phone-internet/)
+- [البنوك والائتمان وSSN والضرائب](/ar/guides/handbook/banking-tax/)
+- [من أين نبدأ عندما تصبح الحياة اليومية صعبة](/ar/guides/practical/student-support/)
+
+[← الدليل حسب الموضوع](/ar/guides/handbook/fall-2026/#section-7)
