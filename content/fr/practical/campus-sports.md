@@ -6,7 +6,7 @@ category: weekend
 title: Trouvez une façon de bouger qui correspond à votre semaine
 summary: Trouvez le bon bâtiment, vérifiez votre adhésion, faites vos valises pour une baignade ou un cours et comprenez l'inscription séparée pour les sports intra-muros.
 takeaway: Trouvez le bon bâtiment, vérifiez votre adhésion, faites vos valises pour une baignade ou un cours et comprenez l'inscription séparée pour les sports intra-muros.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Notes sur les loisirs sur le campus
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ Si le fonctionnement d'une machine, d'une page de réservation ou les conditions
 
 ## Sources et liens utiles
 
-- [CRWC · Installations et horaires / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Field House · Tribunaux et emplacement / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Loisirs · Adhésions / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Loisirs · Application officielle / 官方 App](https://recserv.uiowa.edu/RecServApp)
-- [Sports aquatiques · Horaires de piscine / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Fitness de groupe · Participation / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Sports intra-muros · Inscription et frais / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Clubs de sport · Active directory / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Installations et horaires](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Field House · Tribunaux et emplacement](https://recserv.uiowa.edu/field-house)
+- [Loisirs · Adhésions](https://recserv.uiowa.edu/memberships)
+- [Loisirs · Application officielle](https://recserv.uiowa.edu/RecServApp)
+- [Sports aquatiques · Horaires de piscine](https://recserv.uiowa.edu/aquatics)
+- [Fitness de groupe · Participation](https://recserv.uiowa.edu/groupfit)
+- [Sports intra-muros · Inscription et frais](https://recserv.uiowa.edu/intramural-sports)
+- [Clubs de sport · Active directory](https://recserv.uiowa.edu/sport-clubs)

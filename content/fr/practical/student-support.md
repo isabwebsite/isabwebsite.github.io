@@ -6,7 +6,7 @@ category: care
 title: Par où commencer lorsque la vie quotidienne devient difficile
 summary: Trouvez un itinéraire pour les difficultés inattendues, l'aide alimentaire et les repas, la rédaction, les présentations et les questions juridiques.
 takeaway: Trouvez un itinéraire pour les difficultés inattendues, l'aide alimentaire et les repas, la rédaction, les présentations et les questions juridiques.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Itinéraires de soutien aux étudiants
 url: https://dos.uiowa.edu/assistance
@@ -27,7 +27,7 @@ Par exemple, si une hospitalisation vous a laissé(e) perplexe quant à la mani�
 
 - [Aide et soutien aux étudiants · Rendez-vous et contact](https://dos.uiowa.edu/assistance)
 
-## Problèmes d'alimentation, de logement ou d'argent : prenez rendez-vous pour un entretien sur les besoins essentiels
+## Alimentation, logement, budget : prendre rendez-vous avec l’équipe Basic Needs
 
 La page « Besoins essentiels » vous permet de prendre rendez-vous avec un conseiller spécialisé dans l'accès à l'alimentation, la stabilité du logement et les finances. Vous pouvez y recourir dès l'apparition d'un problème, ou après un événement imprévu. Une introduction précise est utile : « Mon budget courses ne me permettra pas de tenir jusqu'au mois prochain » ou « Il se peut que je sois en période de transition entre deux baux. »
 
@@ -74,7 +74,7 @@ Les anciens liens du guide peuvent renvoyer vers un calendrier distinct du Centr
 - [FAQ du Centre d'écriture · Matériel à apporter et aide à la présentation](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
 - [Ancien Centre d'expression orale · Avis de déménagement](https://uiowa.mywconline.net/)
 
-## Question concernant un bail ou autre question juridique : demandez une consultation auprès du Service juridique étudiant
+## Bail ou autre question de droit : consulter Student Legal Services
 
 Le Service juridique étudiant offre aux étudiants inscrits des consultations gratuites avec des avocats agréés, en personne ou par Zoom. La page de prise de rendez-vous vous invite à envoyer un courriel à student-legal@uiowa.edu en décrivant votre problème et en indiquant votre numéro d'étudiant, puis à suivre la procédure d'inscription. Vous pouvez fournir directement au service les baux, messages ou photos pertinents avant votre rendez-vous.
 
@@ -92,13 +92,13 @@ Utilisez les procédures de prise de rendez-vous, de téléchargement et de cont
 
 ## Sources et liens utiles
 
-- [Soins et assistance aux étudiants · Assistance et contact / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [Besoins fondamentaux · Conseiller et ressources / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Garde-manger · Règles et horaires de visite actuels / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [FAQ sur le garde-manger alimentaire · Éligibilité / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Partager un repas Hawkeye · Demandes / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [Fonds d'urgence pour la vie étudiante · Admissibilité / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [Centre d'écriture · Entrée de réservation en cours / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [FAQ du Centre d'écriture · Rédaction et présentations / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [Ancien Centre Parlant · Annonce de déménagement / 迁移公告](https://uiowa.mywconline.net/)
-- [Services juridiques étudiants · Instructions de rendez-vous / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [Soins et assistance aux étudiants · Assistance et contact](https://dos.uiowa.edu/assistance)
+- [Besoins fondamentaux · Conseiller et ressources](https://dos.uiowa.edu/basic-needs)
+- [Garde-manger · Règles et horaires de visite actuels](https://foodpantry.org.uiowa.edu/)
+- [FAQ sur le garde-manger alimentaire · Éligibilité](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Partager un repas Hawkeye · Demandes](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [Fonds d'urgence pour la vie étudiante · Admissibilité](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [Centre d'écriture · Entrée de réservation en cours](https://writingcenter.uiowa.edu/)
+- [FAQ du Centre d'écriture · Rédaction et présentations](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [Ancien Centre Parlant · Annonce de déménagement](https://uiowa.mywconline.net/)
+- [Services juridiques étudiants · Instructions de rendez-vous](https://studentlegal.uiowa.edu/schedule)
