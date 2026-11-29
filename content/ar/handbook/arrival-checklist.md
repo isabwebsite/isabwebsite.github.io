@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — راجع سجل التطعيم. إذا لم يكن لديك ما يثبت تلقي إحدى جرعات MMR المطلوبة، فاتصل بنفسك بمركز Student Health على الرقم 319-335-8394 واسأل عن الوثائق المطلوبة واحجز موعدًا للتطعيم عند الحاجة. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — جرّب تسجيل الدخول إلى MyUI باستخدام HawkID، وتواصل مع ITS إذا واجهت مشكلة. لاستلام بطاقتك الجامعية Iowa One Card، راجع تعليمات MyUI وأحضر إلى مكتب البطاقات وثيقة هوية حكومية سارية تحمل صورتك وتقبلها الجامعة. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [بدء العمل مساعدًا للبحث أو التدريس](/ar/guides/handbook/study-funding/)
+- [تأمين الشهر الأول إذا بدأت الدراسة في أواخر أغسطس](/ar/guides/handbook/student-health/)
+
 - [المواصلات ورخصة القيادة وشراء سيارة](/ar/guides/handbook/driving/)
 - [الهاتف والإنترنت وتطبيق الجامعة](/ar/guides/handbook/phone-internet/)
 - [الصحة واللقاحات والتأمين](/ar/guides/handbook/student-health/)

@@ -13,6 +13,16 @@ tags: البنوك والائتمان وSSN والضرائب, handbook
 related: handbook/fall-2026
 ---
 
+## مقارنة الاسترداد النقدي لبطاقات الطلاب
+
+البطاقات الثلاث بلا رسوم سنوية. إنفاق 100 دولار على وجبة مؤهلة يعيد 3 دولارات بمعدل 3% أو 1.50 دولار بمعدل 1.5%. لا تندرج متاجر مثل Walmart وTarget ضمن فئة البقالة لدى Savor.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — استرداد 1.5% على المشتريات المؤهلة دون تفعيل فئات.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — استرداد 3% على البقالة والمطاعم والترفيه وخدمات البث المؤهلة، و1% على المشتريات العادية الأخرى.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — فعّل العرض كل ربع سنة لتحصل على 5% في الفئات المحددة حتى السقف، و1% على الباقي وما يتجاوز السقف. يمنح Cashback Match في نهاية السنة الأولى مبلغًا يعادل ما اكتسبته وفق الشروط.
+
+تحقق من حد الإنفاق وموعد انتهاء مكافأة فتح الحساب. ادفع رصيد الكشف كاملًا عند الاستحقاق وقارن رسوم التاجر بالاسترداد.
+
 ## روابط وموارد
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)
