@@ -13,6 +13,15 @@ tags: यातायात, ड्राइविंग लाइसेंस �
 related: handbook/fall-2026
 ---
 
+## गाड़ी लेने से पहले बीमा खरीदना
+
+1. विक्रेता से VIN लें। लाइसेंस, पार्किंग का पता और सालाना अनुमानित मील तैयार रखें। कंपनियों या आयोवा के लाइसेंसधारी एजेंट से एक जैसी सीमा और कटौती योग्य राशि पर भाव लें। विदेशी लाइसेंस की स्वीकृति पूछें।
+2. आयोवा की न्यूनतम देयता सीमा 20/40/15 है: एक घायल व्यक्ति के लिए $20,000, प्रति दुर्घटना सभी चोटों के लिए $40,000 और दूसरों की संपत्ति के लिए $15,000। अपनी गाड़ी के लिए collision और comprehensive (जैसे ओले या चोरी) देखें। ऋण या लीज़ की शर्तें जाँचें।
+3. VIN, चालकों और बीमा लागू होने का सही समय जाँचें। गाड़ी चलाने से पहले पॉलिसी खरीदकर बीमा कार्ड लें।
+
+- [Iowa Insurance Division · Auto Insurance](https://iid.iowa.gov/consumers/insurance/auto)
+- [Iowa Insurance Division · Agent Search](https://iid.iowa.gov/find-licensed-insurance-agent)
+
 ## उपयोगी संसाधन
 
 - [Iowa DOT · New to Iowa](https://iowadot.gov/drivers-licenses-ids/new-iowa)
