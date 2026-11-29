@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "articles": 869,
   "unique_articles": 79,
   "routes": 1225,
@@ -143,7 +143,7 @@
       "lang": "ar",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/handbook/organizations.md",
@@ -391,7 +391,7 @@
       "lang": "ar",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/banking-notes.md",
@@ -407,7 +407,7 @@
       "lang": "ar",
       "key": "practical/bike-ebike-scooter-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/bike-library-notes.md",
@@ -423,7 +423,7 @@
       "lang": "ar",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/campus-sports.md",
@@ -431,7 +431,7 @@
       "lang": "ar",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/classes-and-peer-mentors.md",
@@ -511,7 +511,7 @@
       "lang": "ar",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/parking-permit-notes.md",
@@ -519,7 +519,7 @@
       "lang": "ar",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/student-support.md",
@@ -527,7 +527,7 @@
       "lang": "ar",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/practical/study-spaces.md",
@@ -567,7 +567,7 @@
       "lang": "ar",
       "key": "practical/wells-fargo-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/resource/anki-notes.md",
@@ -606,8 +606,8 @@
       "path": "/ar/guides/ride/cid-arrival/",
       "lang": "ar",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ar/ride/coralville-fares.md",
@@ -775,7 +775,7 @@
       "lang": "bn",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/handbook/organizations.md",
@@ -1023,7 +1023,7 @@
       "lang": "bn",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/banking-notes.md",
@@ -1031,7 +1031,7 @@
       "lang": "bn",
       "key": "practical/banking-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/bike-ebike-scooter-notes.md",
@@ -1055,7 +1055,7 @@
       "lang": "bn",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/campus-sports.md",
@@ -1063,7 +1063,7 @@
       "lang": "bn",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/classes-and-peer-mentors.md",
@@ -1143,7 +1143,7 @@
       "lang": "bn",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/parking-permit-notes.md",
@@ -1151,7 +1151,7 @@
       "lang": "bn",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/student-support.md",
@@ -1159,7 +1159,7 @@
       "lang": "bn",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/practical/study-spaces.md",
@@ -1238,8 +1238,8 @@
       "path": "/bn/guides/ride/cid-arrival/",
       "lang": "bn",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/bn/ride/coralville-fares.md",
@@ -1407,7 +1407,7 @@
       "lang": "en",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/handbook/organizations.md",
@@ -1655,7 +1655,7 @@
       "lang": "en",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/banking-notes.md",
@@ -1687,7 +1687,7 @@
       "lang": "en",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/campus-sports.md",
@@ -1695,7 +1695,7 @@
       "lang": "en",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/classes-and-peer-mentors.md",
@@ -1775,7 +1775,7 @@
       "lang": "en",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/parking-permit-notes.md",
@@ -1783,7 +1783,7 @@
       "lang": "en",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/student-support.md",
@@ -1791,7 +1791,7 @@
       "lang": "en",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/practical/study-spaces.md",
@@ -1870,8 +1870,8 @@
       "path": "/en/guides/ride/cid-arrival/",
       "lang": "en",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/en/ride/coralville-fares.md",
@@ -2039,7 +2039,7 @@
       "lang": "es",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/handbook/organizations.md",
@@ -2287,7 +2287,7 @@
       "lang": "es",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/banking-notes.md",
@@ -2319,7 +2319,7 @@
       "lang": "es",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/campus-sports.md",
@@ -2327,7 +2327,7 @@
       "lang": "es",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/classes-and-peer-mentors.md",
@@ -2407,7 +2407,7 @@
       "lang": "es",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/parking-permit-notes.md",
@@ -2415,7 +2415,7 @@
       "lang": "es",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/student-support.md",
@@ -2423,7 +2423,7 @@
       "lang": "es",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/practical/study-spaces.md",
@@ -2502,8 +2502,8 @@
       "path": "/es/guides/ride/cid-arrival/",
       "lang": "es",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/es/ride/coralville-fares.md",
@@ -2671,7 +2671,7 @@
       "lang": "fr",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/handbook/organizations.md",
@@ -2919,7 +2919,7 @@
       "lang": "fr",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/banking-notes.md",
@@ -2951,7 +2951,7 @@
       "lang": "fr",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/campus-sports.md",
@@ -2959,7 +2959,7 @@
       "lang": "fr",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/classes-and-peer-mentors.md",
@@ -2975,7 +2975,7 @@
       "lang": "fr",
       "key": "practical/costco-shopping-gas-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/counseling-support.md",
@@ -3039,7 +3039,7 @@
       "lang": "fr",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/parking-permit-notes.md",
@@ -3047,7 +3047,7 @@
       "lang": "fr",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/student-support.md",
@@ -3055,7 +3055,7 @@
       "lang": "fr",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/practical/study-spaces.md",
@@ -3134,8 +3134,8 @@
       "path": "/fr/guides/ride/cid-arrival/",
       "lang": "fr",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/fr/ride/coralville-fares.md",
@@ -3303,7 +3303,7 @@
       "lang": "hi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/handbook/organizations.md",
@@ -3551,7 +3551,7 @@
       "lang": "hi",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/banking-notes.md",
@@ -3583,7 +3583,7 @@
       "lang": "hi",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/campus-sports.md",
@@ -3591,7 +3591,7 @@
       "lang": "hi",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/classes-and-peer-mentors.md",
@@ -3671,7 +3671,7 @@
       "lang": "hi",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/parking-permit-notes.md",
@@ -3679,7 +3679,7 @@
       "lang": "hi",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/student-support.md",
@@ -3687,7 +3687,7 @@
       "lang": "hi",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/practical/study-spaces.md",
@@ -3766,8 +3766,8 @@
       "path": "/hi/guides/ride/cid-arrival/",
       "lang": "hi",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/hi/ride/coralville-fares.md",
@@ -3935,7 +3935,7 @@
       "lang": "ko",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/handbook/organizations.md",
@@ -4183,7 +4183,7 @@
       "lang": "ko",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/banking-notes.md",
@@ -4215,7 +4215,7 @@
       "lang": "ko",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/campus-sports.md",
@@ -4223,7 +4223,7 @@
       "lang": "ko",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/classes-and-peer-mentors.md",
@@ -4303,7 +4303,7 @@
       "lang": "ko",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/parking-permit-notes.md",
@@ -4311,7 +4311,7 @@
       "lang": "ko",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/student-support.md",
@@ -4319,7 +4319,7 @@
       "lang": "ko",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/practical/study-spaces.md",
@@ -4398,8 +4398,8 @@
       "path": "/ko/guides/ride/cid-arrival/",
       "lang": "ko",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/ko/ride/coralville-fares.md",
@@ -4567,7 +4567,7 @@
       "lang": "pt",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/handbook/organizations.md",
@@ -4815,7 +4815,7 @@
       "lang": "pt",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/banking-notes.md",
@@ -4847,7 +4847,7 @@
       "lang": "pt",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/campus-sports.md",
@@ -4855,7 +4855,7 @@
       "lang": "pt",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/classes-and-peer-mentors.md",
@@ -4935,7 +4935,7 @@
       "lang": "pt",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/parking-permit-notes.md",
@@ -4943,7 +4943,7 @@
       "lang": "pt",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/student-support.md",
@@ -4951,7 +4951,7 @@
       "lang": "pt",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/practical/study-spaces.md",
@@ -5030,8 +5030,8 @@
       "path": "/pt/guides/ride/cid-arrival/",
       "lang": "pt",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/pt/ride/coralville-fares.md",
@@ -5199,7 +5199,7 @@
       "lang": "sw",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/handbook/organizations.md",
@@ -5447,7 +5447,7 @@
       "lang": "sw",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/banking-notes.md",
@@ -5479,7 +5479,7 @@
       "lang": "sw",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/campus-sports.md",
@@ -5487,7 +5487,7 @@
       "lang": "sw",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/classes-and-peer-mentors.md",
@@ -5567,7 +5567,7 @@
       "lang": "sw",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/parking-permit-notes.md",
@@ -5575,7 +5575,7 @@
       "lang": "sw",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/student-support.md",
@@ -5583,7 +5583,7 @@
       "lang": "sw",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/practical/study-spaces.md",
@@ -5662,8 +5662,8 @@
       "path": "/sw/guides/ride/cid-arrival/",
       "lang": "sw",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/sw/ride/coralville-fares.md",
@@ -5831,7 +5831,7 @@
       "lang": "vi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/handbook/organizations.md",
@@ -6079,7 +6079,7 @@
       "lang": "vi",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/banking-notes.md",
@@ -6111,7 +6111,7 @@
       "lang": "vi",
       "key": "practical/campus-parking-lots",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/campus-sports.md",
@@ -6119,7 +6119,7 @@
       "lang": "vi",
       "key": "practical/campus-sports",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/classes-and-peer-mentors.md",
@@ -6199,7 +6199,7 @@
       "lang": "vi",
       "key": "practical/outdoor-active",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/parking-permit-notes.md",
@@ -6207,7 +6207,7 @@
       "lang": "vi",
       "key": "practical/parking-permit-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/student-support.md",
@@ -6215,7 +6215,7 @@
       "lang": "vi",
       "key": "practical/student-support",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/practical/study-spaces.md",
@@ -6294,8 +6294,8 @@
       "path": "/vi/guides/ride/cid-arrival/",
       "lang": "vi",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/vi/ride/coralville-fares.md",
@@ -6463,7 +6463,7 @@
       "lang": "zh",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/zh/handbook/organizations.md",
@@ -6711,7 +6711,7 @@
       "lang": "zh",
       "key": "practical/aldi-shopping-notes",
       "checked": "2026-10-18",
-      "edited": "2026-11-06"
+      "edited": "2026-11-29"
     },
     {
       "file": "content/zh/practical/banking-notes.md",
@@ -6926,8 +6926,8 @@
       "path": "/zh/guides/ride/cid-arrival/",
       "lang": "zh",
       "key": "ride/cid-arrival",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-11-29",
+      "edited": "2026-11-29"
     },
     {
       "file": "content/zh/ride/coralville-fares.md",
