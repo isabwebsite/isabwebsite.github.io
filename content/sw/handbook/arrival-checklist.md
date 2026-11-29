@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — Kagua rekodi zako za chanjo. Ikiwa huna uthibitisho wa dozi ya MMR inayohitajika, piga simu mwenyewe kwa Student Health kupitia 319-335-8394 kuuliza nyaraka za kuwasilisha na kupanga miadi ya chanjo ikihitajika. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — Jaribu kuingia MyUI kwa HawkID yako. Ukipata tatizo, wasiliana na ITS. Kwa kadi ya mwanafunzi ya Iowa One Card, angalia maelekezo kwenye MyUI na uende ofisini na kitambulisho halali cha serikali chenye picha kinachokubaliwa na chuo. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [Kuanza kazi kama RA au TA](/sw/guides/handbook/study-funding/)
+- [Bima ikiwa masomo yanaanza mwishoni mwa Agosti](/sw/guides/handbook/student-health/)
+
 - [Usafiri, leseni na kununua gari](/sw/guides/handbook/driving/)
 - [Simu, Wi-Fi na programu ya chuo](/sw/guides/handbook/phone-internet/)
 - [Afya, chanjo na bima](/sw/guides/handbook/student-health/)

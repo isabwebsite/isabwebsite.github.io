@@ -13,6 +13,13 @@ tags: Afya, chanjo na bima, handbook
 related: handbook/fall-2026
 ---
 
+## Bima ikiwa masomo yanaanza mwishoni mwa Agosti
+
+Kwa mwanafunzi wa kimataifa aliyejiunga na SHIP ambaye masomo yake yanaanza Agosti, bima na malipo huanza tarehe 1 Agosti. Tenga malipo ya mwezi mzima. Msaidizi anayestahili akianza kazi na kuwasilisha fomu ya MyUI Agosti, mchango wa chuo kwa kawaida huanza tarehe 1 Septemba. Ukiwa na bima nyingine, wasilisha uthibitisho. Kagua MyUI na U-Bill.
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## Nyenzo
 
 - [Student Health](https://studenthealth.uiowa.edu/)
