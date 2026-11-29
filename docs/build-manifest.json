@@ -1,8 +1,8 @@
 {
   "date": "2026-11-28",
-  "articles": 748,
-  "unique_articles": 68,
-  "routes": 1093,
+  "articles": 869,
+  "unique_articles": 79,
+  "routes": 1214,
   "languages": [
     "en",
     "zh",
@@ -90,10 +90,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/ar/handbook/arrival-checklist.md",
+      "path": "/ar/guides/handbook/arrival-checklist/",
+      "lang": "ar",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/banking-tax.md",
+      "path": "/ar/guides/handbook/banking-tax/",
+      "lang": "ar",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/campus-glossary.md",
+      "path": "/ar/guides/handbook/campus-glossary/",
+      "lang": "ar",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/campus-safety.md",
+      "path": "/ar/guides/handbook/campus-safety/",
+      "lang": "ar",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/driving.md",
+      "path": "/ar/guides/handbook/driving/",
+      "lang": "ar",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/english-assessments.md",
+      "path": "/ar/guides/handbook/english-assessments/",
+      "lang": "ar",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/ar/handbook/fall-2026.md",
       "path": "/ar/guides/handbook/fall-2026/",
       "lang": "ar",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/organizations.md",
+      "path": "/ar/guides/handbook/organizations/",
+      "lang": "ar",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/phone-internet.md",
+      "path": "/ar/guides/handbook/phone-internet/",
+      "lang": "ar",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/student-health.md",
+      "path": "/ar/guides/handbook/student-health/",
+      "lang": "ar",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/student-voices.md",
+      "path": "/ar/guides/handbook/student-voices/",
+      "lang": "ar",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/study-funding.md",
+      "path": "/ar/guides/handbook/study-funding/",
+      "lang": "ar",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -634,10 +722,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/bn/handbook/arrival-checklist.md",
+      "path": "/bn/guides/handbook/arrival-checklist/",
+      "lang": "bn",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/banking-tax.md",
+      "path": "/bn/guides/handbook/banking-tax/",
+      "lang": "bn",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/campus-glossary.md",
+      "path": "/bn/guides/handbook/campus-glossary/",
+      "lang": "bn",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/campus-safety.md",
+      "path": "/bn/guides/handbook/campus-safety/",
+      "lang": "bn",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/driving.md",
+      "path": "/bn/guides/handbook/driving/",
+      "lang": "bn",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/english-assessments.md",
+      "path": "/bn/guides/handbook/english-assessments/",
+      "lang": "bn",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/bn/handbook/fall-2026.md",
       "path": "/bn/guides/handbook/fall-2026/",
       "lang": "bn",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/organizations.md",
+      "path": "/bn/guides/handbook/organizations/",
+      "lang": "bn",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/phone-internet.md",
+      "path": "/bn/guides/handbook/phone-internet/",
+      "lang": "bn",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/student-health.md",
+      "path": "/bn/guides/handbook/student-health/",
+      "lang": "bn",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/student-voices.md",
+      "path": "/bn/guides/handbook/student-voices/",
+      "lang": "bn",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/study-funding.md",
+      "path": "/bn/guides/handbook/study-funding/",
+      "lang": "bn",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -1178,10 +1354,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/en/handbook/arrival-checklist.md",
+      "path": "/en/guides/handbook/arrival-checklist/",
+      "lang": "en",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/banking-tax.md",
+      "path": "/en/guides/handbook/banking-tax/",
+      "lang": "en",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/campus-glossary.md",
+      "path": "/en/guides/handbook/campus-glossary/",
+      "lang": "en",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/campus-safety.md",
+      "path": "/en/guides/handbook/campus-safety/",
+      "lang": "en",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/driving.md",
+      "path": "/en/guides/handbook/driving/",
+      "lang": "en",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/english-assessments.md",
+      "path": "/en/guides/handbook/english-assessments/",
+      "lang": "en",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/en/handbook/fall-2026.md",
       "path": "/en/guides/handbook/fall-2026/",
       "lang": "en",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/organizations.md",
+      "path": "/en/guides/handbook/organizations/",
+      "lang": "en",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/phone-internet.md",
+      "path": "/en/guides/handbook/phone-internet/",
+      "lang": "en",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/student-health.md",
+      "path": "/en/guides/handbook/student-health/",
+      "lang": "en",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/student-voices.md",
+      "path": "/en/guides/handbook/student-voices/",
+      "lang": "en",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/study-funding.md",
+      "path": "/en/guides/handbook/study-funding/",
+      "lang": "en",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -1722,10 +1986,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/es/handbook/arrival-checklist.md",
+      "path": "/es/guides/handbook/arrival-checklist/",
+      "lang": "es",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/banking-tax.md",
+      "path": "/es/guides/handbook/banking-tax/",
+      "lang": "es",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/campus-glossary.md",
+      "path": "/es/guides/handbook/campus-glossary/",
+      "lang": "es",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/campus-safety.md",
+      "path": "/es/guides/handbook/campus-safety/",
+      "lang": "es",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/driving.md",
+      "path": "/es/guides/handbook/driving/",
+      "lang": "es",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/english-assessments.md",
+      "path": "/es/guides/handbook/english-assessments/",
+      "lang": "es",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/es/handbook/fall-2026.md",
       "path": "/es/guides/handbook/fall-2026/",
       "lang": "es",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/organizations.md",
+      "path": "/es/guides/handbook/organizations/",
+      "lang": "es",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/phone-internet.md",
+      "path": "/es/guides/handbook/phone-internet/",
+      "lang": "es",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/student-health.md",
+      "path": "/es/guides/handbook/student-health/",
+      "lang": "es",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/student-voices.md",
+      "path": "/es/guides/handbook/student-voices/",
+      "lang": "es",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/study-funding.md",
+      "path": "/es/guides/handbook/study-funding/",
+      "lang": "es",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -2266,10 +2618,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/fr/handbook/arrival-checklist.md",
+      "path": "/fr/guides/handbook/arrival-checklist/",
+      "lang": "fr",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/banking-tax.md",
+      "path": "/fr/guides/handbook/banking-tax/",
+      "lang": "fr",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/campus-glossary.md",
+      "path": "/fr/guides/handbook/campus-glossary/",
+      "lang": "fr",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/campus-safety.md",
+      "path": "/fr/guides/handbook/campus-safety/",
+      "lang": "fr",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/driving.md",
+      "path": "/fr/guides/handbook/driving/",
+      "lang": "fr",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/english-assessments.md",
+      "path": "/fr/guides/handbook/english-assessments/",
+      "lang": "fr",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/fr/handbook/fall-2026.md",
       "path": "/fr/guides/handbook/fall-2026/",
       "lang": "fr",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/organizations.md",
+      "path": "/fr/guides/handbook/organizations/",
+      "lang": "fr",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/phone-internet.md",
+      "path": "/fr/guides/handbook/phone-internet/",
+      "lang": "fr",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/student-health.md",
+      "path": "/fr/guides/handbook/student-health/",
+      "lang": "fr",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/student-voices.md",
+      "path": "/fr/guides/handbook/student-voices/",
+      "lang": "fr",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/study-funding.md",
+      "path": "/fr/guides/handbook/study-funding/",
+      "lang": "fr",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -2810,10 +3250,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/hi/handbook/arrival-checklist.md",
+      "path": "/hi/guides/handbook/arrival-checklist/",
+      "lang": "hi",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/banking-tax.md",
+      "path": "/hi/guides/handbook/banking-tax/",
+      "lang": "hi",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/campus-glossary.md",
+      "path": "/hi/guides/handbook/campus-glossary/",
+      "lang": "hi",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/campus-safety.md",
+      "path": "/hi/guides/handbook/campus-safety/",
+      "lang": "hi",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/driving.md",
+      "path": "/hi/guides/handbook/driving/",
+      "lang": "hi",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/english-assessments.md",
+      "path": "/hi/guides/handbook/english-assessments/",
+      "lang": "hi",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/hi/handbook/fall-2026.md",
       "path": "/hi/guides/handbook/fall-2026/",
       "lang": "hi",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/organizations.md",
+      "path": "/hi/guides/handbook/organizations/",
+      "lang": "hi",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/phone-internet.md",
+      "path": "/hi/guides/handbook/phone-internet/",
+      "lang": "hi",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/student-health.md",
+      "path": "/hi/guides/handbook/student-health/",
+      "lang": "hi",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/student-voices.md",
+      "path": "/hi/guides/handbook/student-voices/",
+      "lang": "hi",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/study-funding.md",
+      "path": "/hi/guides/handbook/study-funding/",
+      "lang": "hi",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -3354,10 +3882,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/ko/handbook/arrival-checklist.md",
+      "path": "/ko/guides/handbook/arrival-checklist/",
+      "lang": "ko",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/banking-tax.md",
+      "path": "/ko/guides/handbook/banking-tax/",
+      "lang": "ko",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/campus-glossary.md",
+      "path": "/ko/guides/handbook/campus-glossary/",
+      "lang": "ko",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/campus-safety.md",
+      "path": "/ko/guides/handbook/campus-safety/",
+      "lang": "ko",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/driving.md",
+      "path": "/ko/guides/handbook/driving/",
+      "lang": "ko",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/english-assessments.md",
+      "path": "/ko/guides/handbook/english-assessments/",
+      "lang": "ko",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/ko/handbook/fall-2026.md",
       "path": "/ko/guides/handbook/fall-2026/",
       "lang": "ko",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/organizations.md",
+      "path": "/ko/guides/handbook/organizations/",
+      "lang": "ko",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/phone-internet.md",
+      "path": "/ko/guides/handbook/phone-internet/",
+      "lang": "ko",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/student-health.md",
+      "path": "/ko/guides/handbook/student-health/",
+      "lang": "ko",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/student-voices.md",
+      "path": "/ko/guides/handbook/student-voices/",
+      "lang": "ko",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/study-funding.md",
+      "path": "/ko/guides/handbook/study-funding/",
+      "lang": "ko",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -3898,10 +4514,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/pt/handbook/arrival-checklist.md",
+      "path": "/pt/guides/handbook/arrival-checklist/",
+      "lang": "pt",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/banking-tax.md",
+      "path": "/pt/guides/handbook/banking-tax/",
+      "lang": "pt",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/campus-glossary.md",
+      "path": "/pt/guides/handbook/campus-glossary/",
+      "lang": "pt",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/campus-safety.md",
+      "path": "/pt/guides/handbook/campus-safety/",
+      "lang": "pt",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/driving.md",
+      "path": "/pt/guides/handbook/driving/",
+      "lang": "pt",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/english-assessments.md",
+      "path": "/pt/guides/handbook/english-assessments/",
+      "lang": "pt",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/pt/handbook/fall-2026.md",
       "path": "/pt/guides/handbook/fall-2026/",
       "lang": "pt",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/organizations.md",
+      "path": "/pt/guides/handbook/organizations/",
+      "lang": "pt",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/phone-internet.md",
+      "path": "/pt/guides/handbook/phone-internet/",
+      "lang": "pt",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/student-health.md",
+      "path": "/pt/guides/handbook/student-health/",
+      "lang": "pt",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/student-voices.md",
+      "path": "/pt/guides/handbook/student-voices/",
+      "lang": "pt",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/study-funding.md",
+      "path": "/pt/guides/handbook/study-funding/",
+      "lang": "pt",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -4442,10 +5146,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/sw/handbook/arrival-checklist.md",
+      "path": "/sw/guides/handbook/arrival-checklist/",
+      "lang": "sw",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/banking-tax.md",
+      "path": "/sw/guides/handbook/banking-tax/",
+      "lang": "sw",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/campus-glossary.md",
+      "path": "/sw/guides/handbook/campus-glossary/",
+      "lang": "sw",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/campus-safety.md",
+      "path": "/sw/guides/handbook/campus-safety/",
+      "lang": "sw",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/driving.md",
+      "path": "/sw/guides/handbook/driving/",
+      "lang": "sw",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/english-assessments.md",
+      "path": "/sw/guides/handbook/english-assessments/",
+      "lang": "sw",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/sw/handbook/fall-2026.md",
       "path": "/sw/guides/handbook/fall-2026/",
       "lang": "sw",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/organizations.md",
+      "path": "/sw/guides/handbook/organizations/",
+      "lang": "sw",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/phone-internet.md",
+      "path": "/sw/guides/handbook/phone-internet/",
+      "lang": "sw",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/student-health.md",
+      "path": "/sw/guides/handbook/student-health/",
+      "lang": "sw",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/student-voices.md",
+      "path": "/sw/guides/handbook/student-voices/",
+      "lang": "sw",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/study-funding.md",
+      "path": "/sw/guides/handbook/study-funding/",
+      "lang": "sw",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -4986,10 +5778,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/vi/handbook/arrival-checklist.md",
+      "path": "/vi/guides/handbook/arrival-checklist/",
+      "lang": "vi",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/banking-tax.md",
+      "path": "/vi/guides/handbook/banking-tax/",
+      "lang": "vi",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/campus-glossary.md",
+      "path": "/vi/guides/handbook/campus-glossary/",
+      "lang": "vi",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/campus-safety.md",
+      "path": "/vi/guides/handbook/campus-safety/",
+      "lang": "vi",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/driving.md",
+      "path": "/vi/guides/handbook/driving/",
+      "lang": "vi",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/english-assessments.md",
+      "path": "/vi/guides/handbook/english-assessments/",
+      "lang": "vi",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/vi/handbook/fall-2026.md",
       "path": "/vi/guides/handbook/fall-2026/",
       "lang": "vi",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/organizations.md",
+      "path": "/vi/guides/handbook/organizations/",
+      "lang": "vi",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/phone-internet.md",
+      "path": "/vi/guides/handbook/phone-internet/",
+      "lang": "vi",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/student-health.md",
+      "path": "/vi/guides/handbook/student-health/",
+      "lang": "vi",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/student-voices.md",
+      "path": "/vi/guides/handbook/student-voices/",
+      "lang": "vi",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/study-funding.md",
+      "path": "/vi/guides/handbook/study-funding/",
+      "lang": "vi",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },
@@ -5530,10 +6410,98 @@
       "edited": "2026-10-17"
     },
     {
+      "file": "content/zh/handbook/arrival-checklist.md",
+      "path": "/zh/guides/handbook/arrival-checklist/",
+      "lang": "zh",
+      "key": "handbook/arrival-checklist",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/banking-tax.md",
+      "path": "/zh/guides/handbook/banking-tax/",
+      "lang": "zh",
+      "key": "handbook/banking-tax",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/campus-glossary.md",
+      "path": "/zh/guides/handbook/campus-glossary/",
+      "lang": "zh",
+      "key": "handbook/campus-glossary",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/campus-safety.md",
+      "path": "/zh/guides/handbook/campus-safety/",
+      "lang": "zh",
+      "key": "handbook/campus-safety",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/driving.md",
+      "path": "/zh/guides/handbook/driving/",
+      "lang": "zh",
+      "key": "handbook/driving",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/english-assessments.md",
+      "path": "/zh/guides/handbook/english-assessments/",
+      "lang": "zh",
+      "key": "handbook/english-assessments",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/zh/handbook/fall-2026.md",
       "path": "/zh/guides/handbook/fall-2026/",
       "lang": "zh",
       "key": "handbook/fall-2026",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/organizations.md",
+      "path": "/zh/guides/handbook/organizations/",
+      "lang": "zh",
+      "key": "handbook/organizations",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/phone-internet.md",
+      "path": "/zh/guides/handbook/phone-internet/",
+      "lang": "zh",
+      "key": "handbook/phone-internet",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/student-health.md",
+      "path": "/zh/guides/handbook/student-health/",
+      "lang": "zh",
+      "key": "handbook/student-health",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/student-voices.md",
+      "path": "/zh/guides/handbook/student-voices/",
+      "lang": "zh",
+      "key": "handbook/student-voices",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/study-funding.md",
+      "path": "/zh/guides/handbook/study-funding/",
+      "lang": "zh",
+      "key": "handbook/study-funding",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
     },

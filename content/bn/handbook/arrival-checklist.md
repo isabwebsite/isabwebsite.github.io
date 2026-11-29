@@ -1,0 +1,33 @@
+---
+lang: bn
+kind: handbook
+slug: arrival-checklist
+category: home
+title: প্রথম সপ্তাহের তালিকা
+summary: ঠিকানা, চাবি নেওয়ার নিয়ম ও বিমানবন্দর থেকে যাওয়ার পথ সংরক্ষণ করুন। পৌঁছে iHawk-এ নিজের করণীয় ও পরিচিতি সভার সময় দেখুন।
+takeaway: eduroam চালু করুন, টিকার নথি ও বিমা শুরুর তারিখ দেখুন। বাজার থেকে ফেরার বাস খুঁজুন। কাজ পেলে SSN নির্দেশনা দেখুন।
+edited: 2026-11-28
+checked: 2026-11-28
+site: ISAB
+tags: প্রথম সপ্তাহের তালিকা, handbook
+related: handbook/fall-2026
+---
+
+- [যাতায়াত, ড্রাইভিং লাইসেন্স ও গাড়ি কেনা](/bn/guides/handbook/driving/)
+- [ফোন, ওয়াই-ফাই ও ক্যাম্পাস অ্যাপ](/bn/guides/handbook/phone-internet/)
+- [স্বাস্থ্য, টিকা ও বিমা](/bn/guides/handbook/student-health/)
+- [ব্যাংক, ক্রেডিট, SSN ও কর](/bn/guides/handbook/banking-tax/)
+- [ইংরেজি পরীক্ষা: পড়া, শোনা, লেখা ও বলা](/bn/guides/handbook/english-assessments/)
+- [ছাত্রসংগঠন ও সহপাঠী মেন্টর](/bn/guides/handbook/organizations/)
+
+## প্রয়োজনীয় লিংক
+
+- [ISSS · iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)
+- [আইওয়া সিটিতে লিজ চুক্তিতে স্বাক্ষর করার আগে কী কী যাচাই করতে হবে](/bn/guides/practical/housing-before-signing/)
+- [সিডার র‍্যাপিড্‌স বা শিকাগো ও'হেয়ার থেকে আইওয়া সিটি](/bn/guides/ride/cid-arrival/)
+- [ক্লাসের আগে আপনার কোন স্বাস্থ্য রেকর্ডের প্রয়োজন?](/bn/guides/practical/health-records-and-coverage/)
+- [ফোন, ওয়াই-ফাই ও ক্যাম্পাস অ্যাপ](/bn/guides/handbook/phone-internet/)
+- [ব্যাংক, ক্রেডিট, SSN ও কর](/bn/guides/handbook/banking-tax/)
+- [দৈনন্দিন জীবন কঠিন হয়ে গেলে কোথা থেকে শুরু করবেন](/bn/guides/practical/student-support/)
+
+[← বিষয় অনুযায়ী হ্যান্ডবুক](/bn/guides/handbook/fall-2026/#section-7)

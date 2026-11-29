@@ -1,0 +1,33 @@
+---
+lang: ko
+kind: handbook
+slug: arrival-checklist
+category: home
+title: 도착 후 첫 주 체크리스트
+summary: 숙소 주소와 열쇠 수령 방법, 공항에서 오는 길을 저장하세요. 도착하면 iHawk에서 본인의 신고 절차와 오리엔테이션 일정을 확인하세요.
+takeaway: eduroam에 연결하고 예방접종 기록과 보험 시작일을 확인하세요. 장을 본 뒤 돌아올 버스도 찾아보세요. 취업이 예정되어 있다면 SSN 안내를 확인하세요.
+edited: 2026-11-28
+checked: 2026-11-28
+site: ISAB
+tags: 도착 후 첫 주 체크리스트, handbook
+related: handbook/fall-2026
+---
+
+- [교통·운전면허·자동차 구입](/ko/guides/handbook/driving/)
+- [휴대전화·와이파이·학교 앱](/ko/guides/handbook/phone-internet/)
+- [진료·예방접종·건강보험](/ko/guides/handbook/student-health/)
+- [은행·신용·SSN·세금](/ko/guides/handbook/banking-tax/)
+- [영어 평가: 읽기·듣기·쓰기·말하기](/ko/guides/handbook/english-assessments/)
+- [학생 단체와 멘토](/ko/guides/handbook/organizations/)
+
+## 관련 자료
+
+- [ISSS · iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)
+- [아이오와 시티에서 임대 계약서에 서명하기 전에 확인해야 할 사항](/ko/guides/practical/housing-before-signing/)
+- [시더래피즈 또는 시카고 오헤어 공항에서 아이오와시티까지](/ko/guides/ride/cid-arrival/)
+- [수업 전에 필요한 건강 기록은 무엇인가요?](/ko/guides/practical/health-records-and-coverage/)
+- [휴대전화·와이파이·학교 앱](/ko/guides/handbook/phone-internet/)
+- [은행·신용·SSN·세금](/ko/guides/handbook/banking-tax/)
+- [일상이 어려울 때 어디서부터 시작해야 할까요?](/ko/guides/practical/student-support/)
+
+[← 주제별 신입생 안내서](/ko/guides/handbook/fall-2026/#section-7)

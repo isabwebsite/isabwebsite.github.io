@@ -72,6 +72,9 @@ def home(builder,lang):
             f'<strong>{escape(t[key])}</strong><span class="direction" aria-hidden="true">→</span>'
             f'<small>{escape(t[key + "_detail"])}</small></a>'
         )
+    tiles.append(f'<a class="dash-tile" href="{handbook["path"]}#section-7">'
+                 f'<strong>{escape(handbook["modules"])}</strong>'
+                 '<span class="direction" aria-hidden="true">→</span></a>')
     gym = builder.get(lang, 'journal/campus-gym')
     tiles.append(f'<a class="dash-tile" href="{gym["path"]}"><strong>{escape(t["gym"])}</strong>'
                  '<span class="direction" aria-hidden="true">→</span><small>CRWC · Field House</small></a>')
