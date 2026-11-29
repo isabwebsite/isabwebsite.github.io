@@ -6,7 +6,7 @@ category: weekend
 title: आगे बढ़ने का एक ऐसा तरीका खोजें जो आपके सप्ताह के अनुकूल हो
 summary: सही भवन ढूंढें, अपनी सदस्यता जांचें, तैराकी या कक्षा के लिए पैक करें, और इंट्राम्यूरल खेलों के लिए अलग साइन-अप को समझें।
 takeaway: सही भवन ढूंढें, अपनी सदस्यता जांचें, तैराकी या कक्षा के लिए पैक करें, और इंट्राम्यूरल खेलों के लिए अलग साइन-अप को समझें।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: आईएसएबी · कैम्पस मनोरंजन नोट्स
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ related:
 
 ## स्रोत और उपयोगी लिंक
 
-- [सीआरडब्ल्यूसी · सुविधाएं और घंटे / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [फ़ील्ड हाउस · न्यायालय और स्थान / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [मनोरंजन · सदस्यता / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [मनोरंजन · आधिकारिक ऐप / 官方 ऐप](https://recserv.uiowa.edu/RecServApp)
-- [एक्वेटिक्स · पूल शेड्यूल / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [ग्रुप फिटनेस · भागीदारी / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [इंट्राम्यूरल स्पोर्ट्स · पंजीकरण और शुल्क / यह एक अच्छा विकल्प है](https://recserv.uiowa.edu/intramural-sports)
-- [खेल क्लब · सक्रिय निर्देशिका / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [सीआरडब्ल्यूसी · सुविधाएं और घंटे](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [फ़ील्ड हाउस · न्यायालय और स्थान](https://recserv.uiowa.edu/field-house)
+- [मनोरंजन · सदस्यता](https://recserv.uiowa.edu/memberships)
+- [मनोरंजन · आधिकारिक ऐप](https://recserv.uiowa.edu/RecServApp)
+- [एक्वेटिक्स · पूल शेड्यूल](https://recserv.uiowa.edu/aquatics)
+- [ग्रुप फिटनेस · भागीदारी](https://recserv.uiowa.edu/groupfit)
+- [इंट्राम्यूरल स्पोर्ट्स · पंजीकरण और शुल्क](https://recserv.uiowa.edu/intramural-sports)
+- [खेल क्लब · सक्रिय निर्देशिका](https://recserv.uiowa.edu/sport-clubs)

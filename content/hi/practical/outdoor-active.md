@@ -6,7 +6,7 @@ category: weekend
 title: कुछ अलग अनुभव के लिए तीन पार्क
 summary: आसान सैर के लिए सिटी पार्क, झील के किनारे चक्कर लगाने के लिए टेरी ट्रूब्लड, और जंगल के रास्तों के लिए हिकोरी हिल, साथ ही आने-जाने की सुविधाजनक व्यवस्था और किराये की जानकारी।
 takeaway: आसान सैर के लिए सिटी पार्क, झील के किनारे चक्कर लगाने के लिए टेरी ट्रूब्लड, और जंगल के रास्तों के लिए हिकोरी हिल, साथ ही आने-जाने की सुविधाजनक व्यवस्था और किराये की जानकारी।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · आयोवा सिटी आउटडोर नोट्स
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -80,8 +80,8 @@ related:
 
 ## स्रोत और उपयोगी लिंक
 
-- [आयोवा शहर · पार्क, मानचित्र और वर्तमान नोटिस / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [आयोवा सिटी · सिटी पार्क / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [आयोवा सिटी · पार्क निर्देशिका / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [आयोवा शहर · दक्षिण जिला योजना / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [मनोरंजन · आउटडोर रेंटल सेंटर / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [आयोवा शहर · पार्क, मानचित्र और वर्तमान नोटिस](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [आयोवा सिटी · सिटी पार्क](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [आयोवा सिटी · पार्क निर्देशिका](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [आयोवा शहर · दक्षिण जिला योजना](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [मनोरंजन · आउटडोर रेंटल सेंटर](https://recserv.uiowa.edu/outdoor-rental-center)

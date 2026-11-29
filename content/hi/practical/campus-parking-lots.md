@@ -6,7 +6,7 @@ category: move
 title: रोज़ाना की यात्रा के लिए पार्किंग कहाँ करें
 summary: पार्किंग स्थानों, पात्रता और लागत की तुलना करने से पहले पैदल चलने, शटल और घर लौटने की यात्रा के बारे में सोचें।
 takeaway: स्थान और पात्रता के आधार पर लॉट 85, 65, 55, 56, 38 और 39 की तुलना करें, फिर उस स्थान को उस इमारत से जोड़ें जिसका आप वास्तव में उपयोग करते हैं।
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: यूआई पार्किंग · सुविधाएं
 url: https://transportation.uiowa.edu/parking/facilities
@@ -35,7 +35,7 @@ related: practical/parking-permit-notes
 | 39 · हॉकआई स्टोरेज | कैंपस के पश्चिम में एक रेजिडेंस हॉल कार पार्क करें | केवल वर्तमान विश्वविद्यालय रेजिडेंस हॉल निवासियों के लिए | $55 / $247.50 |
 
 - [इंटरैक्टिव कैंपस पार्किंग मैप खोलें](https://experience.arcgis.com/experience/2fe7b2488d43433cb387e72238f96152)
-- [वर्तमान छात्र परमिट दर तालिका](https://transportation.uiowa.edu/parking-rates)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
 
 ## लॉट 85 · हॉकआई: यहाँ सबसे कम कम्यूटर कीमत है, बस सेवा उपलब्ध है
 
@@ -47,8 +47,8 @@ related: practical/parking-permit-notes
 
 ![आधिकारिक कैंपस पार्किंग सुविधा पृष्ठ: स्थान, लॉट नंबर और उपयोग की जानकारी; वेबपेज 18 अक्टूबर, 2026 को कैप्चर किया गया।](/assets/journal/campus-lot85.jpg)
 
-- [लॉट 85/39 का स्थान, आवंटन मानचित्र और वर्तमान आश्रय स्थल](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [हॉकआई के छात्र आवागमन पात्रता](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [लॉट 85](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
 
 ## लॉट 65 · फिंकबाइन: पश्चिम-कैंपस की दैनिक दिनचर्या के लिए इसकी तुलना करें
 
@@ -60,8 +60,8 @@ related: practical/parking-permit-notes
 
 ![आधिकारिक कैंपस पार्किंग सुविधा पृष्ठ: स्थान, लॉट नंबर और उपयोग की जानकारी; वेबपेज 18 अक्टूबर, 2026 को कैप्चर किया गया।](/assets/journal/campus-lot65.jpg)
 
-- [फिंकबाइन का स्थान, फ़ोटो और सार्वजनिक भुगतान कोना](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [छात्रों के लिए फिंकबाइन परमिट की पात्रता](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
 
 ## लॉट 55 · हैंचर: आर्ट्स कैंपस के लिए तुलना करने हेतु उपयोगी, लेकिन पात्रता की जांच अवश्य करें
 
@@ -73,8 +73,8 @@ related: practical/parking-permit-notes
 
 ![आधिकारिक कैंपस पार्किंग सुविधा पृष्ठ: स्थान, लॉट नंबर और उपयोग की जानकारी; वेबपेज 18 अक्टूबर, 2026 को कैप्चर किया गया।](/assets/journal/campus-lot55.jpg)
 
-- [हैंचर पार्किंग स्थल का स्थान और सुविधा संबंधी जानकारी](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [हैंचर छात्र पात्रता संबंधी शब्दों को पढ़ें](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [54 हैंचर-न्यूटन रोड पर सेवा समय](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
 ## क्या आप छात्रावास में रहते हैं? भंडारण और छात्रावास-विशिष्ट उत्पादों को देखें
@@ -83,9 +83,9 @@ related: practical/parking-permit-notes
 
 मेफ्लावर के पीछे वाला लॉट 56 है, लॉट 54 नहीं। मेफ्लावर के वर्तमान निवासी इसका उत्पाद खरीद सकते हैं और गेट एक्सेस कार्ड का उपयोग कर सकते हैं; जब यह बिक जाए, तो संबंधित पोर्टल प्रतीक्षा सूची का उपयोग करें। जगह उपलब्ध होने पर, मेफ्लावर निवासियों को लॉट 38 मेफ्लावर स्टोरेज की पेशकश की जा सकती है। लॉट 38 में पार्कलॉन निवासियों के लिए एक अलग उत्पाद भी है, इसलिए उत्पाद का पूरा नाम व्यवस्था की पहचान करता है। मेफ्लावर से बाहर जाने पर परमिट बदलना आवश्यक है; यह पृष्ठ हॉकआई स्टोरेज में एक्सचेंज का विवरण देता है।
 
-- [रेजिडेंस हॉल हॉकआई स्टोरेज लॉट 39 के नियम](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
 - [मेफ्लावर लॉट 56 और लॉट 38 की प्रतीक्षा सूची](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [अपना छात्र आवास/वर्गीकरण चुनें](https://transportation.uiowa.edu/parking/student-parking)
+- [अपना छात्र आवास](https://transportation.uiowa.edu/parking/student-parking)
 
 ## क्या आप केवल अध्ययन सत्र के लिए आ रहे हैं? वास्तविक प्रति घंटा सुविधा की तुलना करें
 
@@ -94,8 +94,8 @@ related: practical/parking-permit-notes
 किसी छोटे केंद्रीय पार्किंग स्थल पर जाने से पहले, सुविधाओं वाले पृष्ठ से लाइव उपलब्धता डैशबोर्ड खोलें। पहुँचने पर, घंटेवार प्रवेश प्रक्रिया का पालन करें और निकलने के लिए आवश्यक टिकट या पहचान पत्र अपने पास रखें। यदि आपके पास नाइट वीकेंड का कोई अलग उत्पाद है, तो यह निर्धारित करने के लिए कि यह लागू होता है या नहीं, उसकी सहभागी स्थानों की सूची और समय नियमों का उपयोग करें। सिटी रैंप के पहले घंटे का मूल्य निर्धारण एक अलग ऑपरेटर द्वारा किया जाता है।
 
 - [लाइब्रेरी पार्किंग स्थल 3 में प्रवेश और भुगतान](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [आईएमयू रैंप / पार्किंग स्थल 60 में प्रवेश और भुगतान](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [कैंपस सार्वजनिक पार्किंग सुविधाएं और लाइव उपलब्धता लिंक](https://transportation.uiowa.edu/parking/facilities)
+- [आईएमयू रैंप](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
 
 ## खरीदने के बाद: आपकी नंबर प्लेट, सही क्षेत्र और वापसी बस, सभी महत्वपूर्ण हैं।
 
@@ -120,19 +120,19 @@ related: practical/parking-permit-notes
 
 ## स्रोत और उपयोगी लिंक
 
-- [कैंपस पार्किंग सुविधाएं / 校园停车设施与地图入口](https://transportation.uiowa.edu/parking/facilities)
-- [छात्र पार्किंग वर्गीकरण / 学生身份与住宿分类](https://transportation.uiowa.edu/parking/student-parking)
-- [FY2027 छात्र परमिट दरें / 2026 年 7 月起学生价目表](https://transportation.uiowa.edu/parking-rates)
-- [हॉकआई कम्यूटर और स्टोरेज / लॉट 85 से 39 वर्ष](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [स्टूडेंट हॉकआई कम्यूटर/लॉट 85 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [फ़िंकबाइन कम्यूटर / लॉट 65 वर्ष](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [छात्र फ़िंकबाइन / लॉट 65 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
-- [हैंचर / लॉट 55 वर्ष](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [स्टूडेंट हैंचर / लॉट 55 资格原文](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
-- [हॉकआई स्टोरेज / लॉट 39 वर्ष](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
-- [मेफ्लावर / लॉट 56 वर्ष 38 वर्ष](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [लाइब्रेरी लॉट / लॉट 3 图书馆临停](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [आयोवा मेमोरियल यूनियन रैंप / आईएमयू लॉट 60 临停](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [कैंबस मार्ग और सेवा कैलेंडर / 公交路线与服务日历](https://transportation.uiowa.edu/cambus/routes)
-- [54 हैंचर-न्यूटन रोड / 高峰接驳时段](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
-- [2026 फ़ुटबॉल शटल और चक्कर / 比赛日接驳与绕行](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
+- [छात्र पार्किंग वर्गीकरण](https://transportation.uiowa.edu/parking/student-parking)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
+- [हॉकआई कम्यूटर और स्टोरेज](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [मेफ्लावर](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
+- [लाइब्रेरी लॉट](https://transportation.uiowa.edu/parking/facilities/library-lot)
+- [आयोवा मेमोरियल यूनियन रैंप](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [कैंबस मार्ग और सेवा कैलेंडर](https://transportation.uiowa.edu/cambus/routes)
+- [54 हैंचर-न्यूटन रोड](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
+- [2026 फ़ुटबॉल शटल और चक्कर](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
