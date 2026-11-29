@@ -13,6 +13,17 @@ tags: Banco, crédito, SSN e impuestos, handbook
 related: handbook/fall-2026
 ---
 
+## Tarjetas de crédito en dos sucursales del centro de Iowa City
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — Para una primera tarjeta en EE. UU. Sin cuota anual, con un reembolso base del 1,5 % en compras. Según Chase, tener al menos $250 en total en sus cuentas corrientes o de ahorro puede mejorar las posibilidades de aprobación.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — Sin cuota anual, con un 2 % de reembolso ilimitado en compras elegibles. Por $300 en compras ordinarias elegibles, recibirías $6, frente a $4,50 al 1,5 %.
+
+Antes de ir, pregunta qué documentos de identidad y domicilio acepta la sucursal y si necesitas SSN o admiten ITIN para esa tarjeta. Abrir una cuenta corriente y solicitar crédito son trámites distintos. Comprueba la oferta vigente.
+
 ## Tarjetas de estudiante y devolución de dinero
 
 Estas tres tarjetas no tienen cuota anual. Por $100 en restaurantes elegibles, el 3% devuelve $3 y el 1,5% devuelve $1,50. Savor excluye de su categoría de supermercados tiendas como Walmart y Target.
