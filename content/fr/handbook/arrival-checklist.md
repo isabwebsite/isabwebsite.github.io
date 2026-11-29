@@ -1,0 +1,33 @@
+---
+lang: fr
+kind: handbook
+slug: arrival-checklist
+category: home
+title: La première semaine
+summary: Enregistrez votre adresse, les modalités de remise des clés et le trajet depuis l’aéroport. Consultez vos démarches et votre accueil dans iHawk.
+takeaway: Connectez eduroam, vérifiez vaccins et assurance, puis repérez le bus de retour des courses. Si vous travaillez, consultez les démarches pour le SSN.
+edited: 2026-11-28
+checked: 2026-11-28
+site: ISAB
+tags: La première semaine, handbook
+related: handbook/fall-2026
+---
+
+- [Transports, permis et achat d’une voiture](/fr/guides/handbook/driving/)
+- [Téléphone, wifi et application du campus](/fr/guides/handbook/phone-internet/)
+- [Santé, vaccins et assurance](/fr/guides/handbook/student-health/)
+- [Banque, crédit, SSN et impôts](/fr/guides/handbook/banking-tax/)
+- [Anglais : lecture, écoute, écrit et oral](/fr/guides/handbook/english-assessments/)
+- [Associations et mentorat](/fr/guides/handbook/organizations/)
+
+## Ressources
+
+- [ISSS · iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)
+- [Que vérifier avant de signer un bail à Iowa City ?](/fr/guides/practical/housing-before-signing/)
+- [De Cedar Rapids ou de Chicago O'Hare à Iowa City](/fr/guides/ride/cid-arrival/)
+- [Quels documents médicaux sont nécessaires avant le début des cours ?](/fr/guides/practical/health-records-and-coverage/)
+- [Téléphone, wifi et application du campus](/fr/guides/handbook/phone-internet/)
+- [Banque, crédit, SSN et impôts](/fr/guides/handbook/banking-tax/)
+- [Par où commencer lorsque la vie quotidienne devient difficile](/fr/guides/practical/student-support/)
+
+[← Le guide par thème](/fr/guides/handbook/fall-2026/#section-7)
