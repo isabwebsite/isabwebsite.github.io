@@ -13,6 +13,13 @@ tags: 수업·조교 업무·연구비, handbook
 related: handbook/fall-2026
 ---
 
+## RA·TA 임용 후 인사 절차
+
+채용 제안을 수락하면 학과 HR에 바로 연락해 I-9 확인 일정을 잡으세요. 첫 유급 근무일과 준비할 수 있는 서류를 확인하세요. 첫 근무일까지 본인이 1부를 작성하고, 고용주는 통상 이후 영업일 3일 안에 2부를 완료합니다. 담당자는 Employee Self-Service의 My HR Rep에서 찾으세요.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [8월 말에 개강할 때 첫 달 보험료](/ko/guides/handbook/student-health/)
+
 ## 관련 자료
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)
