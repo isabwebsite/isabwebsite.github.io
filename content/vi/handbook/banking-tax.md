@@ -13,6 +13,17 @@ tags: Ngân hàng, tín dụng, SSN và thuế, handbook
 related: handbook/fall-2026
 ---
 
+## So sánh thẻ tại hai chi nhánh ở trung tâm Iowa City
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — Dành cho người làm thẻ tín dụng đầu tiên tại Mỹ. Không phí thường niên, mức hoàn tiền cơ bản là 1,5% khi mua hàng. Theo Chase, tổng số dư ít nhất 250 USD trong tài khoản thanh toán hoặc tiết kiệm tại Chase có thể tăng khả năng được duyệt.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — Không phí thường niên, hoàn 2% không giới hạn cho giao dịch mua hàng đủ điều kiện. Chi 300 USD cho các giao dịch thông thường đủ điều kiện sẽ được hoàn 6 USD, so với 4,50 USD ở mức 1,5%.
+
+Trước khi đến, hãy hỏi ngân hàng chấp nhận giấy tờ tùy thân và bằng chứng địa chỉ nào, thẻ này cần SSN hay có thể dùng ITIN. Mở tài khoản thanh toán và xin thẻ tín dụng là hai thủ tục riêng. Kiểm tra ưu đãi hiện hành khi nộp đơn.
+
 ## So sánh hoàn tiền của thẻ sinh viên
 
 Cả ba thẻ đều miễn phí thường niên. Chi 100 USD ăn uống hợp lệ thì 3% được 3 USD, 1,5% được 1,50 USD. Savor loại các đại siêu thị như Walmart và Target khỏi nhóm cửa hàng thực phẩm.

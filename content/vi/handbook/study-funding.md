@@ -20,6 +20,21 @@ Ngay khi nhận lời mời, hãy liên hệ HR của khoa để hẹn xác minh
 - [University HR · Form I-9](https://hr.uiowa.edu/i-9)
 - [Bảo hiểm tháng đầu khi nhập học cuối tháng 8](/vi/guides/handbook/student-health/)
 
+## Học bổng cho sinh viên đại học và sau đại học
+
+- [Iowa Scholarship Portal](https://scholarships.uiowa.edu/) — Sinh viên đại học điền General Application hằng năm, sau đó kiểm tra điều kiện, câu hỏi bổ sung và hạn nộp của từng học bổng.
+- [Peace, Charlie One World Scholarship](https://international.uiowa.edu/students/other-scholarships/peace-charlie-one-world-scholarship) — Dành cho sinh viên đại học UI học toàn thời gian, đáp ứng yêu cầu học vụ, duy trì tình trạng F-1 hoặc J-1 hợp lệ và chứng minh được nhu cầu tài chính. Nộp qua cổng học bổng. Hạn công bố là ngày 10 tháng 12 cho kỳ xuân và ngày 10 tháng 6 cho kỳ thu.
+- [Graduate College · Internal Fellowships](https://grad.uiowa.edu/funding/fellowships) — Học viên cao học và nghiên cứu sinh có thể tìm học bổng Graduate College theo giai đoạn học tập. Kiểm tra ai được nộp hồ sơ và hỏi điều phối viên của chương trình về hạn đề cử nội bộ.
+- [Các học bổng khác cho sinh viên quốc tế](https://international.uiowa.edu/students/international-student-scholarships)
+
+## Cách đặt phòng tự học và phòng học
+
+- [Student Space](https://studentspace.uiowa.edu/) — Nếu cần học một mình hoặc họp trực tuyến, hãy chọn một phòng cá nhân còn trống trên Student Space.
+- [Main Library · Learning Commons](https://www.lib.uiowa.edu/commons/group-spaces/) — Để học nhóm, đăng nhập Outlook Calendar bằng HawkID, tạo sự kiện và mời các thành viên. Trong Room Finder, tìm “Library Learning Commons Study Space” ở mục Building, chọn phòng và gửi lời mời. Kiểm tra email xác nhận phòng đã chấp nhận. Bạn cũng có thể đặt phòng trống trên màn hình cạnh cửa.
+- [Learning Commons · 2-2-2-2](https://www.lib.uiowa.edu/about/policies/group-spaces/) — Phòng học nhóm của Main Library dành cho ít nhất hai sinh viên. Mỗi sinh viên được đặt tối đa hai lần mỗi tuần, mỗi lần tối đa hai giờ và sớm nhất hai tuần trước ngày sử dụng.
+- [Student Organization Events](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) — Với hội sinh viên đã đăng ký, một đại diện gửi yêu cầu và chờ email phê duyệt. Với dự án môn học, hãy nhờ giảng viên đặt phòng. Nếu muốn tự học buổi tối, xem danh sách phòng học mở trong học kỳ hiện tại.
+- [Student Learning Spaces](https://classrooms.uiowa.edu/spaces/student-learning-spaces)
+
 ## Tài nguyên
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)
