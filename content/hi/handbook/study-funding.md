@@ -13,6 +13,13 @@ tags: पढ़ाई, सहायक पद और शोध अनुदा�
 related: handbook/fall-2026
 ---
 
+## RA या TA की नौकरी शुरू करते समय
+
+ऑफ़र स्वीकार करते ही विभाग के HR से स्वयं संपर्क करके I-9 जाँच का समय लें। काम का पहला भुगतान वाला दिन और स्वीकार्य दस्तावेज़ पूछें। उस दिन तक भाग 1 भरें। नियोक्ता सामान्यतः उसके बाद तीन कार्यदिवस के भीतर भाग 2 पूरा करता है। Employee Self-Service में My HR Rep देखें।
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [अगस्त के अंत में कक्षा शुरू होने पर बीमा](/hi/guides/handbook/student-health/)
+
 ## उपयोगी संसाधन
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

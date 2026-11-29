@@ -13,6 +13,13 @@ tags: Khám bệnh, tiêm chủng và bảo hiểm, handbook
 related: handbook/fall-2026
 ---
 
+## Bảo hiểm tháng đầu khi nhập học cuối tháng 8
+
+Với sinh viên quốc tế tham gia SHIP có lớp bắt đầu trong tháng 8, bảo hiểm và phí tính từ ngày 1/8. Hãy dự trù phí cả tháng. Với RA/TA đủ điều kiện bắt đầu làm và nộp đơn MyUI trong tháng 8, trường thường hỗ trợ từ ngày 1/9. Nếu có bảo hiểm khác, hãy nộp bằng chứng. Kiểm tra MyUI và U-Bill.
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## Tài nguyên
 
 - [Student Health](https://studenthealth.uiowa.edu/)

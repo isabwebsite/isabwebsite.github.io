@@ -13,6 +13,13 @@ tags: الصحة واللقاحات والتأمين, handbook
 related: handbook/fall-2026
 ---
 
+## تأمين الشهر الأول إذا بدأت الدراسة في أواخر أغسطس
+
+للطالب الدولي المسجل في SHIP الذي تبدأ دروسه في أغسطس، تبدأ التغطية والرسوم في 1 أغسطس. خصص تكلفة الشهر كاملًا. إذا بدأ المساعد المؤهل العمل وقدم طلب التسجيل عبر MyUI في أغسطس، تبدأ مساهمة الجامعة عادة في 1 سبتمبر. إذا كان لديك تأمين آخر فقدم الإثبات المطلوب وراجع MyUI وU-Bill.
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## روابط وموارد
 
 - [Student Health](https://studenthealth.uiowa.edu/)

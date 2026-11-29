@@ -13,6 +13,13 @@ tags: Santé, vaccins et assurance, handbook
 related: handbook/fall-2026
 ---
 
+## Assurance maladie pour une rentrée fin août
+
+Pour un étudiant international inscrit au SHIP dont les cours commencent en août, la couverture et la facturation prennent effet le 1er août. Prévoyez le mois entier. Pour un assistanat admissible commencé en août avec inscription dans MyUI en août, la participation de l’université commence généralement le 1er septembre. En cas d’autre couverture, fournissez le justificatif demandé. Vérifiez MyUI et votre U-Bill.
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## Ressources
 
 - [Student Health](https://studenthealth.uiowa.edu/)

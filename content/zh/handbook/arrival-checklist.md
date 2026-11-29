@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — 核对疫苗记录。如果缺少学校要求的 MMR 接种记录，请自行致电 Student Health（319-335-8394），确认需提交的材料；如需补种，安排接种时间。 [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — 确认 HawkID 可以登录 MyUI，遇到问题联系 ITS。办理实体学生证 Iowa One Card，请查看 MyUI 的领卡提示；到办卡点时带上学校认可的有效政府签发带照片证件。 [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [RA／TA 入职：接受聘书后就约 HR](/zh/guides/handbook/study-funding/)
+- [八月底开学，八月保险怎么算？](/zh/guides/handbook/student-health/)
+
 - [交通、驾照与买车](/zh/guides/handbook/driving/)
 - [手机、网络与校园 App](/zh/guides/handbook/phone-internet/)
 - [看病、疫苗与医疗保险](/zh/guides/handbook/student-health/)

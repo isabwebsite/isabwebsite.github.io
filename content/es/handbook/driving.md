@@ -13,6 +13,15 @@ tags: Transporte, permiso de conducir y compra de coche, handbook
 related: handbook/fall-2026
 ---
 
+## Cómo asegurar el coche antes de recogerlo
+
+1. Pide el VIN al vendedor. Prepara permiso de conducir, dirección y kilometraje anual estimado. Compara presupuestos con iguales límites y franquicias en aseguradoras o con un agente autorizado en Iowa. Consulta si aceptan tu permiso extranjero.
+2. La responsabilidad civil mínima de Iowa (20/40/15) cubre $20.000 por persona lesionada, $40.000 por accidente para lesiones y $15.000 por daños a bienes ajenos. Para tu coche, compara collision y comprehensive (granizo o robo). Revisa las condiciones de financiación.
+3. Confirma VIN, conductores y hora de inicio. Contrata la póliza y consigue la tarjeta del seguro antes de conducir.
+
+- [Iowa Insurance Division · Auto Insurance](https://iid.iowa.gov/consumers/insurance/auto)
+- [Iowa Insurance Division · Agent Search](https://iid.iowa.gov/find-licensed-insurance-agent)
+
 ## Recursos
 
 - [Iowa DOT · New to Iowa](https://iowadot.gov/drivers-licenses-ids/new-iowa)

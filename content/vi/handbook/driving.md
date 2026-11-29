@@ -13,6 +13,15 @@ tags: Đi lại, bằng lái và mua xe, handbook
 related: handbook/fall-2026
 ---
 
+## Mua bảo hiểm trước khi nhận xe
+
+1. Xin VIN từ người bán. Chuẩn bị bằng lái, địa chỉ đỗ xe và số dặm dự kiến mỗi năm. So sánh báo giá với cùng hạn mức và mức khấu trừ từ hãng hoặc đại lý được Iowa cấp phép. Hỏi về bằng lái nước ngoài.
+2. Mức trách nhiệm tối thiểu 20/40/15 của Iowa là 20.000 USD cho một người bị thương, 40.000 USD tổng thương tích mỗi tai nạn và 15.000 USD cho tài sản của người khác. Với xe của mình, so sánh collision và comprehensive (mưa đá, trộm cắp). Kiểm tra điều kiện vay hoặc thuê.
+3. Xác nhận VIN, người lái và giờ bắt đầu hiệu lực. Mua hợp đồng và nhận thẻ bảo hiểm trước khi lái xe đi.
+
+- [Iowa Insurance Division · Auto Insurance](https://iid.iowa.gov/consumers/insurance/auto)
+- [Iowa Insurance Division · Agent Search](https://iid.iowa.gov/find-licensed-insurance-agent)
+
 ## Tài nguyên
 
 - [Iowa DOT · New to Iowa](https://iowadot.gov/drivers-licenses-ids/new-iowa)

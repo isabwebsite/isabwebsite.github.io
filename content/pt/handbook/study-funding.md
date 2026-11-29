@@ -13,6 +13,13 @@ tags: Disciplinas, monitorias e financiamento, handbook
 related: handbook/fall-2026
 ---
 
+## Admissão como RA ou TA
+
+Ao aceitar a oferta, procure logo o RH do departamento e agende a verificação I-9. Confirme o primeiro dia remunerado e os documentos aceitos. Preencha a seção 1 até esse dia. O empregador normalmente conclui a seção 2 nos três dias úteis seguintes. Consulte My HR Rep no Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [Seguro para quem começa no fim de agosto](/pt/guides/handbook/student-health/)
+
 ## Recursos
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

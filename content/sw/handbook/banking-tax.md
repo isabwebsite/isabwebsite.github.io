@@ -13,6 +13,16 @@ tags: Benki, mikopo, SSN na kodi, handbook
 related: handbook/fall-2026
 ---
 
+## Kulinganisha marejesho ya pesa kwa kadi za wanafunzi
+
+Kadi hizi tatu hazina ada ya mwaka. Mlo unaostahili wa dola 100 unarudisha dola 3 kwa 3%, au dola 1.50 kwa 1.5%. Maduka makubwa kama Walmart na Target hayahesabiwi kama maduka ya vyakula kwa Savor.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 1.5% kwa manunuzi yanayostahili bila kuwasha makundi.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 3% kwa vyakula, mikahawa, burudani na huduma teule za utiririshaji zinazostahili; 1% kwa manunuzi mengine ya kawaida.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Washa kila robo mwaka ili upate 5% katika makundi yaliyotajwa hadi kikomo. Manunuzi mengine na kiasi kinachozidi kikomo hupata 1%. Cashback Match huongeza kiasi sawa na marejesho ya mwaka wa kwanza baada ya mwaka huo kulingana na masharti.
+
+Kagua kiwango cha matumizi na tarehe ya mwisho ya bonasi ya kuanza. Lipa salio lote la taarifa kwa wakati na linganisha ada ya mfanyabiashara na marejesho.
+
 ## Nyenzo
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)

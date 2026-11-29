@@ -13,6 +13,13 @@ tags: الدراسة والمساعدة في التدريس والبحث وال�
 related: handbook/fall-2026
 ---
 
+## بدء العمل مساعدًا للبحث أو التدريس
+
+بعد قبول العرض، اتصل سريعًا بمسؤول الموارد البشرية في قسمك وحدد موعد التحقق من I-9. تأكد من أول يوم عمل مدفوع والوثائق المقبولة. أكمل القسم الأول بحلول ذلك اليوم. يكمل صاحب العمل عادة القسم الثاني خلال أيام العمل الثلاثة التالية. تجد جهة الاتصال في My HR Rep ضمن Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [تأمين الشهر الأول إذا بدأت الدراسة في أواخر أغسطس](/ar/guides/handbook/student-health/)
+
 ## روابط وموارد
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

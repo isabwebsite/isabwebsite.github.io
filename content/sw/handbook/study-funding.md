@@ -13,6 +13,13 @@ tags: Masomo, kazi za usaidizi na ufadhili, handbook
 related: handbook/fall-2026
 ---
 
+## Kuanza kazi kama RA au TA
+
+Ukikubali nafasi, wasiliana mapema na HR ya idara kupanga miadi ya uhakiki wa I-9. Thibitisha siku ya kwanza ya kazi ya kulipwa na nyaraka zinazokubalika. Jaza sehemu ya 1 kufikia siku hiyo; kwa kawaida mwajiri hukamilisha sehemu ya 2 ndani ya siku tatu za kazi zinazofuata. Tafuta My HR Rep katika Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [Bima ikiwa masomo yanaanza mwishoni mwa Agosti](/sw/guides/handbook/student-health/)
+
 ## Nyenzo
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

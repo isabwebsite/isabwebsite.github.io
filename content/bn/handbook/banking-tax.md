@@ -13,6 +13,16 @@ tags: ব্যাংক, ক্রেডিট, SSN ও কর, handbook
 related: handbook/fall-2026
 ---
 
+## ছাত্র ক্রেডিট কার্ডের ক্যাশব্যাক তুলনা
+
+তিনটি কার্ডেই বার্ষিক ফি শূন্য। যোগ্য রেস্তোরাঁয় $100 খরচে 3% হলে $3, আর 1.5% হলে $1.50 ফেরত আসে। Savor-এর মুদি শ্রেণিতে Walmart ও Target-এর মতো সুপারস্টোর পড়ে না।
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — আলাদা বিভাগ সক্রিয় না করেই যোগ্য কেনাকাটায় 1.5%।
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — যোগ্য মুদি, রেস্তোরাঁ, বিনোদন ও নির্দিষ্ট স্ট্রিমিংয়ে 3%, অন্য সাধারণ কেনাকাটায় 1%।
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — প্রতি ত্রৈমাসিকে সক্রিয় করলে নির্বাচিত বিভাগে নির্দিষ্ট সীমা পর্যন্ত 5%, বাকিতে ও সীমার ওপরে 1%। প্রথম বছর শেষে Cashback Match শর্ত অনুযায়ী অর্জিত ক্যাশব্যাকের সমান অতিরিক্ত অর্থ দেয়।
+
+আবেদনের সময় শুরুর বোনাসের খরচের সীমা ও সময়সীমা দেখুন। নির্ধারিত দিনের মধ্যে স্টেটমেন্টের পুরো বকেয়া মেটান এবং দোকানের কার্ড ফি ও ক্যাশব্যাক তুলনা করুন।
+
 ## প্রয়োজনীয় লিংক
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)

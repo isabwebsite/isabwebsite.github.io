@@ -13,6 +13,13 @@ tags: পড়াশোনা, সহকারী পদ ও গবেষণা
 related: handbook/fall-2026
 ---
 
+## RA বা TA হিসেবে কাজে যোগদান
+
+অফার গ্রহণের পরেই বিভাগের HR-এর সঙ্গে যোগাযোগ করে I-9 যাচাইয়ের সময় নিন। বেতনভুক্ত কাজের প্রথম দিন ও গ্রহণযোগ্য নথি জেনে নিন। সেই দিনের মধ্যে প্রথম অংশ পূরণ করুন। নিয়োগকর্তা সাধারণত পরের তিন কর্মদিবসের মধ্যে দ্বিতীয় অংশ শেষ করেন। Employee Self-Service-এ My HR Rep দেখুন।
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [আগস্টের শেষে ক্লাস শুরু হলে প্রথম মাসের বিমা](/bn/guides/handbook/student-health/)
+
 ## প্রয়োজনীয় লিংক
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

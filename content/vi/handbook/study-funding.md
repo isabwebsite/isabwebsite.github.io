@@ -13,6 +13,13 @@ tags: Môn học, trợ giảng và kinh phí nghiên cứu, handbook
 related: handbook/fall-2026
 ---
 
+## Nhận việc RA hoặc TA
+
+Ngay khi nhận lời mời, hãy liên hệ HR của khoa để hẹn xác minh I-9. Hỏi ngày làm việc có lương đầu tiên và giấy tờ được chấp nhận. Hoàn tất phần 1 chậm nhất vào ngày đó. Bên tuyển dụng thường hoàn thành phần 2 trong ba ngày làm việc tiếp theo. Tìm My HR Rep trong Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [Bảo hiểm tháng đầu khi nhập học cuối tháng 8](/vi/guides/handbook/student-health/)
+
 ## Tài nguyên
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

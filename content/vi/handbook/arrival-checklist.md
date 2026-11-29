@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — Kiểm tra hồ sơ tiêm chủng. Nếu thiếu giấy xác nhận một liều MMR bắt buộc, hãy tự gọi Student Health theo số 319-335-8394 để hỏi cần nộp gì và hẹn tiêm nếu cần. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — Đăng nhập MyUI để kiểm tra HawkID. Liên hệ ITS nếu gặp khó khăn. Để nhận thẻ sinh viên Iowa One Card, xem hướng dẫn trên MyUI và mang giấy tờ tùy thân có ảnh do chính phủ cấp, còn hiệu lực và được trường chấp nhận đến văn phòng cấp thẻ. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [Nhận việc RA hoặc TA](/vi/guides/handbook/study-funding/)
+- [Bảo hiểm tháng đầu khi nhập học cuối tháng 8](/vi/guides/handbook/student-health/)
+
 - [Đi lại, bằng lái và mua xe](/vi/guides/handbook/driving/)
 - [Điện thoại, Wi-Fi và ứng dụng trường](/vi/guides/handbook/phone-internet/)
 - [Khám bệnh, tiêm chủng và bảo hiểm](/vi/guides/handbook/student-health/)

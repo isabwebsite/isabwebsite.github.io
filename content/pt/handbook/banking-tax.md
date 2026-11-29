@@ -13,6 +13,16 @@ tags: Banco, crédito, SSN e impostos, handbook
 related: handbook/fall-2026
 ---
 
+## Cartões estudantis e cashback
+
+Estes três cartões não têm anuidade. Em US$ 100 de alimentação elegível, 3% rendem US$ 3 e 1,5% rende US$ 1,50. No Savor, lojas como Walmart e Target ficam fora da categoria supermercado.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 1,5% nas compras elegíveis sem ativar categorias.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 3% em supermercados, refeições, entretenimento e serviços de streaming elegíveis; 1% nas demais compras comuns.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Ative a cada trimestre para ganhar 5% nas categorias selecionadas até o limite. As demais compras e o excedente rendem 1%. O Cashback Match iguala o total ganho no primeiro ano ao final desse período, conforme a oferta.
+
+Confira o bônus de adesão, o gasto mínimo e o prazo na proposta. Pague a fatura integral no vencimento e compare taxas cobradas pelo lojista com o cashback.
+
 ## Recursos
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)

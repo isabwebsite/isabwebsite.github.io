@@ -13,6 +13,13 @@ tags: Salud, vacunas y seguro, handbook
 related: handbook/fall-2026
 ---
 
+## Seguro médico si empiezas a finales de agosto
+
+Si eres estudiante internacional con SHIP y tus clases empiezan en agosto, la cobertura y los cargos empiezan el 1 de agosto. Presupuesta el mes completo. Si tienes una ayudantía elegible, empiezas a trabajar y presentas la inscripción en MyUI en agosto, la contribución suele empezar el 1 de septiembre. Si tienes otro seguro, presenta el comprobante. Revisa MyUI y tu U-Bill.
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## Recursos
 
 - [Student Health](https://studenthealth.uiowa.edu/)

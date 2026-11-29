@@ -13,6 +13,13 @@ tags: 看病、疫苗与医疗保险, handbook
 related: handbook/fall-2026
 ---
 
+## 八月底开学，八月保险怎么算？
+
+已注册、八月开课且通过学校 SHIP 参保的国际生，保障和保费从 8 月 1 日算起。即使月底才上课，也要为整个八月预留保费。符合条件的 RA／TA 在八月入职并提交 MyUI 参保表，学校补贴通常从 9 月 1 日开始。已有其他保险的同学请按 University Benefits 的规定提交保障证明，在 MyUI 和 U-Bill 核对首月金额及生效日。
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## 办理入口与延伸阅读
 
 - [Student Health](https://studenthealth.uiowa.edu/)

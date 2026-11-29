@@ -13,6 +13,13 @@ tags: স্বাস্থ্য, টিকা ও বিমা, handbook
 related: handbook/fall-2026
 ---
 
+## আগস্টের শেষে ক্লাস শুরু হলে প্রথম মাসের বিমা
+
+SHIP-এ নথিভুক্ত আন্তর্জাতিক শিক্ষার্থীর ক্লাস আগস্টে শুরু হলে বিমা ও খরচ ১ আগস্ট থেকে গণনা হয়। পুরো মাসের খরচ ধরে রাখুন। যোগ্য সহকারী আগস্টে কাজ শুরু করে ওই মাসেই MyUI ফর্ম জমা দিলে সাধারণত ১ সেপ্টেম্বর থেকে বিশ্ববিদ্যালয়ের অবদান শুরু হয়। অন্য বিমা থাকলে প্রমাণ জমা দিন। MyUI ও U-Bill যাচাই করুন।
+
+- [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
+- [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
+
 ## প্রয়োজনীয় লিংক
 
 - [Student Health](https://studenthealth.uiowa.edu/)
