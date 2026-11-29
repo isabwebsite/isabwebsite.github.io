@@ -1,13 +1,16 @@
 """Render the home dashboard and its topic directories."""
 from html import escape
+from datetime import date, time
 from pathlib import Path
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
 UI = json.loads((ROOT / 'theme/dashboard.json').read_text())
 EVENTS = json.loads((ROOT / 'theme/monthly-events.json').read_text())
+CALENDAR_FORMATS = json.loads((ROOT / 'theme/calendar-formats.json').read_text())
 MARKET = 'https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/farmers-market'
 GROUPS = ('dining', 'shopping', 'cinema', 'events', 'careers', 'trips', 'transit')
+EVENT_TOPICS = ('events', 'broadway', 'sports')
 STORES = {'trader-joes','paradise-indian-market','new-pioneer','bread-garden'}
 CAREERS = [
     ('Handshake', 'handshake', 'https://careers.uiowa.edu/handshake'),
@@ -54,6 +57,10 @@ def breaks(lang):
 def home(builder,lang):
     t = UI[lang]
     handbook = builder.get(lang, builder.editorial['handbook_note'])
+    heading = escape(t['home'])
+    phrases = t.get('home_phrases', [])
+    if phrases and ''.join(phrases) == t['home']:
+        heading = '<wbr>'.join(f'<span class="title-phrase">{escape(word)}</span>' for word in phrases)
     art = (f'<figure class="dash-image"><img src="/assets/downtown-iowa-city.jpg" '
            f'width="1195" height="596" fetchpriority="high" alt="{escape(t["street_alt"], quote=True)}">'
            f'<figcaption><a href="/{lang}/about/#sources"><bdi>Clinton Street · 2021</bdi></a></figcaption></figure>')
@@ -66,7 +73,7 @@ def home(builder,lang):
         )
     body = (f'<main id="main" class="dashboard"><header class="dash-heading"><div class="dash-lead">'
             '<p class="dash-place"><bdi lang="en">University of Iowa · Iowa City</bdi></p>'
-            f'<h1>{escape(t["home"])}</h1><p class="dash-intro">{escape(t["intro"])}</p>'
+            f'<h1>{heading}</h1><p class="dash-intro">{escape(t["intro"])}</p>'
             f'<a class="handbook-link" href="{handbook["path"]}">{escape(t["handbook"])}'
             f'<span class="direction" aria-hidden="true">→</span></a></div>{art}</header>'
             f'<section class="dash-topics"><h2 id="topics-heading">{escape(t["topics_heading"])}</h2>'
@@ -76,27 +83,120 @@ def home(builder,lang):
     if lang=='en':builder.write('/',page)
 
 
-def monthly_events(lang):
+def event_intervals(values, unit, lang):
+    intervals = []
+    parse = date.fromisoformat if unit == 'date' else time.fromisoformat
+    fmt = CALENDAR_FORMATS[lang]
+    digits = str.maketrans('0123456789', UI[lang]['digits'])
+    for value in values:
+        edges = value.split('/')
+        parsed = [parse(edge) for edge in edges]
+        canonical = [item.isoformat() if unit == 'date' else item.strftime('%H:%M') for item in parsed]
+        if len(edges) > 2 or edges != canonical or (unit == 'date' and parsed[-1] < parsed[0]):
+            raise ValueError(f'Invalid event {unit} range: {value}')
+        times = []
+        for edge, item in zip(edges, parsed):
+            if unit == 'date':
+                label = fmt['date'].format(weekday=fmt['weekdays'][item.weekday()],
+                                           month=fmt['months'][item.month - 1], day=item.day)
+            else:
+                periods = fmt.get('periods')
+                hour = (item.hour % 12 or 12) if periods else item.hour
+                label = fmt['time'].format(hour=hour, minute=f'{item.minute:02}',
+                                           dayPeriod=periods[item.hour // 12] if periods else '')
+            times.append(f'<time datetime="{edge}">{escape(label.translate(digits))}</time>')
+        intervals.append('<span class="event-interval">' + ' – '.join(times) + '</span>')
+    return ' · '.join(intervals)
+
+
+def event_row(record, lang):
+    t = UI[lang]
+    if isinstance(record, list):
+        # Committees can still append records in the original five-column format.
+        schedule, city, title, venue, url = record
+        record = dict(city=city, title=title, venue=venue, url=url)
+        digits = str.maketrans('0123456789', t['digits'])
+        schedule = f'<bdi dir="ltr">{escape(schedule.translate(digits))}</bdi>'
+    else:
+        if not record['sessions']:
+            raise ValueError(f'Missing event date: {record["title"]}')
+        slots = []
+        for session in record['sessions']:
+            day = event_intervals([session['date']], 'date', lang)
+            times = event_intervals(session.get('times', []), 'hour', lang)
+            slots.append('<span class="event-slot">' + ' · '.join(filter(None, [day, times])) + '</span>')
+        schedule = ''.join(slots)
+        if any(not session.get('times') for session in record['sessions']):
+            schedule += '<small class="event-slot">' + link(t['event_check_time'], record['url']) + '</small>'
+    kind = t['event_kinds'][record['kind']] if record.get('kind') else ''
+    admission = t['event_admission'][record['admission']] if record.get('admission') else ''
+    detail = ' · '.join(escape(label) for label in (kind, admission) if label)
+    summary = f'<p class="event-detail">{detail}</p>' if detail else ''
+    ticket = ''
+    if record.get('tickets_open'):
+        opening = record['tickets_open']
+        day = event_intervals([opening['date']], 'date', lang)
+        hour = event_intervals([opening['time']], 'hour', lang)
+        ticket = f'<p class="ticket-release">{link(t["event_claim"], opening["url"])} · {day} · {hour}</p>'
+    if 'student_balcony_usd' in record:
+        price = str(record['student_balcony_usd']).translate(str.maketrans('0123456789', t['digits']))
+        ticket += '<p>' + escape(t['student_balcony'].format(price=price)) + '</p>'
+    if record.get('tickets'):
+        ticket += '<p class="ticket-release">' + link(t['ticket_link'], record['tickets']) + '</p>'
+    return (record['city'], f'<li>{summary}<h4><bdi lang="en">{link(record["title"], record["url"])}</bdi></h4>'
+            f'<p class="event-schedule">{schedule}</p><p><bdi lang="en">{escape(record["venue"])}</bdi></p>{ticket}</li>')
+
+
+def event_calendar(lang, collection='events'):
     t = UI[lang]
     digits = str.maketrans('0123456789', t['digits'])
     links, sections = [], []
     for month, shows in sorted(EVENTS.items()):
+        by_city = {}
+        games = {}
+        for record in shows:
+            collections = record.get('sections', ['events']) if isinstance(record, dict) else ['events']
+            if collection in collections:
+                city, row = event_row(record, lang)
+                local_rows = by_city.setdefault(city, [])
+                if collection == 'events' and 'sports' in collections:
+                    games.setdefault(city, []).append(row)
+                else:
+                    local_rows.append(row)
+        if not by_city and collection not in ('broadway', 'sports'):
+            continue
         year, number = month.split('-')
         label = t['months'][int(number)-1].format(year=year.translate(digits))
         stamp = f'<time datetime="{month}">{escape(label)}</time>'
         links.append(f'<a href="#m{month}">{stamp}</a>')
+        city_order = dict.fromkeys(('Iowa City', 'Coralville', 'North Liberty', *by_city))
         cities = []
-        for city in dict.fromkeys(show[1] for show in shows):
-            items = []
-            for dates, location, name, venue, url in shows:
-                if location != city:
-                    continue
-                items.append(f'<li><h4><bdi>{link(name, url)}</bdi></h4>'
-                             f'<p><bdi dir="ltr">{escape(dates.translate(digits))}</bdi>'
-                             f' · <bdi>{escape(venue)}</bdi></p></li>')
-            cities.append(f'<div class="city-events"><h3><bdi>{escape(city)}</bdi></h3>{listing(items)}</div>')
-        sections.append(f'<section class="event-month" id="m{month}"><h2>{stamp}</h2>{"".join(cities)}</section>')
-    return f'<nav class="month-nav" aria-label="{escape(t["events"], quote=True)}">{"".join(links)}</nav>{"".join(sections)}'
+        for city in city_order:
+            if city not in by_city:
+                continue
+            rows = listing(by_city[city]) if by_city[city] else ''
+            if city in games:
+                count = str(len(games[city])).translate(digits)
+                rows += (f'<details class="game-list"><summary>{escape(t["sports"])} ({count})</summary>'
+                         + listing(games[city]) + '</details>')
+            cities.append(f'<div class="city-events"><h3><bdi lang="en">{escape(city)}</bdi></h3><div>{rows}</div></div>')
+        entries = ''.join(cities) or f'<p>{escape(t["calendar_empty"])}</p>'
+        sections.append(f'<section class="event-month" id="m{month}"><h2>{stamp}</h2>{entries}</section>')
+    return (f'<nav class="month-nav" aria-label="{escape(t["calendar_months"], quote=True)}">{"".join(links)}</nav>'
+            f'<p class="event-zone">{escape(t["event_zone"])}</p>{"".join(sections)}')
+
+
+def event_directory(lang, topic):
+    t = UI[lang]
+    links = []
+    for key in EVENT_TOPICS:
+        active = ' aria-current="page"' if key == topic else ''
+        links.append(f'<a href="{route(lang, key)}"{active}>{escape(t[key])}</a>')
+    intro = f'<nav class="event-categories" aria-label="{escape(t["events"], quote=True)}">{"".join(links)}</nav>'
+    if topic == 'sports':
+        intro += (f'<p class="event-students">{escape(t["student_sports"])} '
+                  + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p>')
+    return intro + event_calendar(lang, topic)
 
 
 def articles(builder,lang,key):
@@ -109,21 +209,34 @@ def articles(builder,lang,key):
 
 def explore(builder,lang):
     t=UI[lang]
-    for key in ('dining','shopping','trips','transit','cinema','careers','events','winter','summer'):
+    for key in ('dining','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','shopping','trips','transit'):
             content=listing(entry(a['title'],a['path'],a['summary']) for a in articles(builder,lang,key))
         elif key=='careers':
             content=listing(entry(name,url,t[desc]) for name,desc,url in CAREERS)
         elif key=='cinema':
-            names=[('FilmScene · Chauncey / Ped Mall','https://icfilmscene.org/education/students/student-pricing/',t['film']),('Bijou Film Board','https://bijou.uiowa.edu/',t['bijou']),('Marcus Sycamore Cinema · Iowa City','https://www.marcustheatres.com/theatre-locations/sycamore-cinema',t['marcus']),('Marcus Coral Ridge Cinema · Coralville','https://www.marcustheatres.com/theatre-locations/coral-ridge-cinema',t['marcus'])]
-            content=listing(entry(*item) for item in names)
-            content += '<p>' + link(t['captions'], 'https://icfilmscene.org/open-captions/') + '</p>'
-            content += '<p>' + link('Bijou · $4 Fridays', 'https://bijou.uiowa.edu/our-programs/4-fridays') + '</p>'
-            content+='<p>'+link('Marcus · Student Thursdays','https://www.marcustheatres.com/marcus-specials/value-pricing/student-thursdays')+'</p><p>'+link(builder.get(lang,'practical/movie-nights')['title'],f'/{lang}/guides/practical/movie-nights/')+'</p>'
-        elif key=='events':
-            content = monthly_events(lang)
+            showcase = [
+                ('FilmScene · Chauncey / Ped Mall', 'https://icfilmscene.org/education/students/student-pricing/', t['film'],
+                 t['captions'], 'https://icfilmscene.org/open-captions/'),
+                ('Bijou Film Board', 'https://bijou.uiowa.edu/', t['bijou'],
+                 'Bijou · $4 Fridays', 'https://bijou.uiowa.edu/our-programs/4-fridays'),
+            ]
+            content = ''.join(f'<section class="cinema-group"><h2>{link(name, url)}</h2><p>{escape(detail)}</p>'
+                              f'<p>{link(label, info)}</p></section>' for name, url, detail, label, info in showcase)
+            venues = [('Sycamore Cinema · Iowa City', 'https://www.marcustheatres.com/theatre-locations/sycamore-cinema', '1602 Sycamore Street'),
+                      ('Coral Ridge Cinema · Coralville', 'https://www.marcustheatres.com/theatre-locations/coral-ridge-cinema', '1451 Coral Ridge Avenue')]
+            content += ('<section class="cinema-group"><h2>Marcus Theatres</h2>'
+                        f'<p>{escape(t["marcus_formats"])}</p><p>{escape(t["marcus"])}</p>'
+                        + listing(entry(*item) for item in venues)
+                        + '<p>' + link('Marcus · Student Thursdays', 'https://www.marcustheatres.com/marcus-specials/value-pricing/student-thursdays')
+                        + '</p><p>' + link(t['marcus_format_link'], 'https://movieflex.marcustheatres.com/amenities/theatre-technology/reald-3d')
+                        + '</p></section>')
+            movie_guide = builder.get(lang, 'practical/movie-nights')
+            content += '<p>' + link(movie_guide['title'], movie_guide['path']) + '</p>'
+        elif key in EVENT_TOPICS:
+            content = event_directory(lang, key)
         elif key=='winter':
-            content='<p>'+escape(t['wintercheck'])+'</p>'+listing([entry('Prelude to Christmas · Amana','https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/','2026-12-04 – 2026-12-20 · Amana Colonies'),entry('Iowa City Holiday Market',MARKET,'2026-12-05 · Robert A. Lee Community Recreation Center'),entry('Fire & Ice','https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/','2027-01-30 · 16:00–20:00 · Centennial Park, North Liberty')])
+            content = f'<p>{escape(t["wintercheck"])}</p>' + event_calendar(lang, 'winter')
         else:
             content='<p>'+escape(t['summercheck'])+'</p>'+listing([entry('Iowa City Farmers Market',MARKET,'Chauncey Swan · Iowa City'),entry('Summer of the Arts','https://summerofthearts.org/','Iowa Arts Festival · Iowa City Jazz Festival'),entry(builder.get(lang,'note/trip-davenport')['title'],f'/{lang}/guides/note/trip-davenport/','Freight House Farmers’ Market · Davenport')])
         body=f'<main id="main" class="dash-section"><p class="eyebrow">{link(t["home"],home_path(lang))}</p><h1>{escape(t[key])}</h1>{content}</main>'

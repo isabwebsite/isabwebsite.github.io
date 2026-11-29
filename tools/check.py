@@ -5,6 +5,7 @@ from urllib.parse import urlsplit, unquote, urljoin
 from pathlib import Path
 import json, re, tempfile
 from build import ROOT, Builder, LANGS, inline, markdown, read_article
+from dashboard import EVENTS, EVENT_TOPICS, event_row
 from xml.etree import ElementTree
 
 class Page(HTMLParser):
@@ -70,10 +71,40 @@ def main():
     fake=dict(b.articles[0],lang='zh',kind='resource',slug='maintenance-smoke',key='resource/maintenance-smoke')
     b.articles.append(fake);b.by_key[('zh',fake['key'])]=fake
     if not any(a['key']==fake['key'] for a in b.records('en')):errors.append('Single-language article omitted')
+    # A time range, separate performances and the ticket release are three different things.
+    sample = dict(title='Example', venue='Venue', city='Iowa City', url='https://example.org/',
+                  sessions=[dict(date='2027-02-21', times=['13:00', '16:00'])],
+                  tickets_open=dict(date='2027-02-17', time='12:00', url='https://example.org/tickets'))
+    for code in LANGS:
+        _, row = event_row(sample, code)
+        expected_times = ('2027-02-21', '13:00', '16:00', '2027-02-17', '12:00')
+        if any(f'<time datetime="{value}">' not in row for value in expected_times) or row.count('event-interval') != 5:
+            errors.append(f'Event lost a performance or a ticket release in {code}')
+    split_shows = event_row(sample, 'en')[1]
+    sample['sessions'][0]['times'] = ['13:00/16:00']
+    if event_row(sample, 'en')[1].count('event-interval') != 4 or '1:00' not in split_shows:
+        errors.append('A continuous time range and two showtimes must display differently')
+    legacy = ['2027-02-21', 'Iowa City', 'Example', 'Venue', 'https://example.org/']
+    if '2027-02-21' not in event_row(legacy, 'en')[1]:
+        errors.append('Could not read the previous monthly event format')
+    # A ticket must lead to the same performance or game in every language.
+    tickets = {key: set() for key in EVENT_TOPICS}
+    for shows in EVENTS.values():
+        for show in shows:
+            if isinstance(show, dict) and show.get('tickets'):
+                for key in show.get('sections', ['events']):
+                    if key in tickets:
+                        tickets[key].add(show['tickets'])
+    all_tickets = set().union(*tickets.values())
+    for code in LANGS:
+        for key, expected in tickets.items():
+            path = dist / code / 'explore' / key / 'index.html'
+            if path not in pages or set(pages[path].refs) & all_tickets != expected:
+                errors.append(f'Calendar ticket links differ from the source on /{code}/explore/{key}/')
     # A visible language link must lead to the translation of the current page.
     handbook = b.editorial['handbook_note']
     for code in LANGS:
-        for section in ('', 'explore/events/', 'topics/food/', 'guides/'+handbook+'/'):
+        for section in ('', 'explore/events/', 'explore/broadway/', 'explore/sports/', 'explore/winter/', 'topics/food/', 'guides/'+handbook+'/'):
             page_path = dist/code/section/'index.html'
             if section.startswith('guides/') and (code, handbook) not in b.by_key:
                 continue
