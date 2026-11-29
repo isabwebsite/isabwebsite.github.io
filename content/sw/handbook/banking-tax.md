@@ -13,6 +13,17 @@ tags: Benki, mikopo, SSN na kodi, handbook
 related: handbook/fall-2026
 ---
 
+## Kadi za mkopo katika matawi mawili katikati ya Iowa City
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — Kwa anayetafuta kadi yake ya kwanza ya mkopo Marekani. Haina ada ya mwaka na hurejesha 1.5% kwa ununuzi wa kawaida. Chase inasema kuwa na jumla ya angalau dola 250 katika akaunti zake za matumizi au akiba kunaweza kuongeza nafasi ya kuidhinishwa.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — Haina ada ya mwaka na hurejesha 2% bila kikomo kwa ununuzi unaostahili. Ukitumia dola 300 kwa ununuzi wa kawaida unaostahili, utarudishiwa dola 6 badala ya dola 4.50 kwa kiwango cha 1.5%.
+
+Kabla ya kwenda, uliza ni vitambulisho na vielelezo gani vya anwani vinavyokubaliwa na kama kadi hiyo inahitaji SSN au inakubali ITIN. Kufungua akaunti ya matumizi na kuomba kadi ya mkopo ni taratibu tofauti. Angalia masharti ya ofa kabla ya kutuma ombi.
+
 ## Kulinganisha marejesho ya pesa kwa kadi za wanafunzi
 
 Kadi hizi tatu hazina ada ya mwaka. Mlo unaostahili wa dola 100 unarudisha dola 3 kwa 3%, au dola 1.50 kwa 1.5%. Maduka makubwa kama Walmart na Target hayahesabiwi kama maduka ya vyakula kwa Savor.
