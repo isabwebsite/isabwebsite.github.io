@@ -34,6 +34,33 @@ def listing(rows):
     return '<ul class="dash-list">'+''.join(rows)+'</ul>'
 
 
+def transit_steps(labels):
+    guide = 'https://transportation.uiowa.edu/cambus/transit'
+    image_root = 'https://transportation.uiowa.edu/sites/transportation.uiowa.edu/files/2025-10/'
+    images = ['Transit-guide-graphics.png', 'Transit-guide-graphics-01.jpg', 'Transit-guide-graphics-02.jpg']
+    steps = []
+    for caption, filename in zip(labels['steps'], images):
+        source = image_root + filename
+        steps.append(f'<li><a href="{source}" aria-label="{escape(caption, quote=True)}">'
+                     f'<img src="{source}" alt="{escape(caption, quote=True)}" loading="lazy"></a>'
+                     f'<p>{escape(caption)}</p></li>')
+    return (f'<section class="transit-walkthrough"><h2>{escape(labels["title"])}</h2>'
+            '<p><bdi>Iowa City Transit · Coralville Transit · CAMBUS</bdi></p>'
+            f'<ol class="trip-steps">{"".join(steps)}</ol>'
+            f'<p>{link(labels["download"], guide)} · University of Iowa</p></section>')
+
+
+def illustrated_entry(article):
+    cover = article.get('cover')
+    if not cover:
+        return entry(article['title'], article['path'], article['summary'])
+    alt = article.get('cover_alt') or article['title']
+    return (f'<li class="illustrated-entry"><img src="/{escape(cover, quote=True)}" '
+            f'alt="{escape(alt, quote=True)}" loading="lazy"><div>'
+            f'<h3>{link(article["title"], article["path"])}</h3>'
+            f'<p>{escape(article["summary"])}</p></div></li>')
+
+
 def route(lang, key):
     return f'/{lang}/explore/{key}/'
 
@@ -233,10 +260,10 @@ def explore(builder,lang):
     t=UI[lang]
     for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','groceries','shopping','trips','transit'):
-            content=listing(entry(a['title'],a['path'],a['summary']) for a in articles(builder,lang,key))
+            content=listing(illustrated_entry(a) for a in articles(builder,lang,key))
             if key == 'transit':
                 fare_guide = builder.get(lang, 'ride/coralville-fares')
-                content = f'<p>{link(t["transit_detail"], fare_guide["path"])}</p>' + content
+                content = f'<p>{link(t["transit_detail"], fare_guide["path"])}</p>' + transit_steps(t["transit_app"]) + content
         elif key=='careers':
             content=listing(entry(name,url,t[desc]) for name,desc,url in CAREERS)
         elif key=='cinema':
