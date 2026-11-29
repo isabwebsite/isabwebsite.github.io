@@ -102,7 +102,16 @@
     "kickoff_pending": "Kickoff time has not been announced.",
     "sycamore_program": "Look here for international films and anniversary screenings of classics. New releases usually open Friday, sometimes with a Thursday preview. For weekend plans, check by Wednesday evening. Marcus usually posts the upcoming Friday and weekend schedule between Tuesday afternoon and Wednesday evening. Regular screenings often have ads and trailers before the film. For special events, be seated by the time on your ticket.",
     "groceries": "Groceries and markets",
-    "groceries_detail": "Supermarkets, specialty groceries and the farmers market"
+    "groceries_detail": "Supermarkets, specialty groceries and the farmers market",
+    "transit_app": {
+      "title": "Plan a bus trip with Transit",
+      "steps": [
+        "Enter your destination in “Where to?”",
+        "Choose a route and check the direction and stop",
+        "Check the arrival estimate. Flashing waves mean live GPS is available."
+      ],
+      "download": "Download Transit and see the university guide"
+    }
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -212,7 +221,16 @@
     "kickoff_pending": "开球时间尚未公布。",
     "sycamore_program": "想看国际电影或经典影片的周年重映，可以留意这家影院的排片。新片通常周五上映，有些周四晚提前放映。想约周末看电影，周三晚查最合适：Marcus 一般在周二下午至周三晚公布从周五开始的周末场次。普通场次正片前常有广告和预告片，特别放映请按票面时间入座。",
     "groceries": "超市与买菜",
-    "groceries_detail": "日常超市、国际食品店和农夫市集"
+    "groceries_detail": "日常超市、国际食品店和农夫市集",
+    "transit_app": {
+      "title": "用 Transit 查公交",
+      "steps": [
+        "在 “Where to?” 输入目的地",
+        "选线路，核对方向和上车站",
+        "看预计到站时间。闪动的波纹表示有实时定位"
+      ],
+      "download": "下载 Transit 和查看学校图解"
+    }
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -317,7 +335,16 @@
     "kickoff_pending": "Aún no se ha anunciado la hora de inicio.",
     "sycamore_program": "Consulta la cartelera para encontrar cine internacional y reposiciones de clásicos por su aniversario. Los estrenos suelen llegar el viernes, a veces con una función el jueves. Marcus suele publicar los horarios del viernes y del fin de semana entre el martes por la tarde y el miércoles por la noche. En las funciones habituales suele haber anuncios y tráileres antes de la película. Para eventos especiales, ocupa tu asiento a la hora indicada.",
     "groceries": "Supermercados y mercados",
-    "groceries_detail": "Tiendas de barrio, alimentos internacionales y mercado agrícola"
+    "groceries_detail": "Tiendas de barrio, alimentos internacionales y mercado agrícola",
+    "transit_app": {
+      "title": "Cómo usar Transit para ir en autobús",
+      "steps": [
+        "Escribe tu destino en «Where to?»",
+        "Elige la línea y comprueba el sentido y la parada",
+        "Consulta la hora prevista. Las ondas intermitentes indican que hay datos GPS en directo."
+      ],
+      "download": "Descargar Transit y ver la guía de la universidad"
+    }
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -422,7 +449,16 @@
     "kickoff_pending": "لم يُعلن موعد انطلاق المباراة بعد.",
     "sycamore_program": "تابع برنامج السينما للأفلام العالمية وإعادة عرض الأفلام الكلاسيكية في ذكرى صدورها. تبدأ الأفلام الجديدة عادةً يوم الجمعة وأحيانًا تُعرض مبكرًا يوم الخميس. تنشر Marcus عادةً مواعيد الجمعة وعطلة نهاية الأسبوع بين ظهر الثلاثاء ومساء الأربعاء. كثيرًا ما تسبق الفيلم إعلانات ومقاطع ترويجية في العروض العادية. في العروض الخاصة احرص على الجلوس في الموعد المدوّن على التذكرة.",
     "groceries": "البقالة والأسواق",
-    "groceries_detail": "متاجر المواد الغذائية والبقالات العالمية وسوق المزارعين"
+    "groceries_detail": "متاجر المواد الغذائية والبقالات العالمية وسوق المزارعين",
+    "transit_app": {
+      "title": "خطّط لرحلتك بالحافلة مع Transit",
+      "steps": [
+        "أدخل وجهتك في خانة «Where to?»",
+        "اختر الخط وتحقّق من الاتجاه ومحطة الصعود",
+        "تحقّق من وقت الوصول المتوقع. تشير الموجات الوامضة إلى أن موقع الحافلة يُحدَّث مباشرة عبر GPS."
+      ],
+      "download": "تنزيل Transit والاطلاع على دليل الجامعة"
+    }
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -527,7 +563,16 @@
     "kickoff_pending": "मैच शुरू होने का समय अभी घोषित नहीं हुआ है।",
     "sycamore_program": "यहाँ अंतरराष्ट्रीय फ़िल्मों और क्लासिक फ़िल्मों की वर्षगाँठ पर होने वाले विशेष शो की सूची देखें। नई फ़िल्में आम तौर पर शुक्रवार को आती हैं और कभी-कभी गुरुवार को भी शुरुआती शो होता है। Marcus शुक्रवार और सप्ताहांत के शो का समय प्रायः मंगलवार दोपहर से बुधवार शाम के बीच जारी करता है। सामान्य शो में फ़िल्म से पहले विज्ञापन और ट्रेलर अक्सर चलते हैं। विशेष शो के लिए टिकट पर दिए समय तक अपनी सीट पर बैठ जाएँ।",
     "groceries": "किराना और बाज़ार",
-    "groceries_detail": "सुपरमार्केट, अंतरराष्ट्रीय किराना दुकानें और किसान बाज़ार"
+    "groceries_detail": "सुपरमार्केट, अंतरराष्ट्रीय किराना दुकानें और किसान बाज़ार",
+    "transit_app": {
+      "title": "Transit से बस का रास्ता देखें",
+      "steps": [
+        "“Where to?” में वह जगह लिखें जहाँ आपको जाना है",
+        "रूट चुनें और दिशा व चढ़ने का स्टॉप जाँचें",
+        "बस आने का अनुमानित समय देखें। लहरें झपक रही हों तो समय लाइव GPS से मिल रहा है।"
+      ],
+      "download": "Transit डाउनलोड करें और विश्वविद्यालय की गाइड देखें"
+    }
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -632,7 +677,16 @@
     "kickoff_pending": "킥오프 시간은 아직 발표되지 않았습니다.",
     "sycamore_program": "해외 영화와 고전 영화의 기념 재개봉작을 찾아보세요. 신작은 보통 금요일에 개봉하며 목요일에 먼저 상영하기도 합니다. Marcus는 금요일부터 주말까지의 시간표를 대개 화요일 오후부터 수요일 저녁 사이에 공개합니다. 일반 상영은 본편 전에 광고와 예고편이 나오는 경우가 많습니다. 특별 상영은 표에 적힌 시간에 맞춰 착석하세요.",
     "groceries": "마트와 식료품점",
-    "groceries_detail": "슈퍼마켓, 세계 식료품점, 파머스 마켓"
+    "groceries_detail": "슈퍼마켓, 세계 식료품점, 파머스 마켓",
+    "transit_app": {
+      "title": "Transit으로 버스 타기",
+      "steps": [
+        "“Where to?”에 목적지를 입력하세요",
+        "노선을 고른 뒤 방향과 승차 정류장을 확인하세요",
+        "도착 예정 시간을 확인하세요. 물결 표시가 깜박이면 실시간 GPS 정보예요."
+      ],
+      "download": "Transit 다운로드 및 학교 이용 안내"
+    }
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -737,7 +791,16 @@
     "kickoff_pending": "Giờ bắt đầu trận đấu chưa được công bố.",
     "sycamore_program": "Xem lịch để tìm phim quốc tế và các tác phẩm kinh điển được chiếu lại nhân dịp kỷ niệm. Phim mới thường ra mắt thứ Sáu, đôi khi có suất sớm thứ Năm. Marcus thường đăng lịch từ thứ Sáu đến hết cuối tuần vào khoảng chiều thứ Ba đến tối thứ Tư. Suất thường hay có quảng cáo và trailer trước phim. Với suất đặc biệt, hãy ngồi vào chỗ đúng giờ trên vé.",
     "groceries": "Chợ và siêu thị",
-    "groceries_detail": "Siêu thị, cửa hàng thực phẩm quốc tế và chợ nông sản"
+    "groceries_detail": "Siêu thị, cửa hàng thực phẩm quốc tế và chợ nông sản",
+    "transit_app": {
+      "title": "Đi xe buýt với Transit",
+      "steps": [
+        "Nhập điểm đến vào ô “Where to?”",
+        "Chọn tuyến rồi kiểm tra chiều đi và trạm lên xe",
+        "Xem giờ xe đến dự kiến. Biểu tượng sóng nhấp nháy cho biết xe đang gửi dữ liệu GPS trực tiếp."
+      ],
+      "download": "Tải Transit và xem hướng dẫn của trường"
+    }
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -842,7 +905,16 @@
     "kickoff_pending": "L’heure du coup d’envoi n’a pas encore été annoncée.",
     "sycamore_program": "Consultez la programmation pour les films internationaux et les reprises de classiques à l’occasion d’un anniversaire. Les nouveautés sortent généralement le vendredi, parfois en avant-première le jeudi. Marcus affiche habituellement les séances du vendredi et du week-end entre le mardi après-midi et le mercredi soir. Les séances ordinaires commencent souvent par des publicités et des bandes-annonces. Pour une séance spéciale, installez-vous à l’heure du billet.",
     "groceries": "Courses et marchés",
-    "groceries_detail": "Supermarchés, épiceries du monde et marché de producteurs"
+    "groceries_detail": "Supermarchés, épiceries du monde et marché de producteurs",
+    "transit_app": {
+      "title": "Prendre le bus avec Transit",
+      "steps": [
+        "Saisissez votre destination dans « Where to? »",
+        "Choisissez la ligne et vérifiez le sens et l’arrêt",
+        "Consultez l’heure estimée. Les ondes qui clignotent indiquent un suivi GPS en direct."
+      ],
+      "download": "Télécharger Transit et consulter le guide de l’université"
+    }
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -947,7 +1019,16 @@
     "kickoff_pending": "খেলা শুরুর সময় এখনো ঘোষণা করা হয়নি।",
     "sycamore_program": "আন্তর্জাতিক ছবি আর মুক্তির বার্ষিকীতে পুরোনো জনপ্রিয় ছবির পুনঃপ্রদর্শনী খুঁজতে এখানকার সূচি দেখুন। নতুন ছবি সাধারণত শুক্রবার মুক্তি পায়, কখনও বৃহস্পতিবার আগাম শো থাকে। Marcus সাধারণত মঙ্গলবার বিকেল থেকে বুধবার সন্ধ্যার মধ্যে শুক্রবার ও সপ্তাহান্তের সূচি প্রকাশ করে। সাধারণ শোতে মূল ছবির আগে প্রায়ই বিজ্ঞাপন ও ট্রেলার থাকে। বিশেষ প্রদর্শনীতে টিকিটে লেখা সময়ের মধ্যে আসনে বসুন।",
     "groceries": "মুদির দোকান ও বাজার",
-    "groceries_detail": "সুপারমার্কেট, আন্তর্জাতিক খাবারের দোকান ও কৃষকের বাজার"
+    "groceries_detail": "সুপারমার্কেট, আন্তর্জাতিক খাবারের দোকান ও কৃষকের বাজার",
+    "transit_app": {
+      "title": "Transit দিয়ে বাসের পথ খুঁজুন",
+      "steps": [
+        "“Where to?” ঘরে গন্তব্য লিখুন",
+        "রুট বেছে নিয়ে যাওয়ার দিক ও ওঠার স্টপ মিলিয়ে নিন",
+        "বাস আসার সম্ভাব্য সময় দেখুন। ঢেউয়ের চিহ্ন জ্বলতে-নিভতে থাকলে সময়টি সরাসরি GPS থেকে আসছে।"
+      ],
+      "download": "Transit ডাউনলোড ও বিশ্ববিদ্যালয়ের নির্দেশিকা"
+    }
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -1052,7 +1133,16 @@
     "kickoff_pending": "O horário de início ainda não foi anunciado.",
     "sycamore_program": "Confira os filmes internacionais e as reprises de clássicos em datas comemorativas. As estreias costumam chegar na sexta, às vezes com pré-estreia na quinta. A Marcus costuma divulgar as sessões de sexta e do fim de semana entre a tarde de terça e a noite de quarta. Sessões regulares costumam ter anúncios e trailers antes do filme. Em eventos especiais, ocupe seu lugar no horário do ingresso.",
     "groceries": "Supermercados e feiras",
-    "groceries_detail": "Supermercados, mercearias internacionais e feira de produtores"
+    "groceries_detail": "Supermercados, mercearias internacionais e feira de produtores",
+    "transit_app": {
+      "title": "Como pegar o ônibus com o Transit",
+      "steps": [
+        "Digite o destino em “Where to?”",
+        "Escolha a linha e confira o sentido e o ponto de embarque",
+        "Veja a previsão de chegada. Ondas piscando indicam que o GPS está transmitindo ao vivo."
+      ],
+      "download": "Baixar o Transit e ver o guia da universidade"
+    }
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -1157,6 +1247,15 @@
     "kickoff_pending": "Muda wa kuanza kwa mechi bado haujatangazwa.",
     "sycamore_program": "Angalia ratiba kwa filamu za kimataifa na maonyesho ya kuadhimisha miaka tangu filamu maarufu za zamani zilipotolewa. Filamu mpya kwa kawaida huanza Ijumaa, wakati mwingine kwa onyesho la mapema Alhamisi. Marcus kwa kawaida hutangaza ratiba ya Ijumaa na wikendi kati ya Jumanne alasiri na Jumatano jioni. Mara nyingi matangazo na vionjo huonyeshwa kabla ya filamu katika maonyesho ya kawaida. Kwa maonyesho maalumu, keti kufikia saa iliyo kwenye tiketi.",
     "groceries": "Maduka ya vyakula na masoko",
-    "groceries_detail": "Maduka makubwa, vyakula vya kimataifa na soko la wakulima"
+    "groceries_detail": "Maduka makubwa, vyakula vya kimataifa na soko la wakulima",
+    "transit_app": {
+      "title": "Panga safari ya basi ukitumia Transit",
+      "steps": [
+        "Andika unakoenda kwenye kisanduku cha “Where to?”",
+        "Chagua njia, kisha hakikisha mwelekeo na kituo cha kupandia",
+        "Angalia muda unaokadiriwa wa kuwasili. Mawimbi yanayomulika yanaonyesha kuwa taarifa zinatoka moja kwa moja kwenye GPS ya basi."
+      ],
+      "download": "Pakua Transit na usome mwongozo wa chuo"
+    }
   }
 }
