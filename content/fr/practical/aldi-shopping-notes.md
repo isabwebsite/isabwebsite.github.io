@@ -3,71 +3,55 @@ lang: fr
 kind: practical
 slug: aldi-shopping-notes
 category: food
-title: Votre première visite chez ALDI : deux choses à emporter
-summary: Choisissez un magasin ALDI près de chez vous, prévoyez de la monnaie (25 cents) et des sacs, faites vos courses et familiarisez-vous avec le passage en caisse.
-takeaway: Prenez des sacs et de la monnaie, faites vos courses pour quelques repas et prévoyez le retour avant de remplir votre chariot.
-edited: 2026-11-06
+title: Faire ses premières courses chez ALDI
+summary: Prenez une pièce de 25 cents pour le chariot et des sacs pour ranger vos courses après le passage en caisse.
+takeaway: Si vous rentrez en bus, repérez l’arrêt de retour et pensez au poids que vous pourrez porter jusqu’à chez vous.
+edited: 2026-11-29
 checked: 2026-10-18
 site: ALDI · Iowa City / Coralville
 url: https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs
 tags: épicerie, épicerie, shopping, ALDI, Aldi, supermarché, budget, 买菜, 超市, 购物, 25美分, 购物车, 装袋, 省钱, 生活
 cover: assets/journal/aldi-shopping.jpg
-cover_alt: Votre première visite chez ALDI : deux choses à emporter
+cover_alt: La consigne des chariots et les sacs de courses sur le site d’ALDI. Capture du 18 octobre 2026.
 cover_caption:
 related:
 ---
 
-ALDI peut s'avérer pratique pour faire ses courses quotidiennes une fois qu'on a pris ses marques. La consigne pour les chariots et l'espace dédié aux sacs peuvent paraître inhabituels au premier abord, mais on s'y habitue vite. Lors de votre première visite, considérez que vous faites vos courses pour quelques repas : choisissez des aliments que vous savez déjà cuisiner, prévoyez un budget pour les produits essentiels et achetez une quantité que vous pouvez facilement transporter.
+## Quel magasin choisir pour le trajet de retour ?
 
-## Choisissez le magasin le plus proche de votre trajet
+Le magasin d’Iowa City se trouve au 760 Ruppert Road, celui de Coralville au 2750 Heartland Drive. Les liens ci-dessous donnent les horaires et l’itinéraire. Un site de livraison peut sélectionner le magasin d’après votre code postal : vérifiez l’adresse. Si vous prenez le bus, enregistrez l’arrêt et les horaires de retour, en prévoyant le temps de payer, de remplir vos sacs et de rejoindre l’arrêt.
 
-Les deux magasins locaux se trouvent au 760 Ruppert Road à Iowa City et au 2750 Heartland Drive à Coralville. Consultez la page de chaque magasin ci-dessous pour vérifier ses horaires d'ouverture et l'itinéraire. Le magasin sélectionné par un site de livraison en ligne peut se baser uniquement sur votre code postal ; vérifiez donc bien l'adresse.
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
 
-Lorsque vous comparez les emplacements, tenez compte du trajet retour avec les courses. Un trajet aller légèrement plus court peut s'avérer moins avantageux si le retour implique une longue marche ou une correspondance compliquée. Si vous prenez le bus, notez l'arrêt et l'horaire de retour avant de faire vos courses, et prévoyez suffisamment de temps pour emballer vos achats et le rejoindre.
+## Gardez une pièce de 25 cents dans votre sac de courses
 
-- [ALDI · Succursale d'Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Succursale de Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+Glissez une pièce de 25 cents (un quarter) dans le mécanisme pour détacher le chariot. Pour récupérer votre pièce, ramenez le chariot et rattachez-le à la file. Si vous oubliez vos sacs, vous pourrez en acheter sur place.
 
-## Gardez une pièce de 25 cents avec vos sacs de courses
+![La consigne des chariots et les sacs de courses sur le site d’ALDI. Capture du 18 octobre 2026.](/assets/journal/aldi-shopping.jpg)
 
-Apportez une pièce de 25 cents américains (environ 25 centimes) pour libérer un chariot dans la rangée extérieure. Cette pièce sert de caution : une fois vos courses terminées, remettez le chariot en place et rattachez-le à la rangée pour récupérer votre pièce. Garder une pièce dans un sac réutilisable vous évitera de chercher de la monnaie la prochaine fois.
+## Qu’allez-vous cuisiner dans les prochains jours ?
 
-Apportez également vos propres sacs, puisque vous emballez vos courses. Des sacs sont disponibles à l'achat si vous oubliez les vôtres. Un sac à dos et un sac solide constituent une solution pratique pour une première visite rapide, surtout si vous partez à pied de l'arrêt de bus.
+Pour le petit-déjeuner, pensez au pain ou aux flocons d’avoine. Pour le dîner, prévoyez du riz ou des pâtes avec des œufs, des légumineuses ou du tofu s’il y en a. Ajoutez deux légumes, un fruit et du lait ou la boisson qui vous convient. Pour un aliment que vous découvrez, vérifiez la composition et les mentions sur l’emballage, puis essayez un petit format. Prenez les sauces dont vous aurez besoin avant de regarder les en-cas et les articles non alimentaires du moment.
 
+## Le prix affiché est-il à la livre ou au paquet ?
 
+Les étiquettes indiquent parfois un prix à la livre (per lb), à l’once (per oz), à la pièce ou au paquet. Comparez deux produits dans la même unité. Une livre vaut environ 454 grammes. Pour un produit vendu à la livre, multipliez le prix affiché par le poids en livres. Un grand format n’est intéressant que si vous avez la place au réfrigérateur et le temps de le finir. Si une étiquette vous laisse perplexe, prenez-la en photo et posez la question avant de passer en caisse.
 
-![FAQ ALDI (consultation le 18 octobre 2026) : consigne et emballage de vos courses.](/assets/journal/aldi-shopping.jpg)
+## Passez en caisse, puis rangez vos courses
 
-## Composez votre panier en fonction des repas que vous pouvez préparer
+À une caisse avec personnel, vos articles sont scannés puis déposés dans un chariot. Après avoir payé, rejoignez le comptoir prévu pour remplir vos sacs. Mettez les boîtes et les briques au fond, les fruits fragiles au-dessus. En caisse automatique, suivez les instructions à l’écran. ALDI accepte les espèces, la plupart des cartes de débit, Visa, Mastercard, Discover, American Express, Apple Pay et Google Pay. Vérifiez les logos sur le terminal et prévoyez un autre moyen de paiement.
 
-Pour commencer facilement, imaginez vos prochains petits-déjeuners et dîners. Du gruau ou du pain peuvent constituer le petit-déjeuner ; du riz ou des pâtes peuvent servir de base pour les repas suivants. Ajoutez une protéine que vous consommez régulièrement, comme des œufs, des haricots ou du tofu (si vous en avez en stock), puis deux légumes, un fruit et du lait ou une boisson végétale. Le choix exact dépendra des disponibilités et de vos besoins alimentaires.
+## Quelle quantité pourrez-vous porter ?
 
-Choisissez des petits emballages que vous connaissez et lisez attentivement la liste des ingrédients et les informations nutritionnelles avant d'acheter un nouveau produit. Ajoutez les sauces nécessaires pour préparer vos repas. Une fois cette partie du panier bouclée dans votre budget, parcourez les en-cas et les produits non alimentaires en rotation ; il est plus facile de décider quoi ajouter une fois le dîner préparé.
-
-## Utilisez le prix au kilo pour comprendre l'étiquette.
-
-Les étiquettes en rayon peuvent indiquer un prix au kilo, au gramme, à l'unité ou pour l'emballage entier. Comparez les prix au kilo avant de choisir l'option la plus économique. Une livre équivaut à environ 454 grammes. Le prix au kilo doit donc être multiplié par le poids du paquet plutôt que considéré comme le prix du sac entier.
-
-Pour un petit réfrigérateur, la quantité utile correspond à celle que vous consommerez. Un grand paquet, même avec un prix unitaire plus bas, peut s'avérer plus coûteux au final si une partie n'est pas utilisée. Si une étiquette n'est pas claire, photographiez-la et demandez conseil à un employé avant de passer en caisse, tant qu'il est encore facile de modifier la quantité.
-
-## À une caisse traditionnelle, payez avant de commencer à emballer vos courses.
-
-À une caisse traditionnelle, le caissier scanne vos articles et les place dans un chariot. Après avoir payé, rendez-vous à l'espace d'emballage pour trier vos courses à votre rythme. Placez les boîtes de conserve et les cartons lourds au fond et les fruits et légumes fragiles au-dessus. Si vous utilisez une caisse automatique, suivez les instructions pour scanner et payer.
-
-La FAQ d'ALDI concernant les paiements indique que les espèces, la plupart des cartes de débit, Visa, Mastercard, Discover, American Express, Apple Pay et Google Pay sont acceptés. Consultez les indications du terminal et prévoyez un moyen de paiement de secours. Une fois le paiement effectué et votre chariot retiré de la caisse, vous pouvez préparer vos courses pour la suite de votre trajet.
-
-## Faites vos courses pour emporter ce que vous allez ramener chez vous.
-
-Pour un premier voyage sans voiture, un sac à dos et un sac vous permettront d'évaluer plus facilement ce que vous pouvez transporter confortablement. Les packs de boissons, un grand sac de riz ou plusieurs bouteilles de produits ménagers seront plus utiles lors d'un voyage avec un moyen de transport adapté. Un sac isotherme est pratique pour les produits frais ; rentrez directement chez vous une fois vos achats terminés.
-
-Si vous optez pour la livraison ou le retrait en magasin, comparez le total final en ligne avec le coût de vos courses en magasin. Le prix des articles, les frais de livraison ou de retrait, ainsi que les frais de sac peuvent influencer le résultat. La page d'aide de la commande en ligne d'ALDI détaille ces frais ; utilisez donc le montant final plutôt que le sous-total des produits pour établir votre budget courses.
+Pour rentrer à pied ou en bus, un sac à dos et un cabas solide peuvent suffire. Gardez les packs de boissons, les gros sacs de riz et les produits d’entretien lourds pour un trajet en voiture. Pour les produits frais, prenez un sac isotherme et rentrez directement. Si vous préférez la livraison ou le retrait en magasin, comparez le total de la commande au coût d’un passage en magasin : les prix en ligne et les frais de livraison, de retrait ou de sacs peuvent faire la différence.
 
 > Révision indépendante par ISAB · Sources vérifiées le 18 octobre 2026. Veuillez confirmer les horaires, les tarifs et les conditions applicables auprès des sources indiquées avant de vous déplacer ou d'effectuer vos achats.
 
-## Sources et liens utiles
+## Magasins et informations pratiques
 
-- [ALDI · Succursale d'Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Succursale de Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
-- [ALDI · FAQ : Consigne, sacs et passage en caisse](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
-- [ALDI · Modes de paiement en magasin](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+- [ALDI · Chariots, sacs et passage en caisse](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
+- [ALDI · Moyens de paiement](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
 - [ALDI · Frais de commande en ligne](https://help.aldi.us/faqs/article/Online-Ordering-Fees)
