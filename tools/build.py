@@ -17,6 +17,20 @@ def today_string():
 DEFAULT_LANG='en'
 LANGS={'en':'English','zh':'简体中文','es':'Español','ar':'العربية','hi':'हिन्दी','ko':'한국어','vi':'Tiếng Việt','fr':'Français','bn':'বাংলা','pt':'Português','sw':'Kiswahili'}
 
+BOARD_NAMES = {
+    'en': 'International Student Advisory Board',
+    'zh': '国际学生咨询委员会',
+    'es': 'Consejo Asesor de Estudiantes Internacionales',
+    'ar': 'المجلس الاستشاري للطلاب الدوليين',
+    'hi': 'अंतरराष्ट्रीय छात्र सलाहकार परिषद',
+    'ko': '국제학생 자문위원회',
+    'vi': 'Hội đồng Cố vấn Sinh viên Quốc tế',
+    'fr': 'Conseil consultatif des étudiants internationaux',
+    'bn': 'আন্তর্জাতিক শিক্ষার্থী পরামর্শ পরিষদ',
+    'pt': 'Conselho Consultivo de Estudantes Internacionais',
+    'sw': 'Baraza la Ushauri la Wanafunzi wa Kimataifa',
+}
+
 CATS={'study':('学习有办法','Study a little better'),'food':('吃饭与买菜','Food & groceries'),'home':('安顿日常','Make yourself at home'),'move':('出门与通勤','Getting around'),'weekend':('给自己放个假','A little time off'),'care':('需要帮助时','Find support'),'events':('城市的热闹','Around town')}
 WORDS={
 'home':('首页','Home'),'all':('全部笔记','All notes'),'about':('关于这本小刊','About this journal'),'recent':('最近更新','Fresh pages'),
@@ -188,16 +202,17 @@ class Builder:
     zh=lang=='zh';home=dashboard.home_path(lang)
     handbook=self.get(lang,self.editorial['handbook_note'])
     handbook_label=tr('handbook',lang) if handbook['lang']==lang else 'Handbook (EN)'
+    english_name = '<small lang="en">International Student Advisory Board</small>' if lang != 'en' else ''
     seo='<!-- search metadata -->'
     return f'''<!doctype html><html lang="{lang}"{' dir="rtl"' if lang=='ar' else ''}>
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · ISAB</title>
 <meta name="description" content="{escape(description or tr('guide',lang))}"><meta name="theme-color" content="#f7f3eb">{seo}<link rel="icon" href="/assets/isab.svg"><link rel="stylesheet" href="/theme.css"><script defer src="/journal.js"></script></head>
 <body data-lang="{lang}" data-notes="{escape(labels(lang).get('notes','notes'),quote=True)}" data-past="{escape(labels(lang).get('Past edition','Past edition'),quote=True)}" data-copied="{escape(labels(lang).get('Link copied.','Link copied.'),quote=True)}" data-copy-error="{escape(labels(lang).get('Copy the address from your browser instead.','Copy the address from your browser instead.'),quote=True)}" data-today="{self.today}"><a class="skip" href="#main">{tr('skip',lang)}</a>
-<header class="site-header"><a class="brand" href="{home}" aria-label="ISAB {tr('home',lang)}"><strong>ISAB<span>↗</span></strong><span class="brand-caption">{tr('guide',lang)}<small>THE EVERYDAY JOURNAL</small></span></a>
+<header class="site-header"><a class="brand" href="{home}" aria-label="{BOARD_NAMES[lang]} · {tr('home',lang)}"><strong>ISAB</strong><span class="brand-caption">{BOARD_NAMES[lang]}{english_name}</span></a>
 <nav aria-label="{'主导航' if zh else 'Main navigation'}"><a href="{home}" {'aria-current="page"' if active=='home' else ''}>{tr('home',lang)}</a><a href="{handbook['path']}" {'aria-current="page"' if active=='handbook' else ''}>{handbook_label}</a><a href="/{lang}/notes/" {'aria-current="page"' if active=='notes' else ''}>{tr('all',lang)}</a><a href="/{lang}/about/" {'aria-current="page"' if active=='about' else ''}>{'关于' if zh else 'About'}</a></nav>
 <!-- language menu --></header>
 {body}
-<footer class="site-footer"><div><a class="footer-logo" href="{home}">ISAB ↗</a><p>{'把有用的经验，一届一届传下去。' if zh else 'Useful little things, passed from one group of students to the next.'}</p><small>{'学生独立整理的生活与学习笔记。' if zh else 'Independently edited notes for student life.'}</small></div><div><a href="/{lang}/notes/">{tr('all',lang)}</a><a href="/{lang}/about/#sources">{tr('credits',lang)}</a><a href="/directory/">{'其他语言' if zh else 'More languages'}</a></div><span class="footer-place">IOWA CITY<br>LIFE · LEARNING · LITTLE DISCOVERIES</span></footer></body></html>'''
+<footer class="site-footer"><div><a class="footer-logo" href="{home}">ISAB</a><p>{'把有用的经验，一届一届传下去。' if zh else 'Useful little things, passed from one group of students to the next.'}</p><small>{'学生独立整理的生活与学习笔记。' if zh else 'Independently edited notes for student life.'}</small></div><div><a href="/{lang}/notes/">{tr('all',lang)}</a><a href="/{lang}/about/#sources">{tr('credits',lang)}</a><a href="/directory/">{'其他语言' if zh else 'More languages'}</a></div><span class="footer-place">IOWA CITY<br>LIFE · LEARNING · LITTLE DISCOVERIES</span></footer></body></html>'''
  def card(self,a,lang,style=''):
     i=self.article_order[(a['lang'], a['key'])];theme=['sand','rose','plum'][i%3]
     cover=a.get('cover','');photo=cover and '/journal/' not in '/'+cover
