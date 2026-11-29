@@ -221,6 +221,30 @@ class Builder:
     return f'''<article class="note-card {style}" lang="{a["lang"]}" dir="{"rtl" if a["lang"]=="ar" else "ltr"}"><a class="card-art {theme}" href="{a["path"]}" tabindex="-1" aria-hidden="true">{art}</a><div class="card-copy"><p class="eyebrow">{escape(cat(a["category"],lang))} {fallback} {self.event_badge(a,lang)}</p><h3><a href="{a["path"]}">{escape(a["title"])}</a></h3><p>{escape(a["summary"])}</p><div class="card-meta"><span>{a["minutes"]} {'分钟' if lang=='zh' else 'min read'}</span><time datetime="{a["edited"]}">{a["edited"]}</time><span aria-hidden="true">↗</span></div></div></article>'''
  def home(self,lang):
     dashboard.home(self, lang)
+ def illustrated_sections(self, a):
+    images = {
+        'handbook/student-health': [(2, 'practical/using-healthcare', 'student-health-visit.jpg'),
+                                   (4, 'practical/counseling-support', 'counseling-start.jpg')],
+        'handbook/study-funding': [(3, 'practical/study-spaces', 'study-room-booking.jpg')],
+        'handbook/banking-tax': [(1, 'practical/banking-notes', 'chase-branch.jpg'),
+                                 (1, 'practical/wells-fargo-notes', 'wells-fargo-branch.jpg')],
+    }
+    body = a['html']
+    for section, source, filename in images.get(a['key'], []):
+        note = self.get(a['lang'], source)
+        path = '/assets/journal/' + filename
+        match = re.search(r'!\[([^\]]+)\]\(' + re.escape(path) + r'\)', note['body'])
+        caption = escape(match[1] if match else note['title'])
+        figure = (f'<figure class="handbook-example"><a href="{path}"><img loading="lazy" '
+                  f'src="{path}" alt="{caption}"></a><figcaption>{caption} '
+                  f'<a href="{note["path"]}">{escape(note["title"])}</a></figcaption></figure>')
+        marker = f'<h2 id="section-{section + 1}">'
+        if marker in body:
+            body = body.replace(marker, figure + marker, 1)
+        else:
+            body += figure
+    return body
+
  def article(self,a):
     lang=a['lang'];zh=lang=='zh';key=a['key'];toc=''.join(f'<a href="#{ident}">{escape(label)}</a>' for ident,label,level in a['headings'] if level==2)
     facts=''.join(f'<div><dt>{tr(k,lang)}</dt><dd>{escape(a[k])}</dd></div>' for k in ['login','cost'] if a.get(k))
@@ -245,7 +269,7 @@ class Builder:
     handbook_page = key == self.editorial['handbook_note']
     page_title = dashboard.UI[lang]['handbook_title'] if handbook_page else a['title']
     kicker = escape(page_title) if handbook_page else cat(a['category'],lang)
-    body=f'''<main id="main" class="article-page"><div class="article-breadcrumb"><a href="/{lang}/notes/">{tr('all',lang)}</a><span>/</span><a href="/{lang}/notes/?topic={a['category']}">{cat(a['category'],lang)}</a></div><header class="article-header"><p class="eyebrow">{kicker} {self.event_badge(a,lang)}</p><h1>{escape(a['title'])}</h1><p class="article-deck">{escape(a['summary'])}</p><div class="article-meta"><span>{tr('author',lang)}</span><span>{a['minutes']} {'分钟阅读' if zh else 'min read'}</span><span>{tr('edited',lang)} {a['edited']}</span></div></header><div class="article-layout"><aside class="article-sidebar"><p>{tr('contents',lang)}</p><nav aria-label="{tr('contents',lang)}">{toc}</nav><a class="back-link" href="/{lang}/notes/">← {tr('back',lang)}</a></aside><article class="prose"><section class="quick-take"><p class="eyebrow">{tr('quick',lang)}</p><p class="takeaway">{escape(a['takeaway'])}</p>{'<dl class="resource-facts">'+facts+'</dl>' if facts else ''}{resource}{cover if download else ''}<p class="checked-date">{tr('checked',lang)} <time datetime="{a['checked']}">{a['checked']}</time></p></section>{event}<details class="mobile-toc"><summary>{tr('contents',lang)}</summary><nav>{toc}</nav></details>{'' if download else cover}{a['html']}<div class="article-end"><p>{'这篇笔记依据公开资料整理。需要预约、申请或购买时，请在资源提供方的网站确认当前条件。' if zh else 'Compiled from published sources. Check current terms with the provider before booking, applying or buying.'}</p><p>{tr('checked',lang)} {a['checked']} · {tr('edited',lang)} {a['edited']}</p><div class="article-actions"><button type="button" data-copy-url>{tr('share',lang)}</button><button type="button" data-print>{tr('print',lang)}</button></div><p id="copy-status" role="status"></p></div></article></div><section class="section related"><div class="section-head"><h2>{tr('more',lang)}</h2><a href="/{lang}/notes/">{tr('all',lang)} ↗</a></div><div class="cards-three">{''.join(self.card(r,lang) for r in related)}</div></section></main>'''
+    body=f'''<main id="main" class="article-page"><div class="article-breadcrumb"><a href="/{lang}/notes/">{tr('all',lang)}</a><span>/</span><a href="/{lang}/notes/?topic={a['category']}">{cat(a['category'],lang)}</a></div><header class="article-header"><p class="eyebrow">{kicker} {self.event_badge(a,lang)}</p><h1>{escape(a['title'])}</h1><p class="article-deck">{escape(a['summary'])}</p><div class="article-meta"><span>{tr('author',lang)}</span><span>{a['minutes']} {'分钟阅读' if zh else 'min read'}</span><span>{tr('edited',lang)} {a['edited']}</span></div></header><div class="article-layout"><aside class="article-sidebar"><p>{tr('contents',lang)}</p><nav aria-label="{tr('contents',lang)}">{toc}</nav><a class="back-link" href="/{lang}/notes/">← {tr('back',lang)}</a></aside><article class="prose"><section class="quick-take"><p class="eyebrow">{tr('quick',lang)}</p><p class="takeaway">{escape(a['takeaway'])}</p>{'<dl class="resource-facts">'+facts+'</dl>' if facts else ''}{resource}{cover if download else ''}<p class="checked-date">{tr('checked',lang)} <time datetime="{a['checked']}">{a['checked']}</time></p></section>{event}<details class="mobile-toc"><summary>{tr('contents',lang)}</summary><nav>{toc}</nav></details>{'' if download else cover}{self.illustrated_sections(a)}<div class="article-end"><p>{'这篇笔记依据公开资料整理。需要预约、申请或购买时，请在资源提供方的网站确认当前条件。' if zh else 'Compiled from published sources. Check current terms with the provider before booking, applying or buying.'}</p><p>{tr('checked',lang)} {a['checked']} · {tr('edited',lang)} {a['edited']}</p><div class="article-actions"><button type="button" data-copy-url>{tr('share',lang)}</button><button type="button" data-print>{tr('print',lang)}</button></div><p id="copy-status" role="status"></p></div></article></div><section class="section related"><div class="section-head"><h2>{tr('more',lang)}</h2><a href="/{lang}/notes/">{tr('all',lang)} ↗</a></div><div class="cards-three">{''.join(self.card(r,lang) for r in related)}</div></section></main>'''
     self.write(a['path'],self.shell(page_title,body,lang,'handbook' if handbook_page else 'notes',a['summary']))
  def catalog(self,lang,category='',kind='',path=None):
     zh=lang=='zh';records=[a for a in self.records(lang) if (not category or a['category']==category) and (not kind or a['kind']==kind)]
