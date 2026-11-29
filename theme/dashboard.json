@@ -111,6 +111,13 @@
         "Check the arrival estimate. Flashing waves mean live GPS is available."
       ],
       "download": "Download Transit and see the university guide"
+    },
+    "pantry": {
+      "title": "Free groceries on campus",
+      "intro": "If your food budget is tight, bring your Iowa One Card and a bag to Iowa Memorial Union, room G200. International students can visit once per school week. Depending on stock, you can pick up produce, eggs, pasta and toiletries.",
+      "visit": "Plan your first visit",
+      "hours": "Check opening hours",
+      "map": "IMU floor map"
     }
   },
   "zh": {
@@ -230,6 +237,13 @@
         "看预计到站时间。闪动的波纹表示有实时定位"
       ],
       "download": "下载 Transit 和查看学校图解"
+    },
+    "pantry": {
+      "title": "买菜预算紧？学校可以免费领食材",
+      "intro": "国际学生也可以来。带上 Iowa One Card 和购物袋，到 Iowa Memorial Union（IMU）的 G200。每个教学周可以领一次，蔬果、鸡蛋、意面和洗护用品等按当天库存供应。",
+      "visit": "第一次去怎么领",
+      "hours": "查看本周开放时间",
+      "map": "查看 IMU 楼层图"
     }
   },
   "es": {
@@ -344,6 +358,13 @@
         "Consulta la hora prevista. Las ondas intermitentes indican que hay datos GPS en directo."
       ],
       "download": "Descargar Transit y ver la guía de la universidad"
+    },
+    "pantry": {
+      "title": "Alimentos gratuitos en el campus",
+      "intro": "Si te cuesta cubrir la compra, lleva tu Iowa One Card y una bolsa a la sala G200 del Iowa Memorial Union. Los estudiantes internacionales también pueden acudir una vez por semana lectiva. Según las existencias, encontrarás frutas y verduras, huevos, pasta y productos de higiene.",
+      "visit": "Cómo es la primera visita",
+      "hours": "Consultar el horario",
+      "map": "Plano del IMU"
     }
   },
   "ar": {
@@ -458,6 +479,13 @@
         "تحقّق من وقت الوصول المتوقع. تشير الموجات الوامضة إلى أن موقع الحافلة يُحدَّث مباشرة عبر GPS."
       ],
       "download": "تنزيل Transit والاطلاع على دليل الجامعة"
+    },
+    "pantry": {
+      "title": "مواد غذائية مجانية في الحرم الجامعي",
+      "intro": "إذا كانت ميزانية الطعام محدودة، فأحضر بطاقة Iowa One Card وحقيبة تسوّق إلى الغرفة G200 في مبنى Iowa Memorial Union. يمكن للطلاب الدوليين أيضًا الاستفادة مرة كل أسبوع دراسي. وقد تجد خضارًا وفاكهة وبيضًا ومعكرونة ومستلزمات للنظافة بحسب المتوفر.",
+      "visit": "دليل الزيارة الأولى",
+      "hours": "مواعيد الفتح",
+      "map": "خريطة مبنى IMU"
     }
   },
   "hi": {
@@ -572,6 +600,13 @@
         "बस आने का अनुमानित समय देखें। लहरें झपक रही हों तो समय लाइव GPS से मिल रहा है।"
       ],
       "download": "Transit डाउनलोड करें और विश्वविद्यालय की गाइड देखें"
+    },
+    "pantry": {
+      "title": "कैंपस में मुफ़्त राशन",
+      "intro": "अगर खाने का बजट कम पड़ रहा है, तो अपना Iowa One Card और एक थैला लेकर Iowa Memorial Union के कमरे G200 में जाएँ। अंतरराष्ट्रीय छात्र भी हर शैक्षणिक सप्ताह में एक बार यहाँ आ सकते हैं। उपलब्धता के अनुसार फल, सब्ज़ियाँ, अंडे, पास्ता और निजी स्वच्छता का सामान मिल सकता है।",
+      "visit": "पहली बार जाने से पहले",
+      "hours": "खुलने का समय देखें",
+      "map": "IMU का नक्शा"
     }
   },
   "ko": {
@@ -686,6 +721,13 @@
         "도착 예정 시간을 확인하세요. 물결 표시가 깜박이면 실시간 GPS 정보예요."
       ],
       "download": "Transit 다운로드 및 학교 이용 안내"
+    },
+    "pantry": {
+      "title": "교내에서 무료로 식료품 받기",
+      "intro": "장보기 비용이 부담된다면 Iowa One Card와 장바구니를 챙겨 Iowa Memorial Union G200호로 가세요. 유학생도 수업 주간마다 한 번 이용할 수 있어요. 그날 재고에 따라 과일과 채소, 달걀, 파스타, 세면용품 등을 고를 수 있어요.",
+      "visit": "처음 이용하는 방법",
+      "hours": "운영 시간 확인",
+      "map": "IMU 층별 안내도"
     }
   },
   "vi": {
@@ -800,6 +842,13 @@
         "Xem giờ xe đến dự kiến. Biểu tượng sóng nhấp nháy cho biết xe đang gửi dữ liệu GPS trực tiếp."
       ],
       "download": "Tải Transit và xem hướng dẫn của trường"
+    },
+    "pantry": {
+      "title": "Nhận thực phẩm miễn phí trong trường",
+      "intro": "Nếu chi phí đi chợ khiến bạn phải đắn đo, hãy mang Iowa One Card và túi đựng đồ đến phòng G200 của Iowa Memorial Union. Du học sinh cũng có thể đến mỗi tuần học một lần. Tùy hôm, bạn có thể chọn rau củ, trái cây, trứng, mì ống và đồ dùng vệ sinh cá nhân.",
+      "visit": "Hướng dẫn cho lần đầu đến",
+      "hours": "Xem giờ mở cửa",
+      "map": "Sơ đồ tòa nhà IMU"
     }
   },
   "fr": {
@@ -914,6 +963,13 @@
         "Consultez l’heure estimée. Les ondes qui clignotent indiquent un suivi GPS en direct."
       ],
       "download": "Télécharger Transit et consulter le guide de l’université"
+    },
+    "pantry": {
+      "title": "Des courses gratuites sur le campus",
+      "intro": "Si ton budget alimentaire est serré, apporte ta Iowa One Card et un sac à la salle G200 de l’Iowa Memorial Union. Les étudiants internationaux peuvent aussi venir une fois par semaine de cours. Selon les arrivages, tu y trouveras des fruits et légumes, des œufs, des pâtes et des produits d’hygiène.",
+      "visit": "Préparer sa première visite",
+      "hours": "Consulter les horaires",
+      "map": "Plan de l’IMU"
     }
   },
   "bn": {
@@ -1028,6 +1084,13 @@
         "বাস আসার সম্ভাব্য সময় দেখুন। ঢেউয়ের চিহ্ন জ্বলতে-নিভতে থাকলে সময়টি সরাসরি GPS থেকে আসছে।"
       ],
       "download": "Transit ডাউনলোড ও বিশ্ববিদ্যালয়ের নির্দেশিকা"
+    },
+    "pantry": {
+      "title": "ক্যাম্পাসে বিনা মূল্যে বাজার",
+      "intro": "খাবারের খরচ মেটাতে অসুবিধা হলে Iowa One Card আর একটি ব্যাগ নিয়ে Iowa Memorial Union-এর G200 কক্ষে যান। আন্তর্জাতিক শিক্ষার্থীরাও প্রতি শিক্ষাসপ্তাহে একবার যেতে পারেন। মজুত অনুযায়ী ফল, সবজি, ডিম, পাস্তা আর ব্যক্তিগত পরিচ্ছন্নতার সামগ্রী পাওয়া যায়।",
+      "visit": "প্রথমবার গেলে কী করবেন",
+      "hours": "খোলার সময় দেখুন",
+      "map": "IMU ভবনের মানচিত্র"
     }
   },
   "pt": {
@@ -1142,6 +1205,13 @@
         "Veja a previsão de chegada. Ondas piscando indicam que o GPS está transmitindo ao vivo."
       ],
       "download": "Baixar o Transit e ver o guia da universidade"
+    },
+    "pantry": {
+      "title": "Alimentos gratuitos no campus",
+      "intro": "Se o orçamento para compras está apertado, leve a Iowa One Card e uma sacola à sala G200 do Iowa Memorial Union. Estudantes internacionais também podem ir uma vez por semana letiva. Frutas, verduras, ovos, massas e itens de higiene variam conforme o estoque.",
+      "visit": "Como funciona a primeira visita",
+      "hours": "Conferir os horários",
+      "map": "Mapa do IMU"
     }
   },
   "sw": {
@@ -1256,6 +1326,13 @@
         "Angalia muda unaokadiriwa wa kuwasili. Mawimbi yanayomulika yanaonyesha kuwa taarifa zinatoka moja kwa moja kwenye GPS ya basi."
       ],
       "download": "Pakua Transit na usome mwongozo wa chuo"
+    },
+    "pantry": {
+      "title": "Vyakula vya bure chuoni",
+      "intro": "Ikiwa pesa za kununua chakula hazitoshi, nenda kwenye chumba G200 katika Iowa Memorial Union ukiwa na Iowa One Card na mfuko wa kubebea bidhaa. Wanafunzi wa kimataifa pia wanaweza kwenda mara moja kwa wiki ya masomo. Unaweza kupata matunda, mboga, mayai, pasta na vifaa vya usafi kulingana na vilivyopo.",
+      "visit": "Utaratibu wa ziara ya kwanza",
+      "hours": "Angalia saa za kufungua",
+      "map": "Ramani ya jengo la IMU"
     }
   }
 }

@@ -261,6 +261,16 @@ def explore(builder,lang):
     for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','groceries','shopping','trips','transit'):
             content=listing(illustrated_entry(a) for a in articles(builder,lang,key))
+            if key == 'groceries':
+                pantry = t['pantry']
+                guide = builder.get(lang, 'practical/student-support')
+                content = ('<section class="cinema-group" id="food-pantry">'
+                           f'<h2>{escape(pantry["title"])}</h2><p><bdi>Food Pantry at Iowa</bdi></p>'
+                           f'<p>{escape(pantry["intro"])}</p><p>'
+                           + ' · '.join([link(pantry['visit'], guide['path'] + '#section-3'),
+                                         link(pantry['hours'], 'https://foodpantry.org.uiowa.edu/'),
+                                         link(pantry['map'], 'https://imu.uiowa.edu/directory')])
+                           + '</p></section>' + content)
             if key == 'transit':
                 fare_guide = builder.get(lang, 'ride/coralville-fares')
                 content = f'<p>{link(t["transit_detail"], fare_guide["path"])}</p>' + transit_steps(t["transit_app"]) + content
