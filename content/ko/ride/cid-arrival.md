@@ -3,29 +3,37 @@ lang: ko
 kind: ride
 slug: cid-arrival
 category: move
-title: 시더래피즈 또는 시카고 오헤어 공항에서 아이오와시티까지
-summary: CID 공항 도착 항공편과 ORD 공항 도착 항공편을 비교하고, 수하물 찾는 곳에서 숙소까지 이동 계획을 세우십시오.
-takeaway: CID 공항 도착 시에는 학생 방학 셔틀 운행 일정을 확인하거나 지상 교통편을 예약하십시오. ORD 공항 도착 시에는 티켓에 인쇄된 시카고행 버스 정류장에 도착할 시간을 충분히 확보하십시오.
-edited: 2026-11-28
-checked: 2026-11-28
+title: 시더래피즈·시카고 오헤어 공항에서 아이오와시티까지
+summary: 항공권을 고르기 전에 공항에서 짐을 찾은 뒤 숙소까지 어떻게 갈지 확인해 보세요.
+takeaway: CID로 들어온다면 도착일에 공항에서 학교로 가는 학생 셔틀이 있는지 확인하세요. ORD로 들어온다면 시외버스 표에 적힌 시카고 출발지를 먼저 찾아보세요.
+edited: 2026-11-29
+checked: 2026-11-29
 url: https://international.uiowa.edu/ISSS/new-students/pre-arrival/travel-iowa-city
 site: ISSS 여행 가이드
 tags: 공항, CID, ORD, 시카고, 오헤어, 시더래피즈, USG, GPSG, 휴식 시간 셔틀, 380 익스프레스, 에어포트 익스프레스, E번 게이트, 도착, 안내 책자
 related: practical/housing-before-signing, ride/cedar-rapids-daytrip, ride/first-city-bus
 ---
 
-## 이스턴 아이오와 공항(CID) 착륙
+## 시더래피즈 이스턴 아이오와 공항(CID)에 도착한다면
 
-USG/GPSG 학생 셔틀이 운행하는지 확인하세요. **예약 날짜와 방향**셔틀은 공지된 휴식 시간 동안 운행됩니다. 좌석 확보를 위해서는 예약 마감일, 승차 장소 및 결제 방법을 확인하세요. [학생 셔틀 운행 일정을 확인하세요.](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program).
+USG와 GPSG가 운영하는 학생 셔틀은 방학 전후 정해진 날짜에만 운행합니다. 도착일에 공항에서 캠퍼스로 가는 편을 찾은 다음 예약 마감일, 타는 곳, 결제 방법을 확인하세요.
 
-다른 날짜의 경우, [공항의 지상 교통편을 비교해 보세요.](https://flycid.com/travel/ground-transportation/)에어포트 익스프레스를 선택하는 경우, 예약 확인을 기다리세요. 해당 업체는 CID 공항의 수하물 찾는 곳 E번 게이트를 만남 장소로 지정합니다. 다른 업체는 자체적인 안내를 제공합니다. [공항 익스프레스 픽업 정보 확인](https://www.cidairportshuttle.com/how-it-works).
+[학생 셔틀 일정](https://usg.uiowa.edu/services/eastern-iowa-airport-shuttle-program)
 
-380번 익스프레스는 시더래피즈, 코럴빌, 아이오와 시티를 연결합니다. **CID 터미널에는 정차하지 않습니다.** 다음 여정에 이용할 경우, [정류장 위치](https://www.380express.com/routeandstops/) 및 [시간표](https://www.380express.com/schedule/) 확인하세요.
+셔틀이 없는 날에는 공항 홈페이지에 나온 교통편을 비교해 보세요. Airport Express를 예약했다면 확인 이메일을 받은 뒤 수하물 찾는 곳 E번 출입구(Baggage Claim Door E)에서 기사를 만나세요. 다른 업체를 이용할 때는 그 업체가 안내한 장소에서 기다리세요.
 
-## 시카고 오헤어 공항(ORD) 도착
+[공항 교통편](https://flycid.com/travel/ground-transportation/) · [Airport Express 승차 위치](https://www.cidairportshuttle.com/how-it-works)
 
-도착 후 출발하는 시외버스를 검색하세요. 티켓을 구매하기 전에 두 정류장 주소를 모두 확인하세요. "시카고"라고 표시된 티켓이라도 시내 정류장에서 출발할 수 있습니다. 수하물 수령, 입국 수속, 버스 정류장까지 환승 시간을 고려하세요. 목적지가 아이오와 시티인지, 아니면 인근 코럴빌인지 확인하세요. [시카고-아이오와 시티 버스 옵션 확인](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia).
+380 Express는 시더래피즈, 코럴빌, 아이오와시티를 오가지만 CID 터미널에는 서지 않습니다. 이동 중 다른 구간에서 이용할 계획이라면 정류장과 시간표를 확인하세요.
 
-## 마지막 여정 (숙소까지)
+[380 Express 정류장](https://www.380express.com/routeandstops/) · [380 Express 시간표](https://www.380express.com/schedule/)
 
-정확한 주소, 체크인 안내, 탑승 확인 정보를 오프라인으로 저장하세요. 요금을 지불하기 전에 수하물 및 항공편 지연에 대해 문의하세요. 키 데스크 마감 시간 이후에 도착할 예정이라면 출발 전에 입장 방법을 미리 확인하세요.
+## 시카고 오헤어 공항(ORD)에 도착한다면
+
+비행기에서 내린 뒤 여유 있게 탈 수 있는 시외버스를 고르세요. 출발지가 ‘Chicago’여도 실제 타는 곳은 시내일 수 있습니다. 표를 사기 전에 출발지 주소와 도착지가 아이오와시티인지 코럴빌인지 확인하세요. 입국 심사가 필요한 경우에는 심사 시간도 고려하고, 짐을 찾아 정류장까지 이동할 시간도 넉넉히 잡으세요.
+
+[시카고 출발 시외버스](https://www.greyhound.com/bus-routes/chicago-il-iowa-city-ia)
+
+## 늦은 시간에 숙소에 도착할 때
+
+숙소 주소와 입실 안내, 차량 예약 확인서를 휴대전화에 저장해 두면 인터넷이 없어도 볼 수 있습니다. 결제 전에 수하물 규정과 항공편 지연 시 대처 방법을 물어보세요. 도착 전에 사무실이 문을 닫는다면 열쇠를 어떻게 받을지 미리 정해 두세요.
