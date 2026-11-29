@@ -3,71 +3,55 @@ lang: zh
 kind: practical
 slug: aldi-shopping-notes
 category: food
-title: 第一次去 ALDI，带上这两样东西
-summary: 选本地门店、带 quarter 和购物袋、按几顿饭搭配食材，再熟悉结账和装袋的节奏。
-takeaway: 带购物袋和一枚 quarter，先按几顿饭买。出发前看好回程，买完不用拎着大包临时找车。
-edited: 2026-11-06
+title: 第一次去 ALDI 买菜，要带什么？
+summary: 出门前带上一枚 25 美分硬币和购物袋。硬币用来解锁购物车，买完菜在收银台旁边自己装袋。
+takeaway: 坐公交去的话，先看回程在哪一站上车。第一次先买几顿饭的量，免得下车后拎不动。
+edited: 2026-11-29
 checked: 2026-10-18
 site: ALDI · Iowa City / Coralville
 url: https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs
 tags: grocery, groceries, shopping, ALDI, Aldi, supermarket, budget, 买菜, 超市, 购物, 25美分, 购物车, 装袋, 省钱, 生活
 cover: assets/journal/aldi-shopping.jpg
-cover_alt: 第一次去 ALDI，带上这两样东西
+cover_alt: ALDI 官网的购物车押金和装袋说明，截图于 2026 年 10 月 18 日。
 cover_caption:
 related:
 ---
 
-ALDI 适合买一些日常食材，第一次去主要是熟悉两个小习惯：购物车需要一枚可退的硬币押金，结账后通常要到旁边自己装袋。弄清这些，买菜就会顺手很多。可以把首趟当作接下来几顿饭的小采购，围绕自己会做的菜选东西，也给预算和回程的负重留出余地。
+## 去哪家店，回家更方便？
 
-## 选门店时，把买完菜的回程一起算进去
+Iowa City 门店在 760 Ruppert Road，Coralville 门店在 2750 Heartland Drive。点下面的门店链接可以查营业时间和路线。配送网站可能按邮编自动选店，出发前再核对一下地址。坐公交记得存好回程的站点和班次，给结账、装袋和走到车站留些时间。
 
-本地两家门店分别在 Iowa City 的 760 Ruppert Road，以及 Coralville 的 2750 Heartland Drive。下方各门店入口可以查当天营业时间和导航。配送网站自动选出的门店可能只是跟着 ZIP code 走，出发前仍要核对具体地址。
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
 
-比较时，可以从买完菜往回想：要走到哪个车站，等车多久，到家前还要拎多远。有时去程只差几分钟，满手购物袋时的回程却很不同。坐公交的话，提前存下回程站点和时刻，给结账、装袋和走到站台留出时间。
+## 带一枚 25 美分硬币和购物袋
 
-- [ALDI · Iowa City branch](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Coralville branch](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+把一枚 25 美分硬币（quarter）插进车锁，就能推出购物车。还车时把车推回原处，扣上前面那辆车的链子，硬币就会退出来。可以把它留在购物袋里，下次接着用。忘带袋子也可以在店里买。
 
-## 把一枚 quarter 和购物袋放在一起
+![ALDI 官网的购物车押金和装袋说明，截图于 2026 年 10 月 18 日。](/assets/journal/aldi-shopping.jpg)
 
-取购物车要用一枚美国 25 美分硬币，也就是 quarter。把硬币插入车锁后，就能将车从车列中取出；用完把车送回并重新接好，硬币会退回。它是一笔可退押金，平时留一枚在买菜包里，下次就不用临出门找零钱。
+## 想好这几天吃什么，再列清单
 
-购物袋也带自己的，忘记带可以在店里购买。第一次采购用一个背包加一只结实的袋子，比较容易判断自己是否搬得动；尤其下公交后还要走一段路时，提前想好怎么分装会省力一些。
+比如早餐吃燕麦或面包，晚饭做米饭或意面，再配鸡蛋、豆类或店里有货的豆腐。挑两种蔬菜、一种水果，加上牛奶或自己平时喝的替代品。第一次买不熟悉的食物，可以先看看配料和饮食标签，买小包装试试。做饭用的酱料别漏了，预算还有余地再逛零食和不定期更换的日用品货架。
 
+## 价签上写的是每磅，还是整包？
 
+每磅（per lb）、每盎司（per oz）、每件和整包的价格要分开看。比较两种商品时，先找相同单位的单价。1 磅约合 454 克；按磅卖的东西，单价乘以实际磅数才是总价。冰箱小就买放得下、吃得完的量。看不懂价签可以拍下来，结账前问店员。
 
-![ALDI 公开购物 FAQ，截图于 2026 年 10 月 18 日；介绍购物车押金与自行装袋。](/assets/journal/aldi-shopping.jpg)
+## 人工收银怎么装袋？
 
-## 围绕自己会做的几顿饭，组成第一车食材
+店员扫完码会把东西放进购物车。先付款，再把车推到旁边的装袋台，罐头、纸盒放下面，怕压的蔬果放上面。用自助收银机时，照屏幕提示扫码付款即可。ALDI 官网列出的付款方式包括现金、多数借记卡、Visa、Mastercard、Discover、American Express、Apple Pay 和 Google Pay。看一眼机器上的标识，手边留个备用付款方式。
 
-可以先想接下来几次早餐和晚饭怎么吃。燕麦或面包解决早餐，米或意面作为主食，再配常吃的蛋白质，比如鸡蛋、豆类，或门店有货时的豆腐；蔬果可以从两种蔬菜、一种水果开始，再补牛奶或适合自己的替代品。具体选什么，跟着当天货架和自己的饮食需求调整。
+## 坐公交买菜，买多少合适？
 
-熟悉的小包装更容易掌握用量。尝试新东西时读一下配料和饮食标签，也记得买把食材做成饭所需的调味料。等正餐部分已经在预算里，再逛零食和限时非食品区，就更容易判断哪些是这次真正想带回家的。
-
-## 货架价看懂单位，才能知道这一袋多少钱
-
-标签可能写每磅、每盎司、每个，也可能写整包价。比较前先统一单位，尤其注意 per lb 和 per oz。1 lb 约等于 454 克；按磅标价的商品，要结合实际重量理解总价，不能直接把那个数字当成整袋的价格。
-
-小冰箱里更重要的是放得下、吃得完。大包装即使单位价低，如果最后用不完，整趟买菜未必更划算。遇到看不明白的标签，可以拍下来问店员，趁还没到收银台时把数量确认清楚。
-
-## 人工收银结完账，到旁边再慢慢装袋
-
-人工收银时，店员扫描后会把商品放进购物车。付款完成，再把车推到指定装袋区整理，不需要在收银台旁一边追着扫描速度一边把所有东西装好。重的罐头和盒装物放下方，怕压的蔬果放上面；使用自助收银时，则跟着机器的扫描和付款提示操作。
-
-ALDI 的支付 FAQ 列有现金、多数借记卡、Visa、Mastercard、Discover、American Express，以及 Apple Pay 和 Google Pay。看一下机器上的支付标识，也带一个备用方式。装袋时顺便把重量分配好，下一段走路或坐车会轻松一些。
-
-## 买多少，跟着自己怎么回家来决定
-
-第一次无车采购，可以从一个背包加一只手拎袋的量开始。整箱饮料、大袋米、多瓶清洁剂，留到有合适交通工具的那一趟更方便。冷藏食品可以放进保温袋，装好后直接回家，也就不用在回程中反复担心食物放得太久。
-
-选择配送或自提时，再把它当作一笔线上订单来比较：商品价格、配送或自提费，以及购物袋收费，都可能影响总价。ALDI 的帮助页单独说明这些费用。做预算时看最终付款金额，再决定这次是去店里买，还是让线上服务替自己省下往返时间。
+第一次可以带一个背包和一只结实的手提袋。整箱饮料、大袋米或好几瓶清洁剂，留到有人开车的那趟再买。冷藏食品放进保温袋，买完直接回家。如果考虑配送或到店自提，比较一下网上结账时的总价和到店买的花费：线上商品价格、配送或自提费、购物袋收费都可能有差别。
 
 > ISAB 独立整理 · 资料核对于 2026 年 10 月 18 日。出发或购买前，通过文中来源确认最新时间、费用与适用条件。
 
-## 来源与实用链接
+## 门店地址和购物说明
 
-- [ALDI · Iowa City branch](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
-- [ALDI · Coralville branch](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
-- [ALDI · Cart deposit, bags and checkout FAQ](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
-- [ALDI · Store payment methods](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
-- [ALDI · Online ordering fees](https://help.aldi.us/faqs/article/Online-Ordering-Fees)
+- [ALDI · Iowa City](https://info.aldi.us/stores/l/ia/iowa-city/760-ruppert-road/l135)
+- [ALDI · Coralville](https://info.aldi.us/stores/l/ia/coralville/2750-heartland-dr/l125)
+- [ALDI · 购物车押金、购物袋和结账](https://help.aldi.us/faqs/article/About-ALDI-U-S---FAQs)
+- [ALDI · 门店付款方式](https://www.aldi.us/about-aldi/faqs/method-of-payment-aldi-gift-cards-coupons)
+- [ALDI · 网上下单的费用](https://help.aldi.us/faqs/article/Online-Ordering-Fees)
