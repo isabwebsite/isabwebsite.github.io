@@ -7,6 +7,7 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 UI = json.loads((ROOT / 'theme/dashboard.json').read_text())
 EVENTS = json.loads((ROOT / 'theme/monthly-events.json').read_text())
+FOOTBALL = json.loads((ROOT / 'theme/football.json').read_text())
 CALENDAR_FORMATS = json.loads((ROOT / 'theme/calendar-formats.json').read_text())
 MARKET = 'https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/farmers-market'
 GROUPS = ('dining', 'shopping', 'cinema', 'events', 'careers', 'trips', 'transit')
@@ -71,6 +72,9 @@ def home(builder,lang):
             f'<strong>{escape(t[key])}</strong><span class="direction" aria-hidden="true">→</span>'
             f'<small>{escape(t[key + "_detail"])}</small></a>'
         )
+    gym = builder.get(lang, 'journal/campus-gym')
+    tiles.append(f'<a class="dash-tile" href="{gym["path"]}"><strong>{escape(t["gym"])}</strong>'
+                 '<span class="direction" aria-hidden="true">→</span><small>CRWC · Field House</small></a>')
     body = (f'<main id="main" class="dashboard"><header class="dash-heading"><div class="dash-lead">'
             '<p class="dash-place"><bdi lang="en">University of Iowa · Iowa City</bdi></p>'
             f'<h1>{heading}</h1><p class="dash-intro">{escape(t["intro"])}</p>'
@@ -127,7 +131,8 @@ def event_row(record, lang):
             slots.append('<span class="event-slot">' + ' · '.join(filter(None, [day, times])) + '</span>')
         schedule = ''.join(slots)
         if any(not session.get('times') for session in record['sessions']):
-            schedule += '<small class="event-slot">' + link(t['event_check_time'], record['url']) + '</small>'
+            notice = t[record.get('time_notice', 'event_check_time')]
+            schedule += '<small class="event-slot">' + link(notice, record['url']) + '</small>'
     kind = t['event_kinds'][record['kind']] if record.get('kind') else ''
     admission = t['event_admission'][record['admission']] if record.get('admission') else ''
     detail = ' · '.join(escape(label) for label in (kind, admission) if label)
@@ -194,8 +199,18 @@ def event_directory(lang, topic):
         links.append(f'<a href="{route(lang, key)}"{active}>{escape(t[key])}</a>')
     intro = f'<nav class="event-categories" aria-label="{escape(t["events"], quote=True)}">{"".join(links)}</nav>'
     if topic == 'sports':
-        intro += (f'<p class="event-students">{escape(t["student_sports"])} '
-                  + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p>')
+        intro += ('<nav class="month-nav" aria-label="'+escape(t['sports'])+'">'
+                  + link(t['basketball'], '#basketball') + link(t['football'], '#football') + '</nav>')
+        football = []
+        for year, games in sorted(FOOTBALL.items()):
+            digits = str.maketrans('0123456789', t['digits'])
+            football.append(f'<h3>{year.translate(digits)}</h3>' + listing(event_row(game, lang)[1] for game in games))
+        return (intro + f'<section id="football"><h2>{escape(t["football"])}</h2>' + ''.join(football)
+                + '<p>' + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p></section>'
+                + f'<section id="basketball"><h2>{escape(t["basketball"])}</h2>'
+                + f'<p class="event-students">{escape(t["student_sports"])} '
+                + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p>'
+                + event_calendar(lang, topic) + '</section>')
     return intro + event_calendar(lang, topic)
 
 

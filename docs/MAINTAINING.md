@@ -24,6 +24,8 @@ Add `"broadway"` or `"sports"` alongside `"events"` to list a performance or gam
 
 ## Copy this into your AI tool
 
+The sports page includes an American football season preview in `theme/football.json`, grouped by year. Verify the current schedule on Hawkeye Athletics. When kickoff is announced, add the Iowa local time to the session and remove `time_notice`. The campus gym journal lives in `content/<lang>/journal/campus-gym.md` and is linked from each dashboard.
+
 > Please read README.md, AGENTS.md and docs/MAINTAINING.md first. Help me update the ISAB Everyday Journal. English is the default language. Edit the article source files in content, keep existing article addresses and preserve image credits. Check new facts against the original sources; distinguish the writing date from the date the sources were actually checked. Build the website, run its checks and open a local preview. Explain what changed in plain English and tell me about anything you could not verify. Keep this update on a working branch until I approve publication. Do not ask me to paste passwords, access tokens or recovery codes.
 >
 > What I want to change: …

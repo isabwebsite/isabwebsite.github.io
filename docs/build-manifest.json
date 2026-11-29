@@ -1,8 +1,8 @@
 {
   "date": "2026-11-28",
-  "articles": 737,
-  "unique_articles": 67,
-  "routes": 1082,
+  "articles": 748,
+  "unique_articles": 68,
+  "routes": 1093,
   "languages": [
     "en",
     "zh",
@@ -104,6 +104,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ar/journal/campus-gym.md",
+      "path": "/ar/guides/journal/campus-gym/",
+      "lang": "ar",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/ar/journal/zillow-search.md",
@@ -642,6 +650,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/bn/journal/campus-gym.md",
+      "path": "/bn/guides/journal/campus-gym/",
+      "lang": "bn",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/bn/journal/zillow-search.md",
       "path": "/bn/guides/journal/zillow-search/",
       "lang": "bn",
@@ -1176,6 +1192,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/en/journal/campus-gym.md",
+      "path": "/en/guides/journal/campus-gym/",
+      "lang": "en",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/en/journal/zillow-search.md",
@@ -1714,6 +1738,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/es/journal/campus-gym.md",
+      "path": "/es/guides/journal/campus-gym/",
+      "lang": "es",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/es/journal/zillow-search.md",
       "path": "/es/guides/journal/zillow-search/",
       "lang": "es",
@@ -2248,6 +2280,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/fr/journal/campus-gym.md",
+      "path": "/fr/guides/journal/campus-gym/",
+      "lang": "fr",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/fr/journal/zillow-search.md",
@@ -2786,6 +2826,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/hi/journal/campus-gym.md",
+      "path": "/hi/guides/journal/campus-gym/",
+      "lang": "hi",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/hi/journal/zillow-search.md",
       "path": "/hi/guides/journal/zillow-search/",
       "lang": "hi",
@@ -3320,6 +3368,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/ko/journal/campus-gym.md",
+      "path": "/ko/guides/journal/campus-gym/",
+      "lang": "ko",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/ko/journal/zillow-search.md",
@@ -3858,6 +3914,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/pt/journal/campus-gym.md",
+      "path": "/pt/guides/journal/campus-gym/",
+      "lang": "pt",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/pt/journal/zillow-search.md",
       "path": "/pt/guides/journal/zillow-search/",
       "lang": "pt",
@@ -4392,6 +4456,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/sw/journal/campus-gym.md",
+      "path": "/sw/guides/journal/campus-gym/",
+      "lang": "sw",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/sw/journal/zillow-search.md",
@@ -4930,6 +5002,14 @@
       "edited": "2026-11-06"
     },
     {
+      "file": "content/vi/journal/campus-gym.md",
+      "path": "/vi/guides/journal/campus-gym/",
+      "lang": "vi",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
+    },
+    {
       "file": "content/vi/journal/zillow-search.md",
       "path": "/vi/guides/journal/zillow-search/",
       "lang": "vi",
@@ -5464,6 +5544,14 @@
       "key": "journal/apartments-search",
       "checked": "2026-10-17",
       "edited": "2026-11-06"
+    },
+    {
+      "file": "content/zh/journal/campus-gym.md",
+      "path": "/zh/guides/journal/campus-gym/",
+      "lang": "zh",
+      "key": "journal/campus-gym",
+      "checked": "2026-11-28",
+      "edited": "2026-11-28"
     },
     {
       "file": "content/zh/journal/zillow-search.md",
