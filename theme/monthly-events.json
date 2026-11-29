@@ -1,6 +1,27 @@
 {
   "2026-12": [
     {
+      "title": "Prelude to Christmas",
+      "city": "Amana Colonies",
+      "venue": "Amana Colonies",
+      "kind": "festival",
+      "sections": [
+        "winter"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-04/2026-12-06"
+        },
+        {
+          "date": "2026-12-11/2026-12-13"
+        },
+        {
+          "date": "2026-12-18/2026-12-20"
+        }
+      ],
+      "url": "https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/"
+    },
+    {
       "title": "Shrek the Musical",
       "city": "Coralville",
       "venue": "Coralville Center for the Performing Arts",
@@ -55,6 +76,90 @@
       ]
     },
     {
+      "title": "Iowa Hawkeyes vs. Nebraska",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "times": [
+            "17:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB06"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Indiana",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-07",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B05:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Iowa State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB07"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Iowa State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B06:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
       "title": "Preservation Hall Jazz Band",
       "city": "Iowa City",
       "venue": "Hancher Auditorium",
@@ -69,6 +174,69 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Southern University",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "times": [
+            "12:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB08"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Western Illinois",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "times": [
+            "17:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B07:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Bethune-Cookman",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B08:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
       "title": "Saturday Storytime",
@@ -86,28 +254,154 @@
       ]
     },
     {
-      "title": "Prelude to Christmas",
-      "city": "Amana Colonies",
-      "venue": "Amana Colonies",
-      "kind": "festival",
+      "title": "Iowa Hawkeyes vs. Northern Illinois",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
       "sections": [
-        "winter"
+        "events",
+        "sports"
       ],
       "sessions": [
         {
-          "date": "2026-12-04/2026-12-06"
-        },
-        {
-          "date": "2026-12-11/2026-12-13"
-        },
-        {
-          "date": "2026-12-18/2026-12-20"
+          "date": "2026-12-20",
+          "times": [
+            "19:30"
+          ]
         }
       ],
-      "url": "https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/"
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB09"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. South Dakota",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B09:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     }
   ],
   "2027-01": [
+    {
+      "title": "Iowa Hawkeyes vs. Ohio State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "11:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B10:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Rutgers",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB10"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Wisconsin",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B11:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Maryland",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "times": [
+            "17:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B12:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Northwestern",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB11"
+    },
     {
       "title": "Steely Dane",
       "city": "Coralville",
@@ -125,10 +419,52 @@
       ]
     },
     {
+      "title": "Iowa Hawkeyes vs. Indiana",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-17",
+          "times": [
+            "17:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB12"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Penn State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "times": [
+            "15:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B13:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
       "title": "A Beautiful Noise",
       "city": "Iowa City",
       "venue": "Hancher Auditorium",
-      "kind": "musical",
+      "kind": "broadway",
       "url": "https://performingarts.uiowa.edu/event/37575/0",
       "admission": "ticket",
       "sessions": [
@@ -151,7 +487,34 @@
             "14:00"
           ]
         }
-      ]
+      ],
+      "sections": [
+        "events",
+        "broadway"
+      ],
+      "student_balcony_usd": 45,
+      "tickets": "https://hancher.uiowa.edu/2627-a-beautiful-noise"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Nebraska",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "times": [
+            "16:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B14:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
       "title": "Fire & Ice",
@@ -172,6 +535,27 @@
         "events",
         "winter"
       ]
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Wisconsin",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-31",
+          "times": [
+            "14:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB13"
     }
   ],
   "2027-02": [
@@ -195,10 +579,73 @@
       ]
     },
     {
+      "title": "Iowa Hawkeyes vs. Oregon",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-10",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B15:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. USC",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-11",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB14"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. UCLA",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "times": [
+            "13:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB15"
+    },
+    {
       "title": "SIX",
       "city": "Iowa City",
       "venue": "Hancher Auditorium",
-      "kind": "musical",
+      "kind": "broadway",
       "url": "https://performingarts.uiowa.edu/event/37578/0",
       "admission": "ticket",
       "sessions": [
@@ -215,7 +662,34 @@
             "19:30"
           ]
         }
-      ]
+      ],
+      "sections": [
+        "events",
+        "broadway"
+      ],
+      "student_balcony_usd": 45,
+      "tickets": "https://hancher.uiowa.edu/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=2627-six"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Michigan State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-16",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B16:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
       "title": "The Zaniac Comedy Show",
@@ -238,6 +712,69 @@
         "time": "12:00",
         "url": "https://northlibertyiowa.gov/annual-event/city-slate/"
       }
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Purdue",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "times": [
+            "13:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB16"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Maryland",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-25",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/wbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB17"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Minnesota",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_basketball",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "times": [
+            "13:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
+      "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B17:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     }
   ]
 }

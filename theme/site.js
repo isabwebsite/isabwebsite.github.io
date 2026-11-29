@@ -29,7 +29,7 @@
         if (target.pathname.endsWith('/notes/') && current.searchParams.has('topic')) {
           target.searchParams.set('topic', current.searchParams.get('topic'));
         }
-        if (/\/explore\/(events|winter)\/$/.test(target.pathname) && /^#m\d{4}-\d{2}$/.test(current.hash)) {
+        if (/\/explore\/(events|broadway|sports|winter)\/$/.test(target.pathname) && /^#m\d{4}-\d{2}$/.test(current.hash)) {
           target.hash = current.hash;
         } else {
           target.hash = '';
