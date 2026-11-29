@@ -41,7 +41,7 @@
     "topics_heading": "Explore student life",
     "breaks_heading": "Plan a break",
     "dining_detail": "Restaurants and cafés",
-    "shopping_detail": "Grocery stores and shopping guides",
+    "shopping_detail": "How to shop at ALDI and Costco",
     "cinema_detail": "Theaters, showtimes and student prices",
     "events_detail": "Broadway tours, home games and events across the three cities",
     "careers_detail": "From Handshake to Grad Success",
@@ -100,7 +100,9 @@
     "football": "American football",
     "basketball": "Basketball",
     "kickoff_pending": "Kickoff time has not been announced.",
-    "sycamore_program": "Look here for international films and anniversary screenings of classics. New releases usually open Friday, sometimes with a Thursday preview. For weekend plans, check by Wednesday evening. Marcus usually posts the upcoming Friday and weekend schedule between Tuesday afternoon and Wednesday evening. Regular screenings often have ads and trailers before the film. For special events, be seated by the time on your ticket."
+    "sycamore_program": "Look here for international films and anniversary screenings of classics. New releases usually open Friday, sometimes with a Thursday preview. For weekend plans, check by Wednesday evening. Marcus usually posts the upcoming Friday and weekend schedule between Tuesday afternoon and Wednesday evening. Regular screenings often have ads and trailers before the film. For special events, be seated by the time on your ticket.",
+    "groceries": "Groceries and markets",
+    "groceries_detail": "Supermarkets, specialty groceries and the farmers market"
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -144,7 +146,7 @@
     "topics_heading": "按主题找生活指南",
     "breaks_heading": "假期去哪儿",
     "dining_detail": "附近的餐厅与咖啡馆",
-    "shopping_detail": "买菜地点和购物教程",
+    "shopping_detail": "ALDI 买菜流程、Costco 会员与大包装采购",
     "cinema_detail": "影院、放映类型和学生票价",
     "events_detail": "百老汇巡演、主场球赛和三城活动",
     "careers_detail": "从 Handshake 到 Grad Success",
@@ -208,7 +210,9 @@
     "football": "美式橄榄球",
     "basketball": "篮球",
     "kickoff_pending": "开球时间尚未公布。",
-    "sycamore_program": "想看国际电影或经典影片的周年重映，可以留意这家影院的排片。新片通常周五上映，有些周四晚提前放映。想约周末看电影，周三晚查最合适：Marcus 一般在周二下午至周三晚公布从周五开始的周末场次。普通场次正片前常有广告和预告片，特别放映请按票面时间入座。"
+    "sycamore_program": "想看国际电影或经典影片的周年重映，可以留意这家影院的排片。新片通常周五上映，有些周四晚提前放映。想约周末看电影，周三晚查最合适：Marcus 一般在周二下午至周三晚公布从周五开始的周末场次。普通场次正片前常有广告和预告片，特别放映请按票面时间入座。",
+    "groceries": "超市与买菜",
+    "groceries_detail": "日常超市、国际食品店和农夫市集"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -252,7 +256,7 @@
     "topics_heading": "Explora la vida estudiantil",
     "breaks_heading": "Ideas para las vacaciones",
     "dining_detail": "Restaurantes y cafeterías",
-    "shopping_detail": "Supermercados y guías de compra",
+    "shopping_detail": "Cómo comprar en ALDI y Costco",
     "cinema_detail": "Salas, películas y tarifas para estudiantes",
     "events_detail": "Giras de Broadway, partidos en casa y actividades en las tres ciudades",
     "careers_detail": "De Handshake a Grad Success",
@@ -311,7 +315,9 @@
     "football": "Fútbol americano",
     "basketball": "Baloncesto",
     "kickoff_pending": "Aún no se ha anunciado la hora de inicio.",
-    "sycamore_program": "Consulta la cartelera para encontrar cine internacional y reposiciones de clásicos por su aniversario. Los estrenos suelen llegar el viernes, a veces con una función el jueves. Marcus suele publicar los horarios del viernes y del fin de semana entre el martes por la tarde y el miércoles por la noche. En las funciones habituales suele haber anuncios y tráileres antes de la película. Para eventos especiales, ocupa tu asiento a la hora indicada."
+    "sycamore_program": "Consulta la cartelera para encontrar cine internacional y reposiciones de clásicos por su aniversario. Los estrenos suelen llegar el viernes, a veces con una función el jueves. Marcus suele publicar los horarios del viernes y del fin de semana entre el martes por la tarde y el miércoles por la noche. En las funciones habituales suele haber anuncios y tráileres antes de la película. Para eventos especiales, ocupa tu asiento a la hora indicada.",
+    "groceries": "Supermercados y mercados",
+    "groceries_detail": "Tiendas de barrio, alimentos internacionales y mercado agrícola"
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -355,7 +361,7 @@
     "topics_heading": "استكشف الحياة الطلابية",
     "breaks_heading": "خطط للعطلة",
     "dining_detail": "مطاعم ومقاهٍ قريبة",
-    "shopping_detail": "متاجر البقالة وأدلة التسوق",
+    "shopping_detail": "دليل التسوق في ALDI وCostco",
     "cinema_detail": "دور السينما والأفلام وتذاكر الطلاب",
     "events_detail": "عروض برودواي ومباريات على أرض الفريق وفعاليات في المدن الثلاث",
     "careers_detail": "من Handshake إلى Grad Success",
@@ -414,7 +420,9 @@
     "football": "كرة القدم الأمريكية",
     "basketball": "كرة السلة",
     "kickoff_pending": "لم يُعلن موعد انطلاق المباراة بعد.",
-    "sycamore_program": "تابع برنامج السينما للأفلام العالمية وإعادة عرض الأفلام الكلاسيكية في ذكرى صدورها. تبدأ الأفلام الجديدة عادةً يوم الجمعة وأحيانًا تُعرض مبكرًا يوم الخميس. تنشر Marcus عادةً مواعيد الجمعة وعطلة نهاية الأسبوع بين ظهر الثلاثاء ومساء الأربعاء. كثيرًا ما تسبق الفيلم إعلانات ومقاطع ترويجية في العروض العادية. في العروض الخاصة احرص على الجلوس في الموعد المدوّن على التذكرة."
+    "sycamore_program": "تابع برنامج السينما للأفلام العالمية وإعادة عرض الأفلام الكلاسيكية في ذكرى صدورها. تبدأ الأفلام الجديدة عادةً يوم الجمعة وأحيانًا تُعرض مبكرًا يوم الخميس. تنشر Marcus عادةً مواعيد الجمعة وعطلة نهاية الأسبوع بين ظهر الثلاثاء ومساء الأربعاء. كثيرًا ما تسبق الفيلم إعلانات ومقاطع ترويجية في العروض العادية. في العروض الخاصة احرص على الجلوس في الموعد المدوّن على التذكرة.",
+    "groceries": "البقالة والأسواق",
+    "groceries_detail": "متاجر المواد الغذائية والبقالات العالمية وسوق المزارعين"
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -458,7 +466,7 @@
     "topics_heading": "छात्र जीवन के बारे में जानें",
     "breaks_heading": "छुट्टियों की योजना",
     "dining_detail": "आस-पास के रेस्तराँ और कैफ़े",
-    "shopping_detail": "किराने की दुकानें और खरीदारी के सुझाव",
+    "shopping_detail": "ALDI और Costco में खरीदारी कैसे करें",
     "cinema_detail": "सिनेमाघर, फ़िल्में और छात्र टिकट",
     "events_detail": "ब्रॉडवे शो, घरेलू मैच और तीनों शहरों के कार्यक्रम",
     "careers_detail": "Handshake से Grad Success तक",
@@ -517,7 +525,9 @@
     "football": "अमेरिकी फ़ुटबॉल",
     "basketball": "बास्केटबॉल",
     "kickoff_pending": "मैच शुरू होने का समय अभी घोषित नहीं हुआ है।",
-    "sycamore_program": "यहाँ अंतरराष्ट्रीय फ़िल्मों और क्लासिक फ़िल्मों की वर्षगाँठ पर होने वाले विशेष शो की सूची देखें। नई फ़िल्में आम तौर पर शुक्रवार को आती हैं और कभी-कभी गुरुवार को भी शुरुआती शो होता है। Marcus शुक्रवार और सप्ताहांत के शो का समय प्रायः मंगलवार दोपहर से बुधवार शाम के बीच जारी करता है। सामान्य शो में फ़िल्म से पहले विज्ञापन और ट्रेलर अक्सर चलते हैं। विशेष शो के लिए टिकट पर दिए समय तक अपनी सीट पर बैठ जाएँ।"
+    "sycamore_program": "यहाँ अंतरराष्ट्रीय फ़िल्मों और क्लासिक फ़िल्मों की वर्षगाँठ पर होने वाले विशेष शो की सूची देखें। नई फ़िल्में आम तौर पर शुक्रवार को आती हैं और कभी-कभी गुरुवार को भी शुरुआती शो होता है। Marcus शुक्रवार और सप्ताहांत के शो का समय प्रायः मंगलवार दोपहर से बुधवार शाम के बीच जारी करता है। सामान्य शो में फ़िल्म से पहले विज्ञापन और ट्रेलर अक्सर चलते हैं। विशेष शो के लिए टिकट पर दिए समय तक अपनी सीट पर बैठ जाएँ।",
+    "groceries": "किराना और बाज़ार",
+    "groceries_detail": "सुपरमार्केट, अंतरराष्ट्रीय किराना दुकानें और किसान बाज़ार"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -561,7 +571,7 @@
     "topics_heading": "주제별 학생 생활 안내",
     "breaks_heading": "방학 나들이",
     "dining_detail": "주변 식당과 카페",
-    "shopping_detail": "식료품점과 장보기 안내",
+    "shopping_detail": "ALDI와 Costco 이용 방법",
     "cinema_detail": "영화관, 상영작과 학생 요금",
     "events_detail": "브로드웨이 투어 공연, 홈경기, 세 도시의 행사",
     "careers_detail": "Handshake부터 Grad Success까지",
@@ -620,7 +630,9 @@
     "football": "미식축구",
     "basketball": "농구",
     "kickoff_pending": "킥오프 시간은 아직 발표되지 않았습니다.",
-    "sycamore_program": "해외 영화와 고전 영화의 기념 재개봉작을 찾아보세요. 신작은 보통 금요일에 개봉하며 목요일에 먼저 상영하기도 합니다. Marcus는 금요일부터 주말까지의 시간표를 대개 화요일 오후부터 수요일 저녁 사이에 공개합니다. 일반 상영은 본편 전에 광고와 예고편이 나오는 경우가 많습니다. 특별 상영은 표에 적힌 시간에 맞춰 착석하세요."
+    "sycamore_program": "해외 영화와 고전 영화의 기념 재개봉작을 찾아보세요. 신작은 보통 금요일에 개봉하며 목요일에 먼저 상영하기도 합니다. Marcus는 금요일부터 주말까지의 시간표를 대개 화요일 오후부터 수요일 저녁 사이에 공개합니다. 일반 상영은 본편 전에 광고와 예고편이 나오는 경우가 많습니다. 특별 상영은 표에 적힌 시간에 맞춰 착석하세요.",
+    "groceries": "마트와 식료품점",
+    "groceries_detail": "슈퍼마켓, 세계 식료품점, 파머스 마켓"
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -664,7 +676,7 @@
     "topics_heading": "Khám phá đời sống sinh viên",
     "breaks_heading": "Lên kế hoạch nghỉ lễ",
     "dining_detail": "Nhà hàng và quán cà phê",
-    "shopping_detail": "Cửa hàng thực phẩm và hướng dẫn mua sắm",
+    "shopping_detail": "Hướng dẫn mua sắm ở ALDI và Costco",
     "cinema_detail": "Rạp phim, suất chiếu và giá vé sinh viên",
     "events_detail": "Nhạc kịch Broadway lưu diễn, các trận sân nhà và sự kiện ở cả ba thành phố",
     "careers_detail": "Từ Handshake đến Grad Success",
@@ -723,7 +735,9 @@
     "football": "Bóng bầu dục Mỹ",
     "basketball": "Bóng rổ",
     "kickoff_pending": "Giờ bắt đầu trận đấu chưa được công bố.",
-    "sycamore_program": "Xem lịch để tìm phim quốc tế và các tác phẩm kinh điển được chiếu lại nhân dịp kỷ niệm. Phim mới thường ra mắt thứ Sáu, đôi khi có suất sớm thứ Năm. Marcus thường đăng lịch từ thứ Sáu đến hết cuối tuần vào khoảng chiều thứ Ba đến tối thứ Tư. Suất thường hay có quảng cáo và trailer trước phim. Với suất đặc biệt, hãy ngồi vào chỗ đúng giờ trên vé."
+    "sycamore_program": "Xem lịch để tìm phim quốc tế và các tác phẩm kinh điển được chiếu lại nhân dịp kỷ niệm. Phim mới thường ra mắt thứ Sáu, đôi khi có suất sớm thứ Năm. Marcus thường đăng lịch từ thứ Sáu đến hết cuối tuần vào khoảng chiều thứ Ba đến tối thứ Tư. Suất thường hay có quảng cáo và trailer trước phim. Với suất đặc biệt, hãy ngồi vào chỗ đúng giờ trên vé.",
+    "groceries": "Chợ và siêu thị",
+    "groceries_detail": "Siêu thị, cửa hàng thực phẩm quốc tế và chợ nông sản"
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -767,7 +781,7 @@
     "topics_heading": "Explorer la vie étudiante",
     "breaks_heading": "Préparer les vacances",
     "dining_detail": "Restaurants et cafés",
-    "shopping_detail": "Magasins et conseils pour les courses",
+    "shopping_detail": "Faire ses courses chez ALDI et Costco",
     "cinema_detail": "Cinémas, séances et tarifs étudiants",
     "events_detail": "Tournées de Broadway, matchs à domicile et sorties dans les trois villes",
     "careers_detail": "De Handshake à Grad Success",
@@ -826,7 +840,9 @@
     "football": "Football américain",
     "basketball": "Basket-ball",
     "kickoff_pending": "L’heure du coup d’envoi n’a pas encore été annoncée.",
-    "sycamore_program": "Consultez la programmation pour les films internationaux et les reprises de classiques à l’occasion d’un anniversaire. Les nouveautés sortent généralement le vendredi, parfois en avant-première le jeudi. Marcus affiche habituellement les séances du vendredi et du week-end entre le mardi après-midi et le mercredi soir. Les séances ordinaires commencent souvent par des publicités et des bandes-annonces. Pour une séance spéciale, installez-vous à l’heure du billet."
+    "sycamore_program": "Consultez la programmation pour les films internationaux et les reprises de classiques à l’occasion d’un anniversaire. Les nouveautés sortent généralement le vendredi, parfois en avant-première le jeudi. Marcus affiche habituellement les séances du vendredi et du week-end entre le mardi après-midi et le mercredi soir. Les séances ordinaires commencent souvent par des publicités et des bandes-annonces. Pour une séance spéciale, installez-vous à l’heure du billet.",
+    "groceries": "Courses et marchés",
+    "groceries_detail": "Supermarchés, épiceries du monde et marché de producteurs"
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -870,7 +886,7 @@
     "topics_heading": "বিষয় অনুযায়ী দেখুন",
     "breaks_heading": "ছুটির পরিকল্পনা",
     "dining_detail": "কাছাকাছি রেস্তোরাঁ ও ক্যাফে",
-    "shopping_detail": "মুদির দোকান ও কেনাকাটার পরামর্শ",
+    "shopping_detail": "ALDI ও Costco-তে কেনাকাটার নিয়ম",
     "cinema_detail": "সিনেমা হল, শো ও শিক্ষার্থী টিকিট",
     "events_detail": "ব্রডওয়ের শো, নিজেদের মাঠের খেলা ও তিন শহরের অনুষ্ঠান",
     "careers_detail": "Handshake থেকে Grad Success",
@@ -929,7 +945,9 @@
     "football": "আমেরিকান ফুটবল",
     "basketball": "বাস্কেটবল",
     "kickoff_pending": "খেলা শুরুর সময় এখনো ঘোষণা করা হয়নি।",
-    "sycamore_program": "আন্তর্জাতিক ছবি আর মুক্তির বার্ষিকীতে পুরোনো জনপ্রিয় ছবির পুনঃপ্রদর্শনী খুঁজতে এখানকার সূচি দেখুন। নতুন ছবি সাধারণত শুক্রবার মুক্তি পায়, কখনও বৃহস্পতিবার আগাম শো থাকে। Marcus সাধারণত মঙ্গলবার বিকেল থেকে বুধবার সন্ধ্যার মধ্যে শুক্রবার ও সপ্তাহান্তের সূচি প্রকাশ করে। সাধারণ শোতে মূল ছবির আগে প্রায়ই বিজ্ঞাপন ও ট্রেলার থাকে। বিশেষ প্রদর্শনীতে টিকিটে লেখা সময়ের মধ্যে আসনে বসুন।"
+    "sycamore_program": "আন্তর্জাতিক ছবি আর মুক্তির বার্ষিকীতে পুরোনো জনপ্রিয় ছবির পুনঃপ্রদর্শনী খুঁজতে এখানকার সূচি দেখুন। নতুন ছবি সাধারণত শুক্রবার মুক্তি পায়, কখনও বৃহস্পতিবার আগাম শো থাকে। Marcus সাধারণত মঙ্গলবার বিকেল থেকে বুধবার সন্ধ্যার মধ্যে শুক্রবার ও সপ্তাহান্তের সূচি প্রকাশ করে। সাধারণ শোতে মূল ছবির আগে প্রায়ই বিজ্ঞাপন ও ট্রেলার থাকে। বিশেষ প্রদর্শনীতে টিকিটে লেখা সময়ের মধ্যে আসনে বসুন।",
+    "groceries": "মুদির দোকান ও বাজার",
+    "groceries_detail": "সুপারমার্কেট, আন্তর্জাতিক খাবারের দোকান ও কৃষকের বাজার"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -973,7 +991,7 @@
     "topics_heading": "Explore a vida estudantil",
     "breaks_heading": "Planeje as férias",
     "dining_detail": "Restaurantes e cafés",
-    "shopping_detail": "Mercados e guias de compras",
+    "shopping_detail": "Como fazer compras no ALDI e no Costco",
     "cinema_detail": "Cinemas, sessões e ingressos para estudantes",
     "events_detail": "Turnês da Broadway, jogos em casa e eventos nas três cidades",
     "careers_detail": "Do Handshake ao Grad Success",
@@ -1032,7 +1050,9 @@
     "football": "Futebol americano",
     "basketball": "Basquete",
     "kickoff_pending": "O horário de início ainda não foi anunciado.",
-    "sycamore_program": "Confira os filmes internacionais e as reprises de clássicos em datas comemorativas. As estreias costumam chegar na sexta, às vezes com pré-estreia na quinta. A Marcus costuma divulgar as sessões de sexta e do fim de semana entre a tarde de terça e a noite de quarta. Sessões regulares costumam ter anúncios e trailers antes do filme. Em eventos especiais, ocupe seu lugar no horário do ingresso."
+    "sycamore_program": "Confira os filmes internacionais e as reprises de clássicos em datas comemorativas. As estreias costumam chegar na sexta, às vezes com pré-estreia na quinta. A Marcus costuma divulgar as sessões de sexta e do fim de semana entre a tarde de terça e a noite de quarta. Sessões regulares costumam ter anúncios e trailers antes do filme. Em eventos especiais, ocupe seu lugar no horário do ingresso.",
+    "groceries": "Supermercados e feiras",
+    "groceries_detail": "Supermercados, mercearias internacionais e feira de produtores"
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -1076,7 +1096,7 @@
     "topics_heading": "Chunguza maisha ya mwanafunzi",
     "breaks_heading": "Panga likizo yako",
     "dining_detail": "Migahawa na mikahawa",
-    "shopping_detail": "Maduka ya vyakula na mwongozo wa ununuzi",
+    "shopping_detail": "Jinsi ya kununua bidhaa katika ALDI na Costco",
     "cinema_detail": "Majumba ya sinema, filamu na bei za wanafunzi",
     "events_detail": "Maonyesho ya Broadway, mechi za nyumbani na matukio katika miji yote mitatu",
     "careers_detail": "Kuanzia Handshake hadi Grad Success",
@@ -1135,6 +1155,8 @@
     "football": "Mpira wa miguu wa Marekani",
     "basketball": "Mpira wa kikapu",
     "kickoff_pending": "Muda wa kuanza kwa mechi bado haujatangazwa.",
-    "sycamore_program": "Angalia ratiba kwa filamu za kimataifa na maonyesho ya kuadhimisha miaka tangu filamu maarufu za zamani zilipotolewa. Filamu mpya kwa kawaida huanza Ijumaa, wakati mwingine kwa onyesho la mapema Alhamisi. Marcus kwa kawaida hutangaza ratiba ya Ijumaa na wikendi kati ya Jumanne alasiri na Jumatano jioni. Mara nyingi matangazo na vionjo huonyeshwa kabla ya filamu katika maonyesho ya kawaida. Kwa maonyesho maalumu, keti kufikia saa iliyo kwenye tiketi."
+    "sycamore_program": "Angalia ratiba kwa filamu za kimataifa na maonyesho ya kuadhimisha miaka tangu filamu maarufu za zamani zilipotolewa. Filamu mpya kwa kawaida huanza Ijumaa, wakati mwingine kwa onyesho la mapema Alhamisi. Marcus kwa kawaida hutangaza ratiba ya Ijumaa na wikendi kati ya Jumanne alasiri na Jumatano jioni. Mara nyingi matangazo na vionjo huonyeshwa kabla ya filamu katika maonyesho ya kawaida. Kwa maonyesho maalumu, keti kufikia saa iliyo kwenye tiketi.",
+    "groceries": "Maduka ya vyakula na masoko",
+    "groceries_detail": "Maduka makubwa, vyakula vya kimataifa na soko la wakulima"
   }
 }
