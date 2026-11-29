@@ -13,6 +13,11 @@ tags: Primeira semana, handbook
 related: handbook/fall-2026
 ---
 
+## Duas providências no dia da chegada
+
+1. **MMR** — Confira a carteira de vacinação. Se faltar comprovante de uma dose exigida da tríplice viral (MMR), ligue para Student Health no 319-335-8394 para saber o que enviar e agendar a vacinação, se necessário. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
+2. **HawkID / Iowa One Card** — Teste seu HawkID entrando no MyUI. Em caso de dificuldade, fale com o ITS. Para retirar a Iowa One Card física, confira as instruções no MyUI e leve ao posto um documento oficial com foto, válido e aceito. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
+
 - [Transporte, habilitação e compra de carro](/pt/guides/handbook/driving/)
 - [Telefone, Wi-Fi e aplicativo da universidade](/pt/guides/handbook/phone-internet/)
 - [Saúde, vacinas e seguro](/pt/guides/handbook/student-health/)

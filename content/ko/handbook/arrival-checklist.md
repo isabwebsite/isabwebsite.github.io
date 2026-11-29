@@ -13,6 +13,11 @@ tags: 도착 후 첫 주 체크리스트, handbook
 related: handbook/fall-2026
 ---
 
+## 도착한 날 먼저 할 두 가지
+
+1. **MMR** — 예방접종 기록을 확인하세요. 필수 MMR 접종 증빙이 빠졌다면 Student Health(319-335-8394)에 직접 전화해 제출할 서류를 확인하고 필요한 경우 접종을 예약하세요. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
+2. **HawkID / Iowa One Card** — HawkID로 MyUI에 로그인해 보세요. 문제가 있으면 ITS에 문의하세요. 실물 학생증 Iowa One Card는 MyUI에서 수령 안내를 확인한 뒤 발급처에 학교가 인정하는 유효한 정부 발행 사진 신분증을 가져가세요. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
+
 - [교통·운전면허·자동차 구입](/ko/guides/handbook/driving/)
 - [휴대전화·와이파이·학교 앱](/ko/guides/handbook/phone-internet/)
 - [진료·예방접종·건강보험](/ko/guides/handbook/student-health/)
