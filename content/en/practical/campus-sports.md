@@ -6,7 +6,7 @@ category: weekend
 title: Find a way to move that fits your week
 summary: Find the right building, check your membership, pack for a swim or class, and understand the separate sign-up for intramural sports.
 takeaway: Find the right building, check your membership, pack for a swim or class, and understand the separate sign-up for intramural sports.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Campus recreation notes
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ If a machine, booking page or eligibility message is unclear, use the relevant p
 
 ## Sources & useful links
 
-- [CRWC · Facilities and hours / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Field House · Courts and location / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Recreation · Memberships / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Recreation · Official app / 官方 App](https://recserv.uiowa.edu/RecServApp)
-- [Aquatics · Pool schedules / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Group Fitness · Participation / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Intramural Sports · Registration and fees / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Sport Clubs · Active directory / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Facilities and hours](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Field House · Courts and location](https://recserv.uiowa.edu/field-house)
+- [Recreation · Memberships](https://recserv.uiowa.edu/memberships)
+- [Recreation · Official app](https://recserv.uiowa.edu/RecServApp)
+- [Aquatics · Pool schedules](https://recserv.uiowa.edu/aquatics)
+- [Group Fitness · Participation](https://recserv.uiowa.edu/groupfit)
+- [Intramural Sports · Registration and fees](https://recserv.uiowa.edu/intramural-sports)
+- [Sport Clubs · Active directory](https://recserv.uiowa.edu/sport-clubs)
