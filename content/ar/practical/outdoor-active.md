@@ -6,7 +6,7 @@ category: weekend
 title: ثلاث حدائق لتغيير الأجواء
 summary: حديقة المدينة للمشي المرن، حديقة تيري ترو بلود للتجول حول البحيرة، حديقة هيكوري هيل لمسارات الغابات، بالإضافة إلى تفاصيل عملية عن رحلات العودة والتأجير.
 takeaway: حديقة المدينة للمشي المرن، حديقة تيري ترو بلود للتجول حول البحيرة، حديقة هيكوري هيل لمسارات الغابات، بالإضافة إلى تفاصيل عملية عن رحلات العودة والتأجير.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ملاحظات ISAB · مدينة آيوا حول الأنشطة الخارجية
 url: https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails
@@ -31,7 +31,7 @@ related:
 
 تقع منطقة تيري ترو بلود الترفيهية في 579 شارع ماكوليستر. يصف مخطط المنطقة الجنوبية للمدينة مسارًا دائريًا للدراجات والمشاة بطول ميلين حول بحيرة ساند، أي حوالي 3.2 كيلومتر. استخدم خريطة الحديقة والمسارات المفتوحة لاتباع مسار البحيرة، والعودة إلى المدخل نفسه؛ ستكون الرحلة أطول إذا مشيت أو ركبت الدراجة هناك أيضًا. يمكنك العودة مبكرًا بدلًا من إكمال المسار.
 
-تشير صفحة الحدائق والمسارات الحالية في المدينة إلى أن السباحة غير مسموحة هنا بسبب انخفاض منسوب المياه ومشاكل جودتها. تعامل مع هذا على أنه قيد سارٍ، حتى لو ذكر دليل قديم وجود شاطئ. المشي بجانب البحيرة ودخول الماء نشاطان منفصلان؛ ولا يُلغي إعلان تأجير أو فعالية قديمة أي قيد معلن. يُذكر في صفحة الحدائق والمسارات الحالية للمدينة أن السباحة غير مسموحة هنا بسبب انخفاض منسوب المياه ومشاكل جودتها.
+تشير صفحة الحدائق والمسارات الحالية في المدينة إلى أن السباحة غير مسموحة هنا بسبب انخفاض منسوب المياه ومشاكل جودتها. تعامل مع هذا على أنه قيد سارٍ، حتى لو ذكر دليل قديم وجود شاطئ. المشي بجانب البحيرة ودخول الماء نشاطان منفصلان؛ ولا يُلغي إعلان تأجير أو فعالية قديمة أي قيد معلن.
 
 - [إشعارات حدائق المدينة الحالية، بما في ذلك إشعار منع السباحة](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
 - [الخطة الرسمية للمنطقة الجنوبية · وصف مسار البحيرة](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
@@ -80,8 +80,8 @@ related:
 
 ## مصادر وروابط مفيدة
 
-- [مدينة آيوا · المتنزهات والخرائط والإشعارات الحالية / 公园地图与当前公告](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
-- [مدينة آيوا · سيتي بارك / 城市公园](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
-- [مدينة آيوا · دليل المتنزهات / 公园地址与设施](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
-- [مدينة آيوا · خطة المنطقة الجنوبية / 环湖路线官方描述](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
-- [الترفيه · مركز تأجير خارجي / 户外装备租借](https://recserv.uiowa.edu/outdoor-rental-center)
+- [مدينة آيوا · المتنزهات والخرائط والإشعارات الحالية](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails)
+- [مدينة آيوا · سيتي بارك](https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252)
+- [مدينة آيوا · دليل المتنزهات](https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/parks-and-trails/parks)
+- [مدينة آيوا · خطة المنطقة الجنوبية](https://www.icgov.org/home/showpublisheddocument/2700/638834135430870000)
+- [الترفيه · مركز تأجير خارجي](https://recserv.uiowa.edu/outdoor-rental-center)

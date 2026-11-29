@@ -6,7 +6,7 @@ category: move
 title: قم بمطابقة تصريح وقوف السيارات مع جدولك الفعلي
 summary: مطابقة التصريح ل أهليتك، لوحة والجدول الزمني اليومي. تحقق من تواريخها وشروط الإلغاء قبل الشراء.
 takeaway: مسار شراء كامل، بدءًا من أهلية الطالب وتفاصيل السيارة وحتى فواتير الفصل الدراسي والوصول الليلي والإلغاء.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: تصاريح وقوف السيارات · مدينة آيوا
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ related: practical/campus-parking-lots
 
 ## مصادر وروابط مفيدة
 
-- [الحرم الجامعي · أهلية الطلاب، الطلبات والفواتير / 校园学生购证说明](https://transportation.uiowa.edu/parking/student-parking)
-- [الحرم الجامعي · بوابة مواقف السيارات / 校园停车购证入口](https://parking.uiowa.edu/)
-- [الحرم الجامعي · طلب البوابة ودروس المركبات / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [الحرم الجامعي · اللوحات والتصاريح الافتراضية / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [الحرم الجامعي · أهلية الدفعة 85 / الدفعة 85](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [الحرم الجامعي · جدول الأسعار الحالية / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [الحرم الجامعي · قواعد ليلة الطالب في عطلة نهاية الأسبوع / أفضل الأسعار في العالم](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [مدينة آيوا · التصاريح وطريق شراء المكاتب / 城市许可与办理入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [مدينة آيوا · رمز رسوم موقف السيارات الحالي / 城市现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [مدينة آيوا · مواقع المنحدرات وخطوات الدفع / 停车楼位置和缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [الحرم الجامعي · أهلية الطلاب، الطلبات والفواتير](https://transportation.uiowa.edu/parking/student-parking)
+- [الحرم الجامعي · بوابة مواقف السيارات](https://parking.uiowa.edu/)
+- [الحرم الجامعي · طلب البوابة ودروس المركبات](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [الحرم الجامعي · اللوحات والتصاريح الافتراضية](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [الحرم الجامعي · أهلية الدفعة 85](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [الحرم الجامعي · جدول الأسعار الحالية](https://transportation.uiowa.edu/parking-rates)
+- [الحرم الجامعي · قواعد ليلة الطالب في عطلة نهاية الأسبوع](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [مدينة آيوا · التصاريح وطريق شراء المكاتب](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [مدينة آيوا · رمز رسوم موقف السيارات الحالي](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [مدينة آيوا · مواقع المنحدرات وخطوات الدفع](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
