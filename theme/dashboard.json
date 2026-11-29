@@ -99,7 +99,8 @@
     "gym": "Campus gyms",
     "football": "American football",
     "basketball": "Basketball",
-    "kickoff_pending": "Kickoff time has not been announced."
+    "kickoff_pending": "Kickoff time has not been announced.",
+    "sycamore_program": "Look here for international films and anniversary screenings of classics. New releases usually open Friday, sometimes with a Thursday preview. For weekend plans, check by Wednesday evening. Marcus usually posts the upcoming Friday and weekend schedule between Tuesday afternoon and Wednesday evening. Regular screenings often have ads and trailers before the film. For special events, be seated by the time on your ticket."
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -206,7 +207,8 @@
     "gym": "校园健身房",
     "football": "美式橄榄球",
     "basketball": "篮球",
-    "kickoff_pending": "开球时间尚未公布。"
+    "kickoff_pending": "开球时间尚未公布。",
+    "sycamore_program": "想看国际电影或经典影片的周年重映，可以留意这家影院的排片。新片通常周五上映，有些周四晚提前放映。想约周末看电影，周三晚查最合适：Marcus 一般在周二下午至周三晚公布从周五开始的周末场次。普通场次正片前常有广告和预告片，特别放映请按票面时间入座。"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -308,7 +310,8 @@
     "gym": "Gimnasios del campus",
     "football": "Fútbol americano",
     "basketball": "Baloncesto",
-    "kickoff_pending": "Aún no se ha anunciado la hora de inicio."
+    "kickoff_pending": "Aún no se ha anunciado la hora de inicio.",
+    "sycamore_program": "Consulta la cartelera para encontrar cine internacional y reposiciones de clásicos por su aniversario. Los estrenos suelen llegar el viernes, a veces con una función el jueves. Marcus suele publicar los horarios del viernes y del fin de semana entre el martes por la tarde y el miércoles por la noche. En las funciones habituales suele haber anuncios y tráileres antes de la película. Para eventos especiales, ocupa tu asiento a la hora indicada."
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -410,7 +413,8 @@
     "gym": "صالات الرياضة في الحرم الجامعي",
     "football": "كرة القدم الأمريكية",
     "basketball": "كرة السلة",
-    "kickoff_pending": "لم يُعلن موعد انطلاق المباراة بعد."
+    "kickoff_pending": "لم يُعلن موعد انطلاق المباراة بعد.",
+    "sycamore_program": "تابع برنامج السينما للأفلام العالمية وإعادة عرض الأفلام الكلاسيكية في ذكرى صدورها. تبدأ الأفلام الجديدة عادةً يوم الجمعة وأحيانًا تُعرض مبكرًا يوم الخميس. تنشر Marcus عادةً مواعيد الجمعة وعطلة نهاية الأسبوع بين ظهر الثلاثاء ومساء الأربعاء. كثيرًا ما تسبق الفيلم إعلانات ومقاطع ترويجية في العروض العادية. في العروض الخاصة احرص على الجلوس في الموعد المدوّن على التذكرة."
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -512,7 +516,8 @@
     "gym": "कैंपस के जिम",
     "football": "अमेरिकी फ़ुटबॉल",
     "basketball": "बास्केटबॉल",
-    "kickoff_pending": "मैच शुरू होने का समय अभी घोषित नहीं हुआ है।"
+    "kickoff_pending": "मैच शुरू होने का समय अभी घोषित नहीं हुआ है।",
+    "sycamore_program": "यहाँ अंतरराष्ट्रीय फ़िल्मों और क्लासिक फ़िल्मों की वर्षगाँठ पर होने वाले विशेष शो की सूची देखें। नई फ़िल्में आम तौर पर शुक्रवार को आती हैं और कभी-कभी गुरुवार को भी शुरुआती शो होता है। Marcus शुक्रवार और सप्ताहांत के शो का समय प्रायः मंगलवार दोपहर से बुधवार शाम के बीच जारी करता है। सामान्य शो में फ़िल्म से पहले विज्ञापन और ट्रेलर अक्सर चलते हैं। विशेष शो के लिए टिकट पर दिए समय तक अपनी सीट पर बैठ जाएँ।"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -614,7 +619,8 @@
     "gym": "교내 체육시설",
     "football": "미식축구",
     "basketball": "농구",
-    "kickoff_pending": "킥오프 시간은 아직 발표되지 않았습니다."
+    "kickoff_pending": "킥오프 시간은 아직 발표되지 않았습니다.",
+    "sycamore_program": "해외 영화와 고전 영화의 기념 재개봉작을 찾아보세요. 신작은 보통 금요일에 개봉하며 목요일에 먼저 상영하기도 합니다. Marcus는 금요일부터 주말까지의 시간표를 대개 화요일 오후부터 수요일 저녁 사이에 공개합니다. 일반 상영은 본편 전에 광고와 예고편이 나오는 경우가 많습니다. 특별 상영은 표에 적힌 시간에 맞춰 착석하세요."
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -716,7 +722,8 @@
     "gym": "Phòng tập trong trường",
     "football": "Bóng bầu dục Mỹ",
     "basketball": "Bóng rổ",
-    "kickoff_pending": "Giờ bắt đầu trận đấu chưa được công bố."
+    "kickoff_pending": "Giờ bắt đầu trận đấu chưa được công bố.",
+    "sycamore_program": "Xem lịch để tìm phim quốc tế và các tác phẩm kinh điển được chiếu lại nhân dịp kỷ niệm. Phim mới thường ra mắt thứ Sáu, đôi khi có suất sớm thứ Năm. Marcus thường đăng lịch từ thứ Sáu đến hết cuối tuần vào khoảng chiều thứ Ba đến tối thứ Tư. Suất thường hay có quảng cáo và trailer trước phim. Với suất đặc biệt, hãy ngồi vào chỗ đúng giờ trên vé."
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -818,7 +825,8 @@
     "gym": "Salles de sport du campus",
     "football": "Football américain",
     "basketball": "Basket-ball",
-    "kickoff_pending": "L’heure du coup d’envoi n’a pas encore été annoncée."
+    "kickoff_pending": "L’heure du coup d’envoi n’a pas encore été annoncée.",
+    "sycamore_program": "Consultez la programmation pour les films internationaux et les reprises de classiques à l’occasion d’un anniversaire. Les nouveautés sortent généralement le vendredi, parfois en avant-première le jeudi. Marcus affiche habituellement les séances du vendredi et du week-end entre le mardi après-midi et le mercredi soir. Les séances ordinaires commencent souvent par des publicités et des bandes-annonces. Pour une séance spéciale, installez-vous à l’heure du billet."
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -920,7 +928,8 @@
     "gym": "ক্যাম্পাসের জিম",
     "football": "আমেরিকান ফুটবল",
     "basketball": "বাস্কেটবল",
-    "kickoff_pending": "খেলা শুরুর সময় এখনো ঘোষণা করা হয়নি।"
+    "kickoff_pending": "খেলা শুরুর সময় এখনো ঘোষণা করা হয়নি।",
+    "sycamore_program": "আন্তর্জাতিক ছবি আর মুক্তির বার্ষিকীতে পুরোনো জনপ্রিয় ছবির পুনঃপ্রদর্শনী খুঁজতে এখানকার সূচি দেখুন। নতুন ছবি সাধারণত শুক্রবার মুক্তি পায়, কখনও বৃহস্পতিবার আগাম শো থাকে। Marcus সাধারণত মঙ্গলবার বিকেল থেকে বুধবার সন্ধ্যার মধ্যে শুক্রবার ও সপ্তাহান্তের সূচি প্রকাশ করে। সাধারণ শোতে মূল ছবির আগে প্রায়ই বিজ্ঞাপন ও ট্রেলার থাকে। বিশেষ প্রদর্শনীতে টিকিটে লেখা সময়ের মধ্যে আসনে বসুন।"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -1022,7 +1031,8 @@
     "gym": "Academias do campus",
     "football": "Futebol americano",
     "basketball": "Basquete",
-    "kickoff_pending": "O horário de início ainda não foi anunciado."
+    "kickoff_pending": "O horário de início ainda não foi anunciado.",
+    "sycamore_program": "Confira os filmes internacionais e as reprises de clássicos em datas comemorativas. As estreias costumam chegar na sexta, às vezes com pré-estreia na quinta. A Marcus costuma divulgar as sessões de sexta e do fim de semana entre a tarde de terça e a noite de quarta. Sessões regulares costumam ter anúncios e trailers antes do filme. Em eventos especiais, ocupe seu lugar no horário do ingresso."
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -1124,6 +1134,7 @@
     "gym": "Kumbi za mazoezi chuoni",
     "football": "Mpira wa miguu wa Marekani",
     "basketball": "Mpira wa kikapu",
-    "kickoff_pending": "Muda wa kuanza kwa mechi bado haujatangazwa."
+    "kickoff_pending": "Muda wa kuanza kwa mechi bado haujatangazwa.",
+    "sycamore_program": "Angalia ratiba kwa filamu za kimataifa na maonyesho ya kuadhimisha miaka tangu filamu maarufu za zamani zilipotolewa. Filamu mpya kwa kawaida huanza Ijumaa, wakati mwingine kwa onyesho la mapema Alhamisi. Marcus kwa kawaida hutangaza ratiba ya Ijumaa na wikendi kati ya Jumanne alasiri na Jumatano jioni. Mara nyingi matangazo na vionjo huonyeshwa kabla ya filamu katika maonyesho ya kawaida. Kwa maonyesho maalumu, keti kufikia saa iliyo kwenye tiketi."
   }
 }
