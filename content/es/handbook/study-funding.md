@@ -13,6 +13,13 @@ tags: Clases, ayudantías y financiación, handbook
 related: handbook/fall-2026
 ---
 
+## Cómo incorporarse como RA o TA
+
+Tras aceptar la oferta, contacta cuanto antes con RR. HH. de tu departamento para concertar la verificación I-9. Confirma tu primer día de trabajo remunerado y los documentos aceptados. Completa la sección 1 a más tardar ese día; el empleador normalmente completa la sección 2 en los tres días hábiles siguientes. Busca My HR Rep en Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [Seguro médico si empiezas a finales de agosto](/es/guides/handbook/student-health/)
+
 ## Recursos
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

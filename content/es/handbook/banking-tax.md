@@ -13,6 +13,16 @@ tags: Banco, crédito, SSN e impuestos, handbook
 related: handbook/fall-2026
 ---
 
+## Tarjetas de estudiante y devolución de dinero
+
+Estas tres tarjetas no tienen cuota anual. Por $100 en restaurantes elegibles, el 3% devuelve $3 y el 1,5% devuelve $1,50. Savor excluye de su categoría de supermercados tiendas como Walmart y Target.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 1,5% en compras elegibles, sin activar categorías.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 3% en supermercados, restaurantes, ocio y servicios de streaming elegibles; 1% en otras compras ordinarias.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Activa el 5% cada trimestre para categorías seleccionadas hasta el límite. Otras compras y el exceso reciben 1%. Cashback Match iguala al finalizar el primer año la devolución acumulada según la oferta.
+
+Consulta en la solicitud el bono inicial, gasto mínimo y plazo. Paga todo el saldo del estado de cuenta al vencimiento y compara los recargos por tarjeta con la devolución.
+
 ## Recursos
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)

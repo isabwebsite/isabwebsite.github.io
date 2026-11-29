@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — Revisa tus vacunas. Si falta constancia de una dosis obligatoria de la triple vírica (MMR), llama a Student Health al 319-335-8394 para consultar qué documento presentar y pedir cita si necesitas vacunarte. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — Comprueba que puedes entrar en MyUI con tu HawkID. Si tienes problemas, contacta con ITS. Para obtener la tarjeta física Iowa One Card, consulta las indicaciones en MyUI y lleva a la oficina un documento oficial con foto, vigente y aceptado. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [Cómo incorporarse como RA o TA](/es/guides/handbook/study-funding/)
+- [Seguro médico si empiezas a finales de agosto](/es/guides/handbook/student-health/)
+
 - [Transporte, permiso de conducir y compra de coche](/es/guides/handbook/driving/)
 - [Teléfono, wifi y aplicación del campus](/es/guides/handbook/phone-internet/)
 - [Salud, vacunas y seguro](/es/guides/handbook/student-health/)
