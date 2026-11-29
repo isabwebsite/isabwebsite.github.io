@@ -13,6 +13,15 @@ tags: Transporte, habilitação e compra de carro, handbook
 related: handbook/fall-2026
 ---
 
+## Como segurar o carro antes de buscá-lo
+
+1. Peça o VIN ao vendedor. Prepare habilitação, endereço e quilometragem anual prevista. Compare cotações com os mesmos limites e franquias, diretamente com seguradoras ou com um agente licenciado em Iowa. Pergunte se aceitam habilitação estrangeira.
+2. Os mínimos de responsabilidade civil em Iowa (20/40/15) são US$ 20 mil por pessoa ferida, US$ 40 mil por acidente para lesões e US$ 15 mil por danos a bens de terceiros. Para o próprio carro, compare collision e comprehensive (granizo ou furto). Confira o contrato de financiamento.
+3. Confirme VIN, motoristas e horário de início. Contrate e obtenha o cartão do seguro antes de dirigir.
+
+- [Iowa Insurance Division · Auto Insurance](https://iid.iowa.gov/consumers/insurance/auto)
+- [Iowa Insurance Division · Agent Search](https://iid.iowa.gov/find-licensed-insurance-agent)
+
 ## Recursos
 
 - [Iowa DOT · New to Iowa](https://iowadot.gov/drivers-licenses-ids/new-iowa)
