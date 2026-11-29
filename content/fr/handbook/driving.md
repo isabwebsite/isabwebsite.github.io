@@ -13,6 +13,15 @@ tags: Transports, permis et achat d’une voiture, handbook
 related: handbook/fall-2026
 ---
 
+## Assurer la voiture avant de la récupérer
+
+1. Demandez le VIN au vendeur. Préparez permis, adresse de stationnement et kilométrage annuel prévu. Comparez des devis à garanties et franchises identiques auprès d’assureurs ou d’un agent agréé en Iowa. Vérifiez si votre permis étranger est accepté.
+2. En Iowa, les minima de responsabilité civile (20/40/15) sont de 20 000 $ par blessé, 40 000 $ pour les blessures par accident et 15 000 $ pour les biens d’autrui. Pour votre véhicule, comparez collision et comprehensive (grêle ou vol). Vérifiez les exigences du financement.
+3. Confirmez VIN, conducteurs et heure de prise d’effet. Souscrivez et obtenez la carte d’assurance avant de prendre le volant.
+
+- [Iowa Insurance Division · Auto Insurance](https://iid.iowa.gov/consumers/insurance/auto)
+- [Iowa Insurance Division · Agent Search](https://iid.iowa.gov/find-licensed-insurance-agent)
+
 ## Ressources
 
 - [Iowa DOT · New to Iowa](https://iowadot.gov/drivers-licenses-ids/new-iowa)

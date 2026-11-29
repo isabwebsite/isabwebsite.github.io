@@ -13,6 +13,16 @@ tags: Banque, crédit, SSN et impôts, handbook
 related: handbook/fall-2026
 ---
 
+## Cartes étudiantes et remises en argent
+
+Ces trois cartes sont sans cotisation annuelle. Pour 100 $ au restaurant admissible, 3 % rapportent 3 $, et 1,5 % rapporte 1,50 $. Les grandes surfaces comme Walmart et Target sont exclues de la catégorie épicerie de Savor.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 1,5 % sur les achats admissibles, sans catégorie à activer.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 3 % pour les épiceries, restaurants, loisirs et abonnements de streaming admissibles, et 1 % sur les autres achats courants.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Activez chaque trimestre les catégories à 5 %, dans la limite trimestrielle. Les autres achats et le dépassement rapportent 1 %. Cashback Match double les remises de la première année à son terme selon les conditions.
+
+Vérifiez le bonus de bienvenue, le seuil et le délai sur la demande. Réglez tout le solde du relevé à échéance et comparez les frais du commerçant avec la remise.
+
 ## Ressources
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)
