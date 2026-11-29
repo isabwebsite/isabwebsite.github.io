@@ -6,7 +6,7 @@ category: care
 title: Wapi kuanza wakati maisha ya kila siku yanakuwa magumu
 summary: Tafuta njia ya matatizo yasiyotarajiwa, usaidizi wa chakula na chakula, uandishi, mawasilisho na maswali ya kisheria.
 takeaway: Tafuta njia ya matatizo yasiyotarajiwa, usaidizi wa chakula na chakula, uandishi, mawasilisho na maswali ya kisheria.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Njia za usaidizi kwa wanafunzi
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ Tumia miadi ya kila mtoa huduma, upakiaji na njia za mawasiliano kwa rekodi za k
 
 ## Vyanzo na viungo muhimu
 
-- [Utunzaji na Usaidizi wa Wanafunzi · Usaidizi na mawasiliano / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [Mahitaji ya Msingi · Mshauri na nyenzo / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Pantry ya Chakula · Sheria na saa za ziara za sasa / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [Maswali Yanayoulizwa Mara kwa Mara · Pantry ya Chakula · Ustahiki / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Kushiriki Mlo wa Hawkeye · Maombi / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [Hazina ya Dharura ya Maisha ya Mwanafunzi · Kustahiki / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [Kituo cha Kuandikia · Ingizo la sasa la kuhifadhi / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [Maswali Yanayoulizwa Mara kwa Mara kwenye Kituo cha Kuandika · Kuandika na mawasilisho / 写作与演讲支持](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
-- [Kituo cha Kuzungumza cha Zamani · Tangazo la hoja / 迁移公告](https://uiowa.mywconline.net/)
-- [Huduma za Kisheria za Wanafunzi · Maagizo ya miadi / 咨询预约说明](https://studentlegal.uiowa.edu/schedule)
+- [Utunzaji na Usaidizi wa Wanafunzi · Usaidizi na mawasiliano](https://dos.uiowa.edu/assistance)
+- [Mahitaji ya Msingi · Mshauri na nyenzo](https://dos.uiowa.edu/basic-needs)
+- [Pantry ya Chakula · Sheria na saa za ziara za sasa](https://foodpantry.org.uiowa.edu/)
+- [Maswali Yanayoulizwa Mara kwa Mara · Pantry ya Chakula · Ustahiki](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Kushiriki Mlo wa Hawkeye · Maombi](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [Hazina ya Dharura ya Maisha ya Mwanafunzi · Kustahiki](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [Kituo cha Kuandikia · Ingizo la sasa la kuhifadhi](https://writingcenter.uiowa.edu/)
+- [Maswali Yanayoulizwa Mara kwa Mara kwenye Kituo cha Kuandika · Kuandika na mawasilisho](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [Kituo cha Kuzungumza cha Zamani · Tangazo la hoja](https://uiowa.mywconline.net/)
+- [Huduma za Kisheria za Wanafunzi · Maagizo ya miadi](https://studentlegal.uiowa.edu/schedule)

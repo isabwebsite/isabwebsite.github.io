@@ -6,7 +6,7 @@ category: move
 title: Mahali pa kuegesha gari kwa ajili ya safari yako ya kila siku
 summary: Fikiria kwa kutembea, usafiri wa umma na safari ya kurudi nyumbani kabla ya kulinganisha maeneo ya kuegesha gari, ustahiki na gharama.
 takeaway: Linganisha Kundi 85, 65, 55, 56, 38 na 39 kwa eneo na ustahiki, kisha unganisha nafasi hiyo na jengo unalotumia.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: Maegesho ya UI · Vifaa
 url: https://transportation.uiowa.edu/parking/facilities
@@ -35,7 +35,7 @@ Tafuta unakoenda na kila sehemu kwenye ramani rasmi shirikishi kabla ya kulingan
 | 39 · Hifadhi ya Hawkeye | Weka gari la ukumbi wa makazi magharibi mwa chuo | Wakazi wa ukumbi wa makazi wa chuo kikuu pekee | $55 / $247.50 |
 
 - [Fungua ramani shirikishi ya maegesho ya chuo](https://experience.arcgis.com/experience/2fe7b2488d43433cb387e72238f96152)
-- [Jedwali la viwango vya sasa vya kibali cha mwanafunzi](https://transportation.uiowa.edu/parking-rates)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
 
 ## Kiwanja 85 · Hawkeye: bei ya chini kabisa ya abiria hapa, ikiwa na basi
 
@@ -47,8 +47,8 @@ Safari ya kuendelea ni sehemu ya kutumia Kundi la 85. Njia ya 41 inaunganisha Ki
 
 ![Ukurasa rasmi wa kituo cha maegesho cha chuo: eneo, nambari ya eneo na taarifa za matumizi; Ukurasa wa wavuti ulipigwa picha Oktoba 18, 2026.](/assets/journal/campus-lot85.jpg)
 
-- [Mahali pa 85 / 39, ramani ya mgao na makazi ya sasa](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [Ustahiki wa mwanafunzi wa Hawkeye kwa usafiri wa kawaida](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Mahali pa 85](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
 
 ## Kundi 65 · Finkbine: linganisha na utaratibu wa kila siku wa chuo kikuu cha magharibi
 
@@ -60,8 +60,8 @@ Kwa sehemu ya basi, njia 51 inaunganisha Finkbine/Uwanja na Kituo cha Usafiri ch
 
 ![Ukurasa rasmi wa kituo cha maegesho cha chuo: eneo, nambari ya eneo na taarifa za matumizi; Ukurasa wa wavuti ulipigwa picha Oktoba 18, 2026.](/assets/journal/campus-lot65.jpg)
 
-- [Mahali pa Finkbine, picha na kona ya malipo ya umma](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [Ustahiki wa kibali cha Mwanafunzi Finkbine](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
 
 ## Kiwanja 55 · Hancher: muhimu kulinganisha kwa Kampasi ya Sanaa, lakini angalia ustahiki
 
@@ -73,8 +73,8 @@ Maneno rasmi ya ustahiki yanahitaji uangalifu: jedwali la muhtasari/viwango vya 
 
 ![Ukurasa rasmi wa kituo cha maegesho cha chuo: eneo, nambari ya eneo na taarifa za matumizi; Ukurasa wa wavuti ulipigwa picha Oktoba 18, 2026.](/assets/journal/campus-lot55.jpg)
 
-- [Taarifa ya eneo la kumbi za Hancher na kituo](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [Soma maneno ya ustahiki wa wanafunzi wa Hancher](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [54 Nyakati za huduma za Hancher–Newton Road](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
 ## Unaishi katika ukumbi wa makazi? Angalia bidhaa za kuhifadhi na ukumbi maalum
@@ -83,9 +83,9 @@ Kwa gari la ukumbi wa makazi linalotumika hasa kwa ununuzi na safari, linganisha
 
 Kiwanja kilicho nyuma ya Mayflower ni Lot 56, si Lot 54. Wakazi wa sasa wa Mayflower wanaweza kununua bidhaa yake na kutumia kadi ya ufikiaji wa lango; inapoisha, tumia orodha ya kusubiri ya Lango husika. Kulingana na nafasi, wakazi wa Mayflower wanaweza kupewa Hifadhi ya Mayflower ya Lot 38. Kiwanja cha 38 pia kina bidhaa tofauti ya mkazi wa Parklawn, kwa hivyo jina kamili la bidhaa linatambua mpangilio. Kuhama kutoka Mayflower kunahitaji kubadilisha kibali; ukurasa unaelezea ubadilishaji hadi Hifadhi ya Hawkeye.
 
-- [Sheria za Kuhifadhi ya Hawkeye ya Ukumbi wa Makazi](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
 - [Orodha za kusubiri za Mayflower za Lot 56 na Lot 38](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [Chagua makazi yako ya wanafunzi / uainishaji](https://transportation.uiowa.edu/parking/student-parking)
+- [Chagua makazi yako ya wanafunzi](https://transportation.uiowa.edu/parking/student-parking)
 
 ## Unaendesha gari tu kwa ajili ya kipindi cha masomo? Linganisha kituo halisi cha saa
 
@@ -95,7 +95,7 @@ Fungua dashibodi ya upatikanaji wa moja kwa moja kutoka ukurasa wa vifaa kabla y
 
 - [Ingizo na malipo ya Kundi la 3 la Maktaba](https://transportation.uiowa.edu/parking/facilities/library-lot)
 - [Ingizo na malipo ya Kundi la 60 la IMU](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [Vifaa vya maegesho ya umma vya chuo kikuu na kiungo cha upatikanaji wa moja kwa moja](https://transportation.uiowa.edu/parking/facilities)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
 
 ## Baada ya kununua: sahani yako, eneo sahihi na basi la kurudi vyote ni muhimu
 
@@ -120,19 +120,19 @@ Unapopiga simu Maegesho na Usafiri kwa 319-335-1475, uwe tayari na hali yako ya 
 
 ## Vyanzo na viungo muhimu
 
-- [Maegesho ya kampasi / 校园停车设施与地图入口](https://transportation.uiowa.edu/parking/facilities)
-- [Uainishaji wa maegesho ya wanafunzi / 学生身份与住宿分类](https://transportation.uiowa.edu/parking/student-parking)
-- [FY2027 viwango vya vibali vya wanafunzi / 2026 年 7 月起学生价目表](https://transportation.uiowa.edu/parking-rates)
-- [Hawkeye Commuter & Storage / Lot 85 与 39 设施](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
-- [Mwanafunzi wa Hawkeye Commuter / Mengi 85 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [Msafiri wa Finkbine / Sehemu 65 设施](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
-- [Mwanafunzi Finkbine / Mengi 65 学生资格](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
-- [Hancher / Mengi 55 设施](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
-- [Mwanafunzi Hancher / Mengi ya 55 资格原文](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
-- [Hifadhi ya Hawkeye / Mengi 39 住校存车](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
-- [Mayflower / Mengi 56 与 38 产品](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
-- [Mengi ya Maktaba / Mengi 3 图书馆临停](https://transportation.uiowa.edu/parking/facilities/library-lot)
-- [Njia panda ya Muungano wa Iowa Memorial / IMU Loti 60 临停](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
-- [KAMBI njia na kalenda ya huduma / 公交路线与服务日历](https://transportation.uiowa.edu/cambus/routes)
-- [54 Hancher-Newton Road / 高峰接驳时段](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
-- [Safari za kandanda za 2026 / 比赛日接驳与绕行](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
+- [Hawkeye Commuter & Storage · Lot 85 / Lot 39](https://transportation.uiowa.edu/parking/facilities)
+- [Uainishaji wa maegesho ya wanafunzi](https://transportation.uiowa.edu/parking/student-parking)
+- [Finkbine Commuter · Lot 65](https://transportation.uiowa.edu/parking-rates)
+- [Hawkeye Commuter & Storage](https://transportation.uiowa.edu/parking/facilities/hawkeye-commuter-storage-lot)
+- [Hancher · Lot 55](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [Student Hancher · Lot 55](https://transportation.uiowa.edu/parking/facilities/finkbine-commuter-lot)
+- [Hawkeye Storage · Lot 39](https://transportation.uiowa.edu/parking/student-parking/student-finkbine-permit)
+- [Mayflower · Lot 56 / Lot 38](https://transportation.uiowa.edu/parking/facilities/hancher-parking-lot)
+- [Library Lot · Lot 3](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
+- [Iowa Memorial Union Ramp · Lot 60](https://transportation.uiowa.edu/parking/student-parking/hawkeye-storage-permit)
+- [Mayflower](https://transportation.uiowa.edu/parking/student-parking/student-mayflower-permits)
+- [Mengi ya Maktaba](https://transportation.uiowa.edu/parking/facilities/library-lot)
+- [Njia panda ya Muungano wa Iowa Memorial](https://transportation.uiowa.edu/parking/facilities/iowa-memorial-union-ramp)
+- [KAMBI njia na kalenda ya huduma](https://transportation.uiowa.edu/cambus/routes)
+- [54 Hancher-Newton Road](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
+- [Safari za kandanda za 2026](https://transportation.uiowa.edu/cambus-football-shuttles-and-game-day-detours)
