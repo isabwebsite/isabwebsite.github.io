@@ -13,6 +13,16 @@ tags: Ngân hàng, tín dụng, SSN và thuế, handbook
 related: handbook/fall-2026
 ---
 
+## So sánh hoàn tiền của thẻ sinh viên
+
+Cả ba thẻ đều miễn phí thường niên. Chi 100 USD ăn uống hợp lệ thì 3% được 3 USD, 1,5% được 1,50 USD. Savor loại các đại siêu thị như Walmart và Target khỏi nhóm cửa hàng thực phẩm.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — 1,5% cho giao dịch hợp lệ, không cần kích hoạt danh mục.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — 3% tại cửa hàng thực phẩm, ăn uống, giải trí và dịch vụ phát trực tuyến hợp lệ; 1% cho mua sắm thông thường khác.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Kích hoạt mỗi quý để nhận 5% cho danh mục quy định đến hạn mức, phần vượt và mua sắm khác nhận 1%. Hết năm đầu, Cashback Match thưởng thêm bằng khoản đã hoàn theo điều kiện ưu đãi.
+
+Kiểm tra mức chi và thời hạn của thưởng mở thẻ. Trả đủ số dư sao kê đúng hạn và so phí thanh toán thẻ của cửa hàng với tiền hoàn.
+
 ## Tài nguyên
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)
