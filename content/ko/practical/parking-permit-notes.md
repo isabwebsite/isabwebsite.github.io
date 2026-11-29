@@ -6,7 +6,7 @@ category: move
 title: 실제 일정에 맞춰 주차 허가를 받으세요.
 summary: 허가증을 귀하의 자격, 번호판 및 일일 일정에 맞추십시오. 구매하기 전에 날짜와 취소 조건을 확인하세요.
 takeaway: 학생 자격 및 차량 세부 정보부터 학기 청구, 야간 이용 및 취소에 이르기까지 전체 구매 경로입니다.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: 주차 허가 · 아이오와 시티
 url: https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits
@@ -89,13 +89,13 @@ related: practical/campus-parking-lots
 
 ## 출처 및 유용한 링크
 
-- [캠퍼스 · 학생 자격, 주문 및 결제 / 校园学生购证说明](https://transportation.uiowa.edu/parking/student-parking)
-- [캠퍼스 · 주차 포털 / 校园停车购证入口](https://parking.uiowa.edu/)
-- [캠퍼스 · 포털 주문 및 차량 튜토리얼 / 购证和车辆修改教程](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
-- [캠퍼스 · 번호판 및 가상 허가증 / 车牌与虚拟许可](https://transportation.uiowa.edu/parking/license-plate-recognition)
-- [캠퍼스 · Lot 85 적격성 / Lot 85 퉁勤许可资格](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
-- [캠퍼스 · 현재 요금표 / 当前价格表](https://transportation.uiowa.edu/parking-rates)
-- [캠퍼스 · 학생의 밤 주말 규칙 / school生夜间周末许可规则](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
-- [아이오와 시티 · 허가 및 사무실 구입 경로 / citycity许可与办리入口](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
-- [아이오와 시티 · 현재 주차 요금 코드 / citycity现行停车收费表](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
-- [아이오와 시티 · 램프 위치 및 결제 단계 / 停车楼位置화缴费方法](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)
+- [캠퍼스 · 학생 자격, 주문 및 결제](https://transportation.uiowa.edu/parking/student-parking)
+- [캠퍼스 · 주차 포털](https://parking.uiowa.edu/)
+- [캠퍼스 · 포털 주문 및 차량 튜토리얼](https://transportation.uiowa.edu/parking/license-plate-recognition/parking-portal-info)
+- [캠퍼스 · 번호판 및 가상 허가증](https://transportation.uiowa.edu/parking/license-plate-recognition)
+- [캠퍼스 · Lot 85 적격성](https://transportation.uiowa.edu/parking/student-parking/student-hawkeye-commuter-permit)
+- [캠퍼스 · 현재 요금표](https://transportation.uiowa.edu/parking-rates)
+- [캠퍼스 · 학생의 밤 주말 규칙](https://transportation.uiowa.edu/parking/student-parking/student-night-weekend-permit)
+- [아이오와 시티 · 허가 및 사무실 구입 경로](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-permits)
+- [아이오와 시티 · 현재 주차 요금 코드](https://codelibrary.amlegal.com/codes/iowacityia/latest/iowacity_ia/0-0-0-1146)
+- [아이오와 시티 · 램프 위치 및 결제 단계](https://www.icgov.org/government/departments-and-divisions/transportation/parking/parking-ramps-parking-meters)

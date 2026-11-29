@@ -6,7 +6,7 @@ category: care
 title: 일상이 어려울 때 어디서부터 시작해야 할까요?
 summary: 예상치 못한 어려움, 음식 및 식사 지원, 글쓰기, 프레젠테이션 및 법적 질문에 대한 경로를 찾으십시오.
 takeaway: 예상치 못한 어려움, 음식 및 식사 지원, 글쓰기, 프레젠테이션 및 법적 질문에 대한 경로를 찾으십시오.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · 학생 지원 경로
 url: https://dos.uiowa.edu/assistance
@@ -92,13 +92,13 @@ related:
 
 ## 출처 및 유용한 링크
 
-- [학생 관리 및 지원 · 지원 및 연락처 / 综合协助与联系](https://dos.uiowa.edu/assistance)
-- [기본 요구 사항 · 고문 및 리소스 / 顾问与资源](https://dos.uiowa.edu/basic-needs)
-- [Food Pantry · 현재 방문 규칙 및 시간 / 当前使用规则与时间](https://foodpantry.org.uiowa.edu/)
-- [Food Pantry FAQ · 자격 / 资格](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
-- [Hawkeye 식사 공유 · 요청 / 餐食支持申请](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
-- [학생생활긴급자금 · 대상 / 紧急资助条件](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
-- [글쓰기 센터 · 현재 예약 항목 / 当前预约入口](https://writingcenter.uiowa.edu/)
-- [글쓰기 센터 FAQ · 글쓰기 및 발표 / 글쓰기 및 강연 지원](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
+- [학생 관리 및 지원 · 지원 및 연락처](https://dos.uiowa.edu/assistance)
+- [기본 요구 사항 · 고문 및 리소스](https://dos.uiowa.edu/basic-needs)
+- [Food Pantry · 현재 방문 규칙 및 시간](https://foodpantry.org.uiowa.edu/)
+- [Food Pantry FAQ · 자격](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
+- [Hawkeye 식사 공유 · 요청](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
+- [학생생활긴급자금 · 대상](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
+- [글쓰기 센터 · 현재 예약 항목](https://writingcenter.uiowa.edu/)
+- [글쓰기 센터 FAQ · 글쓰기 및 발표](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
 - [이전 강연 센터 이전 안내](https://uiowa.mywconline.net/)
 - [학생 법률 서비스 예약 안내](https://studentlegal.uiowa.edu/schedule)
