@@ -29,7 +29,11 @@
         if (target.pathname.endsWith('/notes/') && current.searchParams.has('topic')) {
           target.searchParams.set('topic', current.searchParams.get('topic'));
         }
-        if (/\/explore\/(events|broadway|sports|winter)\/$/.test(target.pathname) && (/^#m\d{4}-\d{2}$/.test(current.hash) || (target.pathname.endsWith('/sports/') && ['#football','#basketball'].includes(current.hash)))) {
+        const sameArticle = current.pathname.includes('/guides/') &&
+          current.pathname.split('/').slice(2).join('/') === target.pathname.split('/').slice(2).join('/');
+        if (sameArticle && /^#section-\d+$/.test(current.hash)) {
+          target.hash = current.hash;
+        } else if (/\/explore\/(events|broadway|sports|winter)\/$/.test(target.pathname) && (/^#m\d{4}-\d{2}$/.test(current.hash) || (target.pathname.endsWith('/sports/') && ['#football','#basketball'].includes(current.hash)))) {
           target.hash = current.hash;
         } else {
           target.hash = '';
