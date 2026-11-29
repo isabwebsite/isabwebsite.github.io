@@ -16,6 +16,12 @@ Sign in to GitHub with your own account. A club organization owner can grant you
 
 The monthly events list is stored in the club repository. An outgoing editor’s personal reminders or ChatGPT schedules stay in that account. Incoming editors can update the list directly and set up their own reminder if needed.
 
+Edit an event once in `theme/monthly-events.json`. Use the organizer’s spelling for the title and venue so readers can find them on maps and ticket sites. Each entry in `sessions` has a date and optional Iowa local times. A slash joins the two ends of a continuous range. Two separate times, such as `["13:00", "16:00"]`, are two performances. Give different days their own sessions when the hours differ. Omit an unconfirmed time. The build formats the dates and hours in all eleven languages, including when JavaScript is off.
+
+Use `admission` for confirmed ticket requirements and `tickets_open` for an announced release date, time and official link. By default, the event appears in the monthly calendar. Set `sections` to `["events", "winter"]` to also feature it in winter break, or to `["winter"]` for a winter outing outside the three cities. One edit updates each place where that event appears.
+
+Add `"broadway"` or `"sports"` alongside `"events"` to list a performance or game on its own topic page as well. Hancher identifies its Broadway Series in the official listing. Check the host city, arena and Iowa local time on the home team's schedule. Keep neutral-site and away games out of a home-game listing. Put the organizer’s information page in `url` and the official single-game or performance ticket page in `tickets`. For a Hancher performance with a confirmed limited upper-balcony student and youth price, put the advertised dollar amount in `student_balcony_usd`. Other discounts need their own verified wording.
+
 ## Copy this into your AI tool
 
 > Please read README.md, AGENTS.md and docs/MAINTAINING.md first. Help me update the ISAB Everyday Journal. English is the default language. Edit the article source files in content, keep existing article addresses and preserve image credits. Check new facts against the original sources; distinguish the writing date from the date the sources were actually checked. Build the website, run its checks and open a local preview. Explain what changed in plain English and tell me about anything you could not verify. Keep this update on a working branch until I approve publication. Do not ask me to paste passwords, access tokens or recovery codes.
