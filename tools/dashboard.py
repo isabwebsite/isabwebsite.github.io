@@ -10,7 +10,7 @@ EVENTS = json.loads((ROOT / 'theme/monthly-events.json').read_text())
 FOOTBALL = json.loads((ROOT / 'theme/football.json').read_text())
 CALENDAR_FORMATS = json.loads((ROOT / 'theme/calendar-formats.json').read_text())
 MARKET = 'https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/farmers-market'
-GROUPS = ('dining', 'shopping', 'cinema', 'events', 'careers', 'trips', 'transit')
+GROUPS = ('dining', 'groceries', 'shopping', 'cinema', 'events', 'careers', 'trips', 'transit')
 EVENT_TOPICS = ('events', 'broadway', 'sports')
 STORES = {'trader-joes','paradise-indian-market','new-pioneer','bread-garden'}
 CAREERS = [
@@ -220,15 +220,19 @@ def event_directory(lang, topic):
 def articles(builder,lang,key):
     rows=builder.records(lang)
     if key=='dining':return [a for a in rows if a['kind']=='place' and a['slug'] not in STORES]
-    if key=='shopping':return [a for a in rows if a['slug'] in STORES or a['slug'] in ('aldi-shopping-notes','costco-shopping-gas-notes','budget-bytes-notes')]
+    if key == 'groceries':
+        grocery_notes = STORES | {'aldi-shopping-notes', 'costco-shopping-gas-notes', 'iowa-city-farmers-market'}
+        return [a for a in rows if a['slug'] in grocery_notes]
+    if key == 'shopping':
+        return [a for a in rows if a['slug'] in ('aldi-shopping-notes', 'costco-shopping-gas-notes', 'budget-bytes-notes')]
     if key=='trips':return sorted((a for a in rows if a['kind']=='note' and a['slug'].startswith('trip-')),key=lambda a:(a['slug']!='trip-davenport',a['title']))
     return [a for a in rows if a['category']=='move']
 
 
 def explore(builder,lang):
     t=UI[lang]
-    for key in ('dining','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
-        if key in ('dining','shopping','trips','transit'):
+    for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
+        if key in ('dining','groceries','shopping','trips','transit'):
             content=listing(entry(a['title'],a['path'],a['summary']) for a in articles(builder,lang,key))
         elif key=='careers':
             content=listing(entry(name,url,t[desc]) for name,desc,url in CAREERS)
