@@ -1,18 +1,243 @@
 {
   "2026-12": [
-    ["2026-12-04–06 · 12-11–13","Coralville","Shrek the Musical","Coralville Center for the Performing Arts","https://www.coralvillearts.org/230/202627-Season"],
-    ["2026-12-05","Iowa City","Iowa City Holiday Market","Robert A. Lee Community Recreation Center","https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/farmers-market"],
-    ["2026-12-12","Iowa City","Preservation Hall Jazz Band","Hancher Auditorium","https://hancher.uiowa.edu/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=2627-preservation-hall-jazz-band"],
-    ["2026-12-19 · 10:30–11:00","North Liberty","Saturday Storytime","North Liberty Community Library","https://northliberty-ia.whofi.com/calendar/event/5694822"]
+    {
+      "title": "Shrek the Musical",
+      "city": "Coralville",
+      "venue": "Coralville Center for the Performing Arts",
+      "kind": "musical",
+      "url": "https://www.coralvillearts.org/373/Shrek-the-Musical",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2026-12-04/2026-12-05",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "times": [
+            "14:00"
+          ]
+        },
+        {
+          "date": "2026-12-11/2026-12-12",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "times": [
+            "14:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Iowa City Holiday Market",
+      "city": "Iowa City",
+      "venue": "Robert A. Lee Community Recreation Center",
+      "kind": "market",
+      "url": "https://thinkiowacity.com/event/holiday-market/2026-12-05/",
+      "admission": "free",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "times": [
+            "08:00/13:00"
+          ]
+        }
+      ],
+      "sections": [
+        "events",
+        "winter"
+      ]
+    },
+    {
+      "title": "Preservation Hall Jazz Band",
+      "city": "Iowa City",
+      "venue": "Hancher Auditorium",
+      "kind": "concert",
+      "url": "https://hancher.uiowa.edu/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=2627-preservation-hall-jazz-band",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "times": [
+            "19:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saturday Storytime",
+      "city": "North Liberty",
+      "venue": "North Liberty Community Library",
+      "kind": "storytime",
+      "url": "https://northliberty-ia.whofi.com/calendar/event/5694822",
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "times": [
+            "10:30/11:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prelude to Christmas",
+      "city": "Amana Colonies",
+      "venue": "Amana Colonies",
+      "kind": "festival",
+      "sections": [
+        "winter"
+      ],
+      "sessions": [
+        {
+          "date": "2026-12-04/2026-12-06"
+        },
+        {
+          "date": "2026-12-11/2026-12-13"
+        },
+        {
+          "date": "2026-12-18/2026-12-20"
+        }
+      ],
+      "url": "https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/"
+    }
   ],
   "2027-01": [
-    ["2027-01-16","Coralville","Steely Dane","Coralville Center for the Performing Arts","https://www.coralvillearts.org/27/See-a-Show"],
-    ["2027-01-29–31","Iowa City","A Beautiful Noise","Hancher Auditorium","https://performingarts.uiowa.edu/event/37575/0"],
-    ["2027-01-30 · 16:00–20:00","North Liberty","Fire & Ice","Hy-Vee Center · Centennial Park","https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/"]
+    {
+      "title": "Steely Dane",
+      "city": "Coralville",
+      "venue": "Coralville Center for the Performing Arts",
+      "kind": "concert",
+      "url": "https://steelydane.com/shows",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "times": [
+            "19:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Beautiful Noise",
+      "city": "Iowa City",
+      "venue": "Hancher Auditorium",
+      "kind": "musical",
+      "url": "https://performingarts.uiowa.edu/event/37575/0",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-01-30",
+          "times": [
+            "14:00",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-01-31",
+          "times": [
+            "14:00"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fire & Ice",
+      "city": "North Liberty",
+      "venue": "Hy-Vee Center · Centennial Park",
+      "kind": "festival",
+      "url": "https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/",
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "times": [
+            "16:00/20:00"
+          ]
+        }
+      ],
+      "admission": "free",
+      "sections": [
+        "events",
+        "winter"
+      ]
+    }
   ],
   "2027-02": [
-    ["2027-02-05–07","Coralville","Guinevere & Arthur","Coralville Center for the Performing Arts","https://www.coralvillearts.org/372/202627-Season"],
-    ["2027-02-19 · 19:30","Iowa City","SIX","Hancher Auditorium","https://performingarts.uiowa.edu/event/37578/0"],
-    ["2027-02-21 · 13:00 / 16:00","North Liberty","The Zaniac Comedy Show","Hy-Vee Center · Centennial Park","https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/"]
+    {
+      "title": "Guinevere and Arthur",
+      "city": "Coralville",
+      "venue": "Coralville Center for the Performing Arts",
+      "kind": "play",
+      "url": "https://www.coralvillearts.org/377/Guinevere-and-Arthur",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2027-02-05",
+          "times": [
+            "19:00"
+          ]
+        },
+        {
+          "date": "2027-02-06/2027-02-07"
+        }
+      ]
+    },
+    {
+      "title": "SIX",
+      "city": "Iowa City",
+      "venue": "Hancher Auditorium",
+      "kind": "musical",
+      "url": "https://performingarts.uiowa.edu/event/37578/0",
+      "admission": "ticket",
+      "sessions": [
+        {
+          "date": "2027-02-16/2027-02-19",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "times": [
+            "14:00",
+            "19:30"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Zaniac Comedy Show",
+      "city": "North Liberty",
+      "venue": "Hy-Vee Center · Centennial Park",
+      "kind": "comedy",
+      "url": "https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/",
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "times": [
+            "13:00",
+            "16:00"
+          ]
+        }
+      ],
+      "admission": "free_ticket",
+      "tickets_open": {
+        "date": "2027-02-17",
+        "time": "12:00",
+        "url": "https://northlibertyiowa.gov/annual-event/city-slate/"
+      }
+    }
   ]
 }

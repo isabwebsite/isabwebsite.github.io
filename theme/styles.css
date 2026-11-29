@@ -183,6 +183,21 @@ html[dir="rtl"] .card-meta > span:last-child { margin-left: 0; margin-inline-sta
 .city-events > h3 { color: var(--pine); font-size: 1rem; margin-top: .85rem; }
 .city-events .dash-list { margin: 0; }
 .city-events .dash-list li:first-child { border: 0; }
+.dash-heading .title-phrase { display: inline-block; max-inline-size: 100%; }
+:lang(ko) :is(.dash-heading h1,.dash-tile strong,.dash-section h1) { word-break: keep-all; overflow-wrap: anywhere; }
+.event-zone { margin-block: .75rem 0; color: var(--muted); }
+.dash-list .event-detail { margin: 0 0 .23rem; color: var(--pine); font-size: .85rem; font-weight: 650; }
+.dash-list .event-schedule { color: var(--ink); }
+.event-interval { display: inline-block; max-inline-size: 100%; unicode-bidi: isolate; }
+.event-slot { display: block; }
+.event-slot + .event-slot { margin-block-start: .2rem; }
+.dash-list .ticket-release { margin-block-start: .6rem; }
+.cinema-group { border-block-start: 1px solid var(--line); padding-block-start: 1.15rem; }
+.cinema-group h2 { margin-block-end: .5rem; }
+.cinema-group p + p { margin-block-start: .55rem; }
+.cinema-group a { text-decoration: underline; text-underline-offset: .18em; }
+.cinema-group .dash-list { margin: .85rem 0; }
+.cinema-group .dash-list li { padding: .55rem 0; }
 html[dir="rtl"] .article-header { margin-left: 0; margin-inline-start: clamp(0px,18vw,260px); }
 html[dir="rtl"] .prose ul, html[dir="rtl"] .prose ol { padding-left: 0; padding-inline-start: 1.5rem; }
 :is(:lang(ar), :lang(hi), :lang(bn)) :is(.dash-heading h1, .dashboard section > h2, .dash-section h1, .break-card h3, .article-header h1) { letter-spacing: normal; line-height: 1.45; }

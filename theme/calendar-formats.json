@@ -1,0 +1,73 @@
+{
+  "en": {
+    "date": "{weekday}, {month} {day}",
+    "months": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+    "weekdays": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "time": "{hour}:{minute} {dayPeriod}",
+    "periods": ["AM","PM"]
+  },
+  "zh": {
+    "date": "{month}月{day}日{weekday}",
+    "months": ["1","2","3","4","5","6","7","8","9","10","11","12"],
+    "weekdays": ["周一","周二","周三","周四","周五","周六","周日"],
+    "time": "{hour}:{minute}"
+  },
+  "es": {
+    "date": "{weekday}, {day} {month}",
+    "months": ["ene","feb","mar","abr","may","jun","jul","ago","sept","oct","nov","dic"],
+    "weekdays": ["lun","mar","mié","jue","vie","sáb","dom"],
+    "time": "{hour}:{minute}"
+  },
+  "ar": {
+    "date": "{weekday}، {day} {month}",
+    "months": ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],
+    "weekdays": ["الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت","الأحد"],
+    "time": "{hour}:{minute} {dayPeriod}",
+    "periods": ["ص","م"]
+  },
+  "hi": {
+    "date": "{weekday}, {day} {month}",
+    "months": ["जन॰","फ़र॰","मार्च","अप्रैल","मई","जून","जुल॰","अग॰","सित॰","अक्टू॰","नव॰","दिस॰"],
+    "weekdays": ["सोम","मंगल","बुध","गुरु","शुक्र","शनि","रवि"],
+    "time": "{hour}:{minute} {dayPeriod}",
+    "periods": ["am","pm"]
+  },
+  "ko": {
+    "date": "{month} {day}일 ({weekday})",
+    "months": ["1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],
+    "weekdays": ["월","화","수","목","금","토","일"],
+    "time": "{dayPeriod} {hour}:{minute}",
+    "periods": ["오전","오후"]
+  },
+  "vi": {
+    "date": "{weekday}, {day} {month}",
+    "months": ["thg 1","thg 2","thg 3","thg 4","thg 5","thg 6","thg 7","thg 8","thg 9","thg 10","thg 11","thg 12"],
+    "weekdays": ["Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7","CN"],
+    "time": "{hour}:{minute}"
+  },
+  "fr": {
+    "date": "{weekday} {day} {month}",
+    "months": ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],
+    "weekdays": ["lun.","mar.","mer.","jeu.","ven.","sam.","dim."],
+    "time": "{hour}:{minute}"
+  },
+  "bn": {
+    "date": "{weekday} {day} {month}",
+    "months": ["জানু","ফেব","মার্চ","এপ্রি","মে","জুন","জুল","আগ","সেপ","অক্টো","নভে","ডিসে"],
+    "weekdays": ["সোম","মঙ্গল","বুধ","বৃহস্পতি","শুক্র","শনি","রবি"],
+    "time": "{hour}:{minute} {dayPeriod}",
+    "periods": ["AM","PM"]
+  },
+  "pt": {
+    "date": "{weekday}, {day} de {month}",
+    "months": ["jan.","fev.","mar.","abr.","mai.","jun.","jul.","ago.","set.","out.","nov.","dez."],
+    "weekdays": ["seg.","ter.","qua.","qui.","sex.","sáb.","dom."],
+    "time": "{hour}:{minute}"
+  },
+  "sw": {
+    "date": "{weekday}, {day} {month}",
+    "months": ["Jan","Feb","Mac","Apr","Mei","Jun","Jul","Ago","Sep","Okt","Nov","Des"],
+    "weekdays": ["Jumatatu","Jumanne","Jumatano","Alhamisi","Ijumaa","Jumamosi","Jumapili"],
+    "time": "{hour}:{minute}"
+  }
+}

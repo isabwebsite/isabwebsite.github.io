@@ -65,7 +65,26 @@
       "December {year}"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene screenings with on-screen captions"
+    "captions": "FilmScene screenings with on-screen captions",
+    "event_zone": "Times are local to Iowa (U.S. Central Time).",
+    "event_kinds": {
+      "musical": "Musical",
+      "market": "Market",
+      "concert": "Concert",
+      "storytime": "Storytime for children",
+      "festival": "Festival",
+      "play": "Play",
+      "comedy": "Comedy show"
+    },
+    "marcus_formats": "Standard screenings and selected films in RealD 3D. Check the format beside the showtime.",
+    "marcus_format_link": "Marcus locations with RealD 3D",
+    "event_admission": {
+      "ticket": "Ticket required",
+      "free": "Free admission",
+      "free_ticket": "Free ticket required"
+    },
+    "event_claim": "Free tickets available from",
+    "event_check_time": "Check times with the organizer"
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -133,7 +152,31 @@
       "{year}年12月"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene 公开字幕场次"
+    "captions": "FilmScene 公开字幕场次",
+    "event_zone": "活动时间均为爱荷华当地时间（美国中部时间）。",
+    "event_kinds": {
+      "musical": "音乐剧",
+      "market": "市集",
+      "concert": "音乐会",
+      "storytime": "儿童故事会",
+      "festival": "节庆活动",
+      "play": "话剧",
+      "comedy": "喜剧演出"
+    },
+    "marcus_formats": "有普通场次，部分影片另有 RealD 3D 场。选票时可在场次旁查看放映格式。",
+    "marcus_format_link": "查看提供 RealD 3D 的 Marcus 影院",
+    "home_phrases": [
+      "爱荷华大学",
+      "留学生",
+      "生活指南"
+    ],
+    "event_admission": {
+      "ticket": "需购票",
+      "free": "免费入场",
+      "free_ticket": "免费，需领票"
+    },
+    "event_claim": "免费领票开放时间",
+    "event_check_time": "具体时间请查看主办方页面"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -201,7 +244,26 @@
       "diciembre de {year}"
     ],
     "digits": "0123456789",
-    "captions": "Sesiones de FilmScene con subtítulos en pantalla"
+    "captions": "Sesiones de FilmScene con subtítulos en pantalla",
+    "event_zone": "Los horarios corresponden a la hora local de Iowa (hora central de EE. UU.).",
+    "event_kinds": {
+      "musical": "Teatro musical",
+      "market": "Mercado",
+      "concert": "Concierto",
+      "storytime": "Cuentacuentos infantil",
+      "festival": "Festival",
+      "play": "Obra de teatro",
+      "comedy": "Espectáculo de comedia"
+    },
+    "marcus_formats": "Hay funciones en formato estándar y algunas películas en RealD 3D. Consulta el formato junto al horario.",
+    "marcus_format_link": "Cines Marcus con RealD 3D",
+    "event_admission": {
+      "ticket": "Se requiere entrada",
+      "free": "Entrada gratuita",
+      "free_ticket": "Se requiere entrada gratuita"
+    },
+    "event_claim": "Entradas gratuitas disponibles desde",
+    "event_check_time": "Consulta el horario en la web del organizador"
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -269,7 +331,26 @@
       "ديسمبر {year}"
     ],
     "digits": "0123456789",
-    "captions": "عروض FilmScene المصحوبة بنصّ ظاهر على الشاشة"
+    "captions": "عروض FilmScene المصحوبة بنصّ ظاهر على الشاشة",
+    "event_zone": "تُعرض المواعيد بالتوقيت المحلي لولاية آيوا (التوقيت المركزي الأمريكي).",
+    "event_kinds": {
+      "musical": "مسرحية غنائية",
+      "market": "سوق",
+      "concert": "حفل موسيقي",
+      "storytime": "قراءة قصص للأطفال",
+      "festival": "مهرجان",
+      "play": "مسرحية",
+      "comedy": "عرض كوميدي"
+    },
+    "marcus_formats": "تتوفر عروض عادية وأفلام مختارة بتقنية RealD 3D. تحقّق من صيغة العرض بجانب موعده.",
+    "marcus_format_link": "دور سينما Marcus التي توفر RealD 3D",
+    "event_admission": {
+      "ticket": "يلزم شراء تذكرة",
+      "free": "الدخول مجاني",
+      "free_ticket": "يلزم حجز تذكرة مجانية"
+    },
+    "event_claim": "تتوفر التذاكر المجانية ابتداءً من",
+    "event_check_time": "تحقّق من المواعيد لدى الجهة المنظمة"
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -337,7 +418,26 @@
       "दिसंबर {year}"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene के शो जिनमें संवाद स्क्रीन पर लिखे दिखते हैं"
+    "captions": "FilmScene के शो जिनमें संवाद स्क्रीन पर लिखे दिखते हैं",
+    "event_zone": "सभी समय आयोवा के स्थानीय समय (यूएस सेंट्रल टाइम) के अनुसार हैं।",
+    "event_kinds": {
+      "musical": "संगीत नाटक",
+      "market": "बाज़ार",
+      "concert": "संगीत कार्यक्रम",
+      "storytime": "बच्चों के लिए कहानी पाठ",
+      "festival": "उत्सव",
+      "play": "नाटक",
+      "comedy": "कॉमेडी शो"
+    },
+    "marcus_formats": "सामान्य शो के साथ कुछ फ़िल्में RealD 3D में भी दिखाई जाती हैं। शो के समय के पास उसका फ़ॉर्मैट देखें।",
+    "marcus_format_link": "RealD 3D वाले Marcus सिनेमाघर",
+    "event_admission": {
+      "ticket": "टिकट ज़रूरी है",
+      "free": "प्रवेश निःशुल्क",
+      "free_ticket": "निःशुल्क टिकट लेना ज़रूरी है"
+    },
+    "event_claim": "निःशुल्क टिकट मिलने की शुरुआत",
+    "event_check_time": "समय की पुष्टि आयोजक की वेबसाइट पर करें"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -405,7 +505,26 @@
       "{year}년 12월"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene 화면 자막 상영 일정"
+    "captions": "FilmScene 화면 자막 상영 일정",
+    "event_zone": "행사 시각은 아이오와 현지 시간(미국 중부 시간) 기준입니다.",
+    "event_kinds": {
+      "musical": "뮤지컬",
+      "market": "마켓",
+      "concert": "콘서트",
+      "storytime": "어린이 이야기 시간",
+      "festival": "축제",
+      "play": "연극",
+      "comedy": "코미디 공연"
+    },
+    "marcus_formats": "일반 상영 외에 일부 영화는 RealD 3D로도 상영합니다. 상영 시간 옆에서 형식을 확인하세요.",
+    "marcus_format_link": "RealD 3D 상영관이 있는 Marcus 영화관",
+    "event_admission": {
+      "ticket": "티켓 구매 필요",
+      "free": "무료 입장",
+      "free_ticket": "무료 티켓 예약 필요"
+    },
+    "event_claim": "무료 티켓 예약 시작",
+    "event_check_time": "정확한 시간은 주최 측 안내를 확인하세요"
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -473,7 +592,26 @@
       "tháng 12 năm {year}"
     ],
     "digits": "0123456789",
-    "captions": "Suất chiếu FilmScene có phụ đề hiển thị trên màn hình"
+    "captions": "Suất chiếu FilmScene có phụ đề hiển thị trên màn hình",
+    "event_zone": "Giờ sự kiện là giờ địa phương tại Iowa (giờ miền Trung Hoa Kỳ).",
+    "event_kinds": {
+      "musical": "Nhạc kịch",
+      "market": "Chợ",
+      "concert": "Hòa nhạc",
+      "storytime": "Giờ kể chuyện cho trẻ em",
+      "festival": "Lễ hội",
+      "play": "Kịch nói",
+      "comedy": "Biểu diễn hài"
+    },
+    "marcus_formats": "Ngoài các suất chiếu thường, một số phim còn có suất RealD 3D. Xem định dạng bên cạnh giờ chiếu.",
+    "marcus_format_link": "Các rạp Marcus có RealD 3D",
+    "event_admission": {
+      "ticket": "Cần mua vé",
+      "free": "Vào cửa miễn phí",
+      "free_ticket": "Cần lấy vé miễn phí"
+    },
+    "event_claim": "Bắt đầu phát vé miễn phí",
+    "event_check_time": "Xem giờ cụ thể trên trang của ban tổ chức"
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -541,7 +679,26 @@
       "décembre {year}"
     ],
     "digits": "0123456789",
-    "captions": "Séances FilmScene avec sous-titres affichés à l’écran"
+    "captions": "Séances FilmScene avec sous-titres affichés à l’écran",
+    "event_zone": "Les horaires sont indiqués à l’heure locale de l’Iowa (heure du Centre des États-Unis).",
+    "event_kinds": {
+      "musical": "Comédie musicale",
+      "market": "Marché",
+      "concert": "Concert",
+      "storytime": "Heure du conte pour enfants",
+      "festival": "Festival",
+      "play": "Pièce de théâtre",
+      "comedy": "Spectacle humoristique"
+    },
+    "marcus_formats": "Les cinémas proposent des séances classiques et certains films en RealD 3D. Le format figure à côté de l’horaire.",
+    "marcus_format_link": "Cinémas Marcus équipés de RealD 3D",
+    "event_admission": {
+      "ticket": "Billet obligatoire",
+      "free": "Entrée gratuite",
+      "free_ticket": "Billet gratuit à réserver"
+    },
+    "event_claim": "Réservation des billets gratuits à partir du",
+    "event_check_time": "Vérifiez les horaires auprès de l’organisateur"
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -609,7 +766,26 @@
       "ডিসেম্বর {year}"
     ],
     "digits": "০১২৩৪৫৬৭৮৯",
-    "captions": "FilmScene-এ পর্দায় ক্যাপশনসহ প্রদর্শনী"
+    "captions": "FilmScene-এ পর্দায় ক্যাপশনসহ প্রদর্শনী",
+    "event_zone": "অনুষ্ঠানের সময় আইওয়ার স্থানীয় সময় অনুযায়ী দেওয়া হয়েছে (যুক্তরাষ্ট্রের কেন্দ্রীয় সময়)।",
+    "event_kinds": {
+      "musical": "সংগীতনাট্য",
+      "market": "বাজার",
+      "concert": "সংগীতানুষ্ঠান",
+      "storytime": "শিশুদের গল্প শোনার আসর",
+      "festival": "উৎসব",
+      "play": "নাটক",
+      "comedy": "কমেডি শো"
+    },
+    "marcus_formats": "সাধারণ প্রদর্শনীর পাশাপাশি কিছু ছবি RealD 3D-তেও দেখানো হয়। সময়ের পাশে প্রদর্শনীর ধরন দেখুন।",
+    "marcus_format_link": "যেসব Marcus প্রেক্ষাগৃহে RealD 3D আছে",
+    "event_admission": {
+      "ticket": "টিকিট প্রয়োজন",
+      "free": "বিনামূল্যে প্রবেশ",
+      "free_ticket": "বিনামূল্যের টিকিট নিতে হবে"
+    },
+    "event_claim": "বিনামূল্যের টিকিট পাওয়া যাবে",
+    "event_check_time": "সময় জানতে আয়োজকের ওয়েবসাইট দেখুন"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -677,7 +853,26 @@
       "dezembro de {year}"
     ],
     "digits": "0123456789",
-    "captions": "Sessões da FilmScene com legendas na tela"
+    "captions": "Sessões da FilmScene com legendas na tela",
+    "event_zone": "Os horários seguem a hora local de Iowa (fuso central dos Estados Unidos).",
+    "event_kinds": {
+      "musical": "Teatro musical",
+      "market": "Feira",
+      "concert": "Concerto",
+      "storytime": "Hora do conto para crianças",
+      "festival": "Festival",
+      "play": "Peça de teatro",
+      "comedy": "Espetáculo de comédia"
+    },
+    "marcus_formats": "Há sessões convencionais e alguns filmes em RealD 3D. Confira o formato ao lado do horário da sessão.",
+    "marcus_format_link": "Cinemas Marcus com RealD 3D",
+    "event_admission": {
+      "ticket": "Ingresso obrigatório",
+      "free": "Entrada gratuita",
+      "free_ticket": "É preciso retirar um ingresso gratuito"
+    },
+    "event_claim": "Ingressos gratuitos disponíveis a partir de",
+    "event_check_time": "Consulte o horário no site do organizador"
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -745,6 +940,25 @@
       "Desemba {year}"
     ],
     "digits": "0123456789",
-    "captions": "Maonyesho ya FilmScene yenye manukuu kwenye skrini"
+    "captions": "Maonyesho ya FilmScene yenye manukuu kwenye skrini",
+    "event_zone": "Saa zilizoonyeshwa ni za Iowa (saa za Kati za Marekani).",
+    "event_kinds": {
+      "musical": "Tamthilia ya muziki",
+      "market": "Soko",
+      "concert": "Tamasha la muziki",
+      "storytime": "Usomaji wa hadithi kwa watoto",
+      "festival": "Tamasha",
+      "play": "Tamthilia",
+      "comedy": "Onyesho la vichekesho"
+    },
+    "marcus_formats": "Kuna maonyesho ya kawaida na baadhi ya filamu huonyeshwa pia katika RealD 3D. Angalia aina ya onyesho kando ya saa yake.",
+    "marcus_format_link": "Sinema za Marcus zenye RealD 3D",
+    "event_admission": {
+      "ticket": "Tiketi inahitajika",
+      "free": "Kiingilio ni bure",
+      "free_ticket": "Tiketi ya bure inahitajika"
+    },
+    "event_claim": "Tiketi za bure zinapatikana kuanzia",
+    "event_check_time": "Angalia saa za tukio kwenye tovuti ya waandaaji"
   }
 }
