@@ -234,6 +234,9 @@ def explore(builder,lang):
     for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','groceries','shopping','trips','transit'):
             content=listing(entry(a['title'],a['path'],a['summary']) for a in articles(builder,lang,key))
+            if key == 'transit':
+                fare_guide = builder.get(lang, 'ride/coralville-fares')
+                content = f'<p>{link(t["transit_detail"], fare_guide["path"])}</p>' + content
         elif key=='careers':
             content=listing(entry(name,url,t[desc]) for name,desc,url in CAREERS)
         elif key=='cinema':
