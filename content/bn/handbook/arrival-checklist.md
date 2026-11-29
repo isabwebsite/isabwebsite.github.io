@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [ব্যাংক, ক্রেডিট, SSN ও কর](/bn/guides/handbook/banking-tax/)
 - [দৈনন্দিন জীবন কঠিন হয়ে গেলে কোথা থেকে শুরু করবেন](/bn/guides/practical/student-support/)
 
+## পাসপোর্ট নবায়ন, F-1 ভিসা ও ভ্রমণ
+
+যুক্তরাষ্ট্রে পড়ার সময় ভিসার মেয়াদ শেষ হলেও F-1 স্ট্যাটাস বজায় থাকলে এবং I-94 অবস্থানের অনুমতি দিলে আপনি থাকতে পারেন। পাসপোর্ট নবায়নের জন্য যে দেশ এটি দিয়েছে সেই দেশের কনস্যুলেটে যোগাযোগ করুন।
+
+আইওয়ায় চীনা সাধারণ পাসপোর্ট। 中国领事 অ্যাপে শিকাগোর চীনা কনস্যুলেট জেনারেল বেছে আবেদন করুন। অবস্থা “初审通过复审中” দেখালে নির্দেশনা অনুযায়ী প্রয়োজনীয় কাগজপত্র ডাকযোগে পাঠান।
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+কানাডা বা মেক্সিকো। সংক্ষিপ্ত সফরের পর কিছু শিক্ষার্থী মেয়াদোত্তীর্ণ মার্কিন ভিসা নিয়ে automatic visa revalidation নিয়মে যুক্তরাষ্ট্রে পুনঃপ্রবেশের আবেদন করতে পারেন। টিকিট কাটার আগে সব ট্রানজিট, তারিখ ও নাগরিকত্বভিত্তিক বিধিনিষেধ ISSS-এর সঙ্গে মিলিয়ে নিন। বিশ্ববিদ্যালয় ৩০ দিনের কম সময়ের সফরের পরামর্শ দেয়। বৈধ স্ট্যাটাস বজায় রাখুন এবং বৈধ পাসপোর্ট, I-94, ভ্রমণের বৈধ স্বাক্ষরসহ I-20 ও আর্থিক সামর্থ্যের প্রমাণ সঙ্গে রাখুন। সফরে নতুন মার্কিন ভিসার আবেদন করলে এই নিয়ম ব্যবহার করা যাবে না। গন্তব্য দেশের প্রবেশের শর্ত আলাদাভাবে দেখুন। মার্কিন সীমান্তে প্রবেশের সিদ্ধান্ত নেয় CBP।
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+পুয়ের্তো রিকো। যুক্তরাষ্ট্রের মূল ভূখণ্ড থেকে কেবল মার্কিন বিমানবন্দর হয়ে যাওয়া-আসা অভ্যন্তরীণ ভ্রমণ। F-1 স্ট্যাটাস বজায় থাকলে সাধারণত মেয়াদোত্তীর্ণ ভিসা নিয়েও যেতে পারেন। বৈধ পাসপোর্ট, I-20 ও I-94 সঙ্গে রাখুন। বিদেশে বিমান বদলালে বা ক্রুজ বিদেশি বন্দরে থামলে টিকিট কাটার আগে ISSS-কে পুরো পথ দেখান।
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← বিষয় অনুযায়ী হ্যান্ডবুক](/bn/guides/handbook/fall-2026/#section-7)
