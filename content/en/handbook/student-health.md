@@ -20,6 +20,31 @@ For international students enrolled in SHIP whose classes start in August, cover
 - [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
 - [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
 
+## Appointments and walk-in care
+
+Current students can call 319-335-8394 to book at Westlawn. Describe your symptoms and when they started. Unsure where to go? Call the Nurseline at 319-335-9704. For vaccines, TB skin tests and health sciences forms, walk into Nurse Care at IMU W300. For a minor illness or injury when a timely appointment is unavailable, check UI Health Care Quick Care wait times, walk in or reserve a spot. Call 911 for a life-threatening emergency.
+
+- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
+- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+- [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
+
+## Annual checkups and women’s health
+
+Call the same appointment number and ask for a “preventive physical.” Mention any new symptoms when booking. The student health fee generally covers routine Student Health office visits. Physicals, labs, vaccines and procedures have separate charges. Check your insurance network and expected costs.
+
+Ask for a “gynecology appointment” to discuss periods, contraception including IUDs, or STI testing. At a checkup, ask when cervical screening (a Pap test) is due based on your history.
+
+- [Student Health - Primary Care](https://studenthealth.uiowa.edu/services/primary-care)
+- [Student Health - Gynecology](https://studenthealth.uiowa.edu/services/gynecology)
+- [Student Health - Health Fee and Costs](https://studenthealth.uiowa.edu/appointments/health-fee-and-costs)
+
+## Counseling and community referrals
+
+Enrolled students can call University Counseling Service (UCS) at 319-335-7294 for an initial consultation. Most brief individual therapy courses last 3–8 sessions. If you need ongoing care, ask for a case manager’s help finding a community therapist at the consultation or during therapy. Before booking off campus, check your insurance network, copay and referral requirements.
+
+- [UCS - Brief Individual Therapy](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
+- [UCS - Community Provider Database](https://cpd.counseling.uiowa.edu/faqs.aspx)
+
 ## Resources
 
 - [Student Health](https://studenthealth.uiowa.edu/)

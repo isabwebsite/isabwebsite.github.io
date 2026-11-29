@@ -13,6 +13,17 @@ tags: Banking, credit, SSN and taxes, handbook
 related: handbook/fall-2026
 ---
 
+## Credit cards at two downtown Iowa City branches
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — For a first U.S. credit card. No annual fee and 1.5% base cash back on purchases. Chase says a combined balance of at least $250 in its checking or savings accounts can improve your approval chances.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — No annual fee and unlimited 2% cash rewards on eligible purchases. On $300 of ordinary purchases that qualify, that means $6, compared with $4.50 at 1.5%.
+
+Before visiting, ask which IDs and proof of address the branch accepts and whether the card requires an SSN or accepts an ITIN. Opening a checking account and applying for credit are separate decisions. Check the current offer before applying.
+
 ## Student cards: compare cash back on your usual spending
 
 These three cards have no annual fee. On $100 of eligible dining, 3% earns $3 and 1.5% earns $1.50. Merchant categories matter: Savor’s grocery category excludes superstores such as Walmart and Target.

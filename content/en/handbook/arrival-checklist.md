@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [Banking, credit, SSN and taxes](/en/guides/handbook/banking-tax/)
 - [Where to start when everyday life gets difficult](/en/guides/practical/student-support/)
 
+## Passports, F-1 visas and travel
+
+A visa stamp can expire while you are studying in the U.S. You may stay if you continue to maintain F-1 status and your I-94 authorizes your stay. Renew your passport through the consulate of the country that issued it.
+
+Chinese ordinary passports in Iowa. Apply through 中国领事 and select the Chinese Consulate General in Chicago. When the app shows “初审通过复审中”, follow its instructions to mail the requested documents.
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+Canada or Mexico. Some students returning from a short trip with an expired U.S. visa qualify for automatic visa revalidation. Before booking, have ISSS review the entire route, including connections, dates and nationality exclusions. Iowa advises staying under 30 days. Maintain valid status, carry your valid passport, I-94, travel-signed I-20 and proof of funding. Applying for a new U.S. visa on the trip rules out this option. Check the destination’s entry requirements separately. CBP decides admission at the U.S. border.
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+Puerto Rico. Travel between the U.S. mainland and Puerto Rico entirely via U.S. airports is domestic. Students maintaining F-1 status can generally travel with an expired visa stamp. Carry your valid passport, I-20 and I-94. For a foreign connection or cruise port, have ISSS review the international itinerary before booking.
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← Handbook by topic](/en/guides/handbook/fall-2026/#section-7)

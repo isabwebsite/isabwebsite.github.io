@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [은행·신용·SSN·세금](/ko/guides/handbook/banking-tax/)
 - [일상이 어려울 때 어디서부터 시작해야 할까요?](/ko/guides/practical/student-support/)
 
+## 여권 갱신, F-1 비자 만료와 여행
+
+미국에서 공부하는 동안 비자가 만료되어도 F-1 신분을 유지하고 I-94상 체류가 허용되면 계속 머물 수 있습니다. 여권 갱신은 발급국의 영사관에 문의하세요.
+
+아이오와에서 중국 일반여권을 갱신하려면 中国领事 앱에서 주시카고 중국 총영사관을 선택해 신청하세요. 상태가 ‘初审通过复审中’으로 바뀌면 안내에 따라 요청받은 서류를 우편으로 보내세요.
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+캐나다 또는 멕시코. 단기 여행 후 일부 학생은 자동 비자 재유효화 규정으로 만료된 미국 비자를 소지하고 재입국을 신청할 수 있습니다. 예약 전에 ISSS에 전체 경유지, 날짜, 국적별 제한을 확인하세요. 학교는 30일 미만의 일정을 안내합니다. 유효한 신분을 유지하고 유효한 여권, I-94, 유효한 여행 서명이 있는 I-20, 재정 증빙을 지참하세요. 여행 중 새 미국 비자를 신청하면 이 규정을 이용할 수 없습니다. 목적지 입국 요건은 별도로 확인하고, 미국 입국은 CBP가 결정합니다.
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+푸에르토리코. 미국 본토에서 미국 공항만 경유하여 왕복하면 국내 여행입니다. F-1 신분을 유지하면 보통 비자가 만료되어도 여행할 수 있습니다. 유효한 여권, I-20, I-94를 지참하세요. 해외 공항을 경유하거나 크루즈가 외국 항구에 들르면 예약 전에 ISSS와 국제 여정을 확인하세요.
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← 주제별 신입생 안내서](/ko/guides/handbook/fall-2026/#section-7)

@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [Benki, mikopo, SSN na kodi](/sw/guides/handbook/banking-tax/)
 - [Wapi kuanza wakati maisha ya kila siku yanakuwa magumu](/sw/guides/practical/student-support/)
 
+## Pasipoti, visa ya F-1 na safari
+
+Visa yako inaweza kuisha ukiwa unasoma Marekani. Unaweza kubaki ikiwa unadumisha hadhi ya F-1 na I-94 yako inaruhusu ukaaji. Kwa pasipoti mpya, wasiliana na ubalozi mdogo wa nchi iliyoitoa.
+
+Pasipoti ya kawaida ya China ukiwa Iowa. Tuma ombi kupitia programu ya 中国领事 na uchague Ubalozi Mdogo wa China huko Chicago. Hali ikionyesha “初审通过复审中”, fuata maagizo ya kutuma nyaraka zinazohitajika kwa posta.
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+Kanada au Meksiko. Baadhi ya wanafunzi wanaweza kuomba kuingia tena Marekani baada ya safari fupi kwa kutumia visa iliyoisha chini ya utaratibu wa automatic visa revalidation. Kabla ya kukata tiketi, pitia tarehe, vituo vya transit na vizuizi vya uraia pamoja na ISSS. Iowa inapendekeza safari ya chini ya siku 30. Dumisha hadhi halali na ubebe pasipoti halali, I-94, I-20 yenye saini halali ya kusafiri na uthibitisho wa fedha. Ukiomba visa mpya ya Marekani ukiwa safarini, huwezi kutumia utaratibu huu. Kagua pia masharti ya kuingia nchi unayoenda. CBP huamua kuhusu kuingia Marekani mpakani.
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+Puerto Rico. Safari ya kwenda na kurudi kutoka Marekani bara kupitia viwanja vya ndege vya Marekani pekee ni ya ndani. Ukiwa na hadhi halali ya F-1, kwa kawaida unaweza kusafiri visa ikiisha. Beba pasipoti halali, I-20 na I-94. Ukipitia uwanja wa ndege au bandari ya nchi nyingine kwa meli ya kitalii, pitia ratiba na ISSS kabla ya kukata tiketi.
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← Mwongozo kwa mada](/sw/guides/handbook/fall-2026/#section-7)

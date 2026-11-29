@@ -13,6 +13,17 @@ tags: 은행·신용·SSN·세금, handbook
 related: handbook/fall-2026
 ---
 
+## 아이오와시티 시내 은행 두 곳에서 신용카드 비교하기
+
+- [Chase · 105 E Burlington St](https://www.chase.com/locator/us/ia/iowa-city)
+- [Wells Fargo · 103 E College St](https://locations.wellsfargo.com/ia/iowa-city)
+
+[Chase Freedom Rise](https://creditcards.chase.com/cash-back-credit-cards/freedom/rise) — 미국에서 처음 신용카드를 만드는 사람을 위한 카드입니다. 연회비가 없고 일반 구매의 기본 캐시백은 1.5%입니다. Chase에 따르면 이 은행의 입출금·저축 계좌에 합계 250달러 이상이 있으면 승인 가능성이 높아질 수 있습니다.
+
+[Wells Fargo Active Cash](https://creditcards.wellsfargo.com/active-cash-credit-card/) — 연회비가 없고 적립 대상 구매 금액의 2%를 한도 없이 돌려받습니다. 대상 구매에 300달러를 쓰면 6달러로, 1.5%일 때의 4.50달러와 비교할 수 있습니다.
+
+방문 전에 어떤 신분증과 주소 증빙을 받는지, 해당 카드는 SSN이 필요한지 또는 ITIN으로 신청할 수 있는지 물어보세요. 입출금 계좌 개설과 신용카드 신청은 별도 절차입니다. 신청 당일의 혜택을 확인하세요.
+
 ## 학생 신용카드 캐시백 비교
 
 세 카드 모두 연회비가 없습니다. 적립 대상 식사에 100달러를 쓰면 3%는 3달러, 1.5%는 1.50달러입니다. Savor의 식료품점 범주에서는 Walmart와 Target 같은 대형 매장이 제외됩니다.

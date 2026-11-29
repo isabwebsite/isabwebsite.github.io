@@ -20,6 +20,31 @@ Para estudantes internacionais inscritos no SHIP com início das aulas em agosto
 - [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
 - [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
 
+## Agendamento e atendimento sem hora marcada
+
+Estudantes matriculados podem ligar para 319-335-8394 e marcar uma consulta em Westlawn. Descreva os sintomas e quando começaram. Em caso de dúvida, ligue para a enfermagem em 319-335-9704. A Nurse Care (IMU W300) atende sem agendamento para vacinas, testes cutâneos de tuberculose e formulários dos cursos de saúde. Para problemas leves sem consulta disponível a tempo, veja a espera na UI Health Care Quick Care e compareça ou reserve um horário. Em risco de vida, ligue para 911.
+
+- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
+- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+- [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
+
+## Exame preventivo anual e saúde ginecológica
+
+Ligue para o mesmo número de agendamento e peça um “preventive physical”. Informe sobre sintomas novos ao marcar. A taxa de saúde estudantil costuma cobrir consultas comuns na Student Health. Exames preventivos, testes de laboratório, vacinas e procedimentos têm cobranças separadas. Confirme a rede e a sua parcela dos custos com a seguradora.
+
+Peça uma “gynecology appointment” para conversar sobre menstruação, contracepção (inclusive DIU) ou testes de IST. Pergunte quando deve fazer o rastreamento do colo do útero (Papanicolau) de acordo com seu histórico.
+
+- [Student Health - Primary Care](https://studenthealth.uiowa.edu/services/primary-care)
+- [Student Health - Gynecology](https://studenthealth.uiowa.edu/services/gynecology)
+- [Student Health - Health Fee and Costs](https://studenthealth.uiowa.edu/appointments/health-fee-and-costs)
+
+## Apoio psicológico e encaminhamento fora do campus
+
+Estudantes matriculados podem ligar para o University Counseling Service (UCS) em 319-335-7294 para uma consulta inicial. A terapia individual breve costuma durar de 3 a 8 sessões. Se precisar de acompanhamento contínuo, peça ajuda para encontrar um terapeuta na comunidade desde a primeira consulta ou durante a terapia. Antes de agendar fora do campus, confirme a rede, a coparticipação e a necessidade de encaminhamento com a seguradora.
+
+- [UCS - Brief Individual Therapy](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
+- [UCS - Community Provider Database](https://cpd.counseling.uiowa.edu/faqs.aspx)
+
 ## Recursos
 
 - [Student Health](https://studenthealth.uiowa.edu/)

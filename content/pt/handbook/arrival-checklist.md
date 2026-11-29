@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [Banco, crédito, SSN e impostos](/pt/guides/handbook/banking-tax/)
 - [Por onde começar quando a vida cotidiana fica difícil](/pt/guides/practical/student-support/)
 
+## Passaporte, visto F-1 e viagens
+
+Se o visto vencer durante seus estudos nos EUA, você pode permanecer enquanto mantiver o status F-1 e o I-94 autorizar sua estadia. Para renovar o passaporte, consulte o consulado do país emissor.
+
+Passaporte comum chinês em Iowa. Solicite pelo aplicativo 中国领事 e selecione o Consulado-Geral da China em Chicago. Quando aparecer «初审通过复审中», siga as instruções para enviar os documentos pedidos pelo correio.
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+Canadá ou México. Após uma viagem curta, alguns estudantes podem solicitar a readmissão com visto americano vencido pela revalidação automática. Antes de reservar, peça ao ISSS para verificar datas, conexões e restrições por nacionalidade. Iowa orienta ficar menos de 30 dias. Mantenha seu status válido e leve passaporte válido, I-94, I-20 com assinatura de viagem válida e comprovante de recursos. Solicitar novo visto americano durante a viagem impede usar essa opção. Confira à parte os requisitos do destino. A CBP decide a admissão na fronteira americana.
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+Porto Rico. Uma viagem de ida e volta a partir dos EUA continentais que passe apenas por aeroportos americanos é doméstica. Quem mantém o status F-1 normalmente pode viajar mesmo com visto vencido. Leve passaporte válido, I-20 e I-94. Se houver conexão no exterior ou escala de cruzeiro em porto estrangeiro, consulte o ISSS antes de reservar.
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← Manual por tema](/pt/guides/handbook/fall-2026/#section-7)

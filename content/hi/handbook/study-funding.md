@@ -20,6 +20,21 @@ related: handbook/fall-2026
 - [University HR · Form I-9](https://hr.uiowa.edu/i-9)
 - [अगस्त के अंत में कक्षा शुरू होने पर बीमा](/hi/guides/handbook/student-health/)
 
+## स्नातक और स्नातकोत्तर छात्रों के लिए छात्रवृत्तियाँ
+
+- [Iowa Scholarship Portal](https://scholarships.uiowa.edu/) — स्नातक छात्र हर साल General Application भरें। फिर हर छात्रवृत्ति की पात्रता, अतिरिक्त प्रश्न और अंतिम तिथि देखें।
+- [Peace, Charlie One World Scholarship](https://international.uiowa.edu/students/other-scholarships/peace-charlie-one-world-scholarship) — यह छात्रवृत्ति UI में पूर्णकालिक स्नातक डिग्री कर रहे उन छात्रों के लिए है जिनकी शैक्षणिक स्थिति अच्छी है, जिनका F-1 या J-1 स्टेटस वैध है और जो आर्थिक आवश्यकता दिखा सकते हैं। पोर्टल से आवेदन करें। प्रकाशित अंतिम तिथियाँ वसंत सत्र के लिए 10 दिसंबर और शरद सत्र के लिए 10 जून हैं।
+- [Graduate College · Internal Fellowships](https://grad.uiowa.edu/funding/fellowships) — मास्टर और पीएचडी के छात्र पढ़ाई के चरण के अनुसार Graduate College की फ़ेलोशिप देखें। पता करें कि आवेदन कौन जमा करेगा और विभाग के समन्वयक से आंतरिक नामांकन की अंतिम तिथि पूछें।
+- [अंतरराष्ट्रीय छात्रों के लिए अन्य छात्रवृत्तियाँ](https://international.uiowa.edu/students/international-student-scholarships)
+
+## स्टडी रूम या कक्षा कैसे बुक करें
+
+- [Student Space](https://studentspace.uiowa.edu/) — अकेले पढ़ने या ऑनलाइन मीटिंग के लिए Student Space पर उपलब्ध व्यक्तिगत स्टडी रूम चुनें।
+- [Main Library · Learning Commons](https://www.lib.uiowa.edu/commons/group-spaces/) — समूह में पढ़ने के लिए HawkID से Outlook Calendar में लॉग इन करें, नया इवेंट बनाएँ और साथियों को आमंत्रित करें। Room Finder के Building फ़ील्ड में “Library Learning Commons Study Space” खोजें, कमरा चुनें और निमंत्रण भेजें। कमरे की ओर से स्वीकृति का ईमेल देखें। खाली कमरे के दरवाज़े पर लगी स्क्रीन से भी बुकिंग कर सकते हैं।
+- [Learning Commons · 2-2-2-2](https://www.lib.uiowa.edu/about/policies/group-spaces/) — Main Library के समूह कक्षों के लिए कम से कम दो छात्र चाहिए। एक छात्र सप्ताह में दो बार बुक कर सकता है। हर बुकिंग अधिकतम दो घंटे की होती है और दो सप्ताह पहले से की जा सकती है।
+- [Student Organization Events](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) — पंजीकृत छात्र संगठन का एक छात्र प्रतिनिधि अनुरोध भेजे और स्वीकृति के ईमेल की प्रतीक्षा करे। कोर्स प्रोजेक्ट के लिए अपने शिक्षक से कक्षा बुक करने को कहें। शाम को पढ़ने के लिए इस सत्र की खुली कक्षाओं की सूची देखें।
+- [Student Learning Spaces](https://classrooms.uiowa.edu/spaces/student-learning-spaces)
+
 ## उपयोगी संसाधन
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

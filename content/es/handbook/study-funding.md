@@ -20,6 +20,21 @@ Tras aceptar la oferta, contacta cuanto antes con RR. HH. de tu departamento par
 - [University HR · Form I-9](https://hr.uiowa.edu/i-9)
 - [Seguro médico si empiezas a finales de agosto](/es/guides/handbook/student-health/)
 
+## Becas de grado y de posgrado
+
+- [Iowa Scholarship Portal](https://scholarships.uiowa.edu/) — Los estudiantes de grado pueden completar la General Application cada año y revisar los requisitos, preguntas adicionales y plazos de cada beca.
+- [Peace, Charlie One World Scholarship](https://international.uiowa.edu/students/other-scholarships/peace-charlie-one-world-scholarship) — Para estudiantes de grado de UI a tiempo completo, con buen rendimiento, estatus F-1 o J-1 vigente y necesidad económica demostrable. Se solicita en el portal. Los plazos publicados son el 10 de diciembre para primavera y el 10 de junio para otoño.
+- [Graduate College · Internal Fellowships](https://grad.uiowa.edu/funding/fellowships) — Los estudiantes de maestría y doctorado pueden buscar becas del Graduate College por etapa de estudios. Comprueba quién presenta la solicitud y consulta a tu programa sobre el plazo interno de nominación.
+- [Más becas para estudiantes internacionales](https://international.uiowa.edu/students/international-student-scholarships)
+
+## Cómo reservar una sala de estudio o un aula
+
+- [Student Space](https://studentspace.uiowa.edu/) — Para estudiar a solas o asistir a una reunión en línea, elige una sala individual disponible en Student Space.
+- [Main Library · Learning Commons](https://www.lib.uiowa.edu/commons/group-spaces/) — Para estudiar en grupo, entra en Outlook Calendar con tu HawkID, crea un evento e invita al grupo. En Room Finder, busca “Library Learning Commons Study Space” en Building, selecciona una sala y envía la invitación. Espera el correo de aceptación de la sala. También puedes reservar una sala libre en la pantalla de la puerta.
+- [Learning Commons · 2-2-2-2](https://www.lib.uiowa.edu/about/policies/group-spaces/) — Las salas de grupo de Main Library requieren al menos dos estudiantes. Cada estudiante puede hacer dos reservas por semana, de hasta dos horas cada una y con hasta dos semanas de antelación.
+- [Student Organization Events](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) — Para una organización estudiantil registrada, un representante presenta la solicitud y espera el correo de aprobación. Para un proyecto de clase, pide al docente que solicite el aula. Para estudiar por la tarde, consulta la lista de aulas abiertas este semestre.
+- [Student Learning Spaces](https://classrooms.uiowa.edu/spaces/student-learning-spaces)
+
 ## Recursos
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

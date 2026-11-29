@@ -20,6 +20,31 @@ related: handbook/fall-2026
 - [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
 - [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
 
+## حجز موعد والرعاية دون موعد
+
+يمكن للطلاب المسجلين الاتصال بالرقم 319-335-8394 لحجز موعد في Westlawn. اذكر الأعراض ومتى بدأت. إذا لم تعرف أين تذهب، فاتصل بخط التمريض 319-335-9704. تستقبل عيادة Nurse Care في IMU W300 الطلاب دون موعد للتطعيمات وفحوص السل الجلدية والمساعدة في استمارات التخصصات الصحية. للمرض أو الإصابة البسيطة عند تعذر الحصول على موعد قريب، راجع مدة الانتظار في UI Health Care Quick Care ثم توجّه مباشرة أو احجز دوراً. اتصل بالرقم 911 في حالات الطوارئ المهددة للحياة.
+
+- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
+- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+- [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
+
+## الفحص السنوي وصحة المرأة
+
+اطلب «preventive physical» عند الاتصال برقم المواعيد نفسه، واذكر أي أعراض جديدة عند الحجز. تغطي رسوم صحة الطلاب عادةً تكلفة الاستشارة العادية في Student Health. للفحوص الوقائية والتحاليل واللقاحات والإجراءات رسوم منفصلة. تحقق من شبكة التأمين والمبلغ الذي ستدفعه.
+
+اطلبي «gynecology appointment» لمناقشة الدورة الشهرية أو وسائل منع الحمل بما فيها اللولب أو فحوص العدوى المنقولة جنسياً. اسألي عن موعد فحص عنق الرحم (Pap test) المناسب بناءً على تاريخك الصحي.
+
+- [Student Health - Primary Care](https://studenthealth.uiowa.edu/services/primary-care)
+- [Student Health - Gynecology](https://studenthealth.uiowa.edu/services/gynecology)
+- [Student Health - Health Fee and Costs](https://studenthealth.uiowa.edu/appointments/health-fee-and-costs)
+
+## الإرشاد النفسي والإحالة إلى معالج خارج الجامعة
+
+يمكن للطلاب المسجلين الاتصال بخدمة University Counseling Service ‏(UCS) على 319-335-7294 لطلب استشارة أولية. يتلقى معظم الطلاب من 3 إلى 8 جلسات من العلاج الفردي القصير. إذا احتجت إلى متابعة أطول، يمكنك طلب مساعدة منسق الحالات في إيجاد معالج خارج الجامعة منذ الاستشارة الأولى أو خلال العلاج. قبل الحجز اسأل شركة التأمين عن شبكة المعالجين والمبلغ المستحق لكل جلسة وما إذا كانت الإحالة مطلوبة.
+
+- [UCS - Brief Individual Therapy](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
+- [UCS - Community Provider Database](https://cpd.counseling.uiowa.edu/faqs.aspx)
+
 ## روابط وموارد
 
 - [Student Health](https://studenthealth.uiowa.edu/)
