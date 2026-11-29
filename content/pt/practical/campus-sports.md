@@ -6,7 +6,7 @@ category: weekend
 title: Encontre uma maneira de se movimentar que se adapte à sua semana
 summary: Encontre o prédio certo, verifique sua associação, faça as malas para um mergulho ou aula e entenda a inscrição separada para esportes internos.
 takeaway: Encontre o prédio certo, verifique sua associação, faça as malas para um mergulho ou aula e entenda a inscrição separada para esportes internos.
-edited: 2026-11-06
+edited: 2026-11-29
 checked: 2026-10-18
 site: ISAB · Notas de recreação no campus
 url: https://recserv.uiowa.edu/
@@ -90,11 +90,11 @@ Se uma máquina, página de reservas ou mensagem de elegibilidade não estiver c
 
 ## Fontes e links úteis
 
-- [CRWC · Instalações e horários / 场馆与时间](https://recserv.uiowa.edu/campus-recreation-wellness-center)
-- [Field House · Tribunais e localização / 球场与位置](https://recserv.uiowa.edu/field-house)
-- [Recreação · Associações / 会员与费用](https://recserv.uiowa.edu/memberships)
-- [Recreação · Aplicativo oficial / 官方 App](https://recserv.uiowa.edu/RecServApp)
-- [Esportes aquáticos · Horários da piscina / 泳池时间与课程](https://recserv.uiowa.edu/aquatics)
-- [Fitness em grupo · Participação / 团课参加规则](https://recserv.uiowa.edu/groupfit)
-- [Desportos Internos · Inscrições e taxas / 比赛报名与费用](https://recserv.uiowa.edu/intramural-sports)
-- [Clubes Esportivos · Active Directory / 体育社团目录](https://recserv.uiowa.edu/sport-clubs)
+- [CRWC · Instalações e horários](https://recserv.uiowa.edu/campus-recreation-wellness-center)
+- [Field House · Tribunais e localização](https://recserv.uiowa.edu/field-house)
+- [Recreação · Associações](https://recserv.uiowa.edu/memberships)
+- [Recreação · Aplicativo oficial](https://recserv.uiowa.edu/RecServApp)
+- [Esportes aquáticos · Horários da piscina](https://recserv.uiowa.edu/aquatics)
+- [Fitness em grupo · Participação](https://recserv.uiowa.edu/groupfit)
+- [Desportos Internos · Inscrições e taxas](https://recserv.uiowa.edu/intramural-sports)
+- [Clubes Esportivos · Active Directory](https://recserv.uiowa.edu/sport-clubs)
