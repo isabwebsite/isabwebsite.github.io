@@ -37,7 +37,7 @@ Localiza tu destino y cada estacionamiento en el mapa interactivo oficial antes 
 - [Abra el mapa interactivo de estacionamiento del campus](https://experience.arcgis.com/experience/2fe7b2488d43433cb387e72238f96152)
 - [Tabla de tarifas de permisos para estudiantes](https://transportation.uiowa.edu/parking-rates)
 
-## Estacionamiento 85 · Hawkeye: precio más bajo para quienes se desplazan diariamente, con opción de transporte en autobús
+## Lote 85 (Hawkeye): el permiso más económico para ir a clase y seguir en autobús
 
 El estacionamiento para quienes se desplazan diariamente en Hawkeye se encuentra en 3350 Hawkeye Park Road, aproximadamente a dos millas al oeste del campus principal. El amplio sitio incluye espacios para quienes se desplazan diariamente en el Lote 85 y espacios de almacenamiento en el Lote 39. El estacionamiento para quienes se desplazan diariamente se encuentra al norte y el almacenamiento al oeste. Utilice el mapa de asignación y las señales para llegar a la sección correspondiente a su producto.
 
@@ -77,7 +77,7 @@ Es importante tener en cuenta la información oficial sobre los requisitos de el
 - [Lea la información sobre los requisitos de elegibilidad para estudiantes de Hancher](https://transportation.uiowa.edu/parking/student-parking/student-hancher-permit)
 - [Horarios del servicio de la 54 Hancher–Newton Road](https://transportation.uiowa.edu/cambus/routes/54-hancher-newton-road)
 
-## ¿Vive en una residencia universitaria? Consulte las opciones de almacenamiento y los productos específicos para residencias.
+## Dónde dejar el coche si vives en una residencia universitaria
 
 Si su auto de residencia se usa principalmente para compras y viajes, compare las opciones de almacenamiento y el trayecto para recogerlo. El estacionamiento Hawkeye Storage Lot 39 requiere residencia universitaria vigente. Esa elegibilidad finaliza cuando te mudas. Se compra por separado del estacionamiento para viajeros del Lote 85, aunque ambos se encuentran en el mismo gran complejo.
 

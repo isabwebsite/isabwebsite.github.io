@@ -74,7 +74,7 @@ Los enlaces de manuales antiguos pueden dirigir a un calendario independiente de
 - [Preguntas frecuentes del Centro de Escritura · Qué llevar y apoyo para presentaciones](https://writingcenter.uiowa.edu/services/frequently-asked-questions)
 - [Antiguo Centro de Oratoria · Aviso sobre el traslado](https://uiowa.mywconline.net/)
 
-## ¿Tienes un contrato de arrendamiento u otra pregunta legal? Solicita una consulta con los Servicios Legales Estudiantiles
+## Student Legal Services: consultas sobre alquileres y otros asuntos legales
 
 Los Servicios Legales Estudiantiles ofrecen a los estudiantes matriculados consultas gratuitas con abogados colegiados, tanto presenciales como por Zoom. En su página de citas, debes enviar un correo electrónico a student-legal@uiowa.edu con una descripción del problema y tu número de identificación estudiantil, y luego completar el proceso de admisión. Puedes proporcionar contratos de arrendamiento, mensajes o fotografías relevantes directamente al servicio antes de la reunión.
 

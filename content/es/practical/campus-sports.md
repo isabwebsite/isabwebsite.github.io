@@ -72,7 +72,7 @@ Los precios de membresía publicados son de $30 por un semestre de otoño o prim
 
 - [Listado de deportes, entrada a IMLeagues y opciones de membresía](https://recserv.uiowa.edu/intramural-sports)
 
-## Clubes deportivos: contacta directamente con el club para obtener información sobre entrenamientos y compromiso.
+## Clubes deportivos: horarios de entrenamiento y cuánto tiempo hay que dedicarles
 
 Un club deportivo es una organización estudiantil que practica, compite o realiza actividades recreativas en conjunto. Muchos compiten contra clubes de otras universidades; otros se centran en el aprendizaje y la participación social. El directorio de clubes activos es un buen punto de partida para deportes como el bádminton o un equipo deportivo. Consulta la ficha del club y pregunta sobre la inscripción para principiantes, las pruebas de selección, las cuotas, el equipamiento, los desplazamientos y el horario de entrenamiento.
 
