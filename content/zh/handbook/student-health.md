@@ -20,6 +20,31 @@ related: handbook/fall-2026
 - [University Benefits · International Students](https://hr.uiowa.edu/benefits/ui-student-insurance/international-student-benefits)
 - [University Benefits · Employed Graduate Students](https://hr.uiowa.edu/benefits/ui-student-insurance/employed-grad-benefits)
 
+## 看病要预约吗？哪里可以 walk-in？
+
+在读学生看普通门诊，打 319-335-8394 约 Westlawn，说明症状和持续时间。拿不准该去哪儿，可以先打护士热线 319-335-9704。IMU W300 的 Nurse Care 免预约，可打疫苗、做 TB 皮试和办理健康专业表格。遇到轻病轻伤、当天约不到时，可以查 UI Health Care Quick Care 的等候时间，直接到诊或在线留位。危及生命时打 911。
+
+- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
+- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+- [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
+
+## 年度体检与女性健康
+
+打同一预约电话，说 “I’d like to schedule a preventive physical.” 如果也有新症状，预约时一起说明。学生健康费通常涵盖 Student Health 的普通问诊；体检、化验、疫苗和操作会单独计费，先向保险公司确认网络和自付金额。
+
+预约妇科可以说 “I’d like a gynecology appointment.” 可咨询月经问题、避孕药、宫内节育器（IUD）及性传播感染检测。年度体检时可以问上次筛查记录是否提示今年该做宫颈筛查（Pap test）。
+
+- [Student Health - Primary Care](https://studenthealth.uiowa.edu/services/primary-care)
+- [Student Health - Gynecology](https://studenthealth.uiowa.edu/services/gynecology)
+- [Student Health - Health Fee and Costs](https://studenthealth.uiowa.edu/appointments/health-fee-and-costs)
+
+## 心理咨询与社区转介
+
+在读学生可打 319-335-7294 约 University Counseling Service（UCS）初评。短期个体咨询多数为 3–8 次；需要持续支持时，初评或咨询过程中就可以请 case manager 帮忙联系社区治疗师。预约校外服务前，向保险公司确认治疗师是否在网络内、每次自付多少、是否需要转诊。
+
+- [UCS - Brief Individual Therapy](https://counseling.uiowa.edu/clinical-services/brief-individual-therapy)
+- [UCS - Community Provider Database](https://cpd.counseling.uiowa.edu/faqs.aspx)
+
 ## 办理入口与延伸阅读
 
 - [Student Health](https://studenthealth.uiowa.edu/)

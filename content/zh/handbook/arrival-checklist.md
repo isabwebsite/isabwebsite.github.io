@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [银行、信用记录、SSN 与报税](/zh/guides/handbook/banking-tax/)
 - [生活卡住的时候，去哪里找帮助？](/zh/guides/practical/student-support/)
 
+## 护照换发、F-1 签证到期和旅行
+
+人在美国，护照上的签证贴纸到期后，只要持续维持 F-1 身份、I-94 仍允许停留，就可以继续在美学习。护照快到期时，向签发国驻美使领馆办理换发。
+
+在爱荷华换发中国普通护照。先在“中国领事”App 选择中国驻芝加哥总领馆并提交申请。等状态显示“初审通过复审中”，再按通知把指定纸质材料寄到总领馆。
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+去加拿大或墨西哥。持过期美签到其中一国短途旅行后，部分学生可凭 Automatic Visa Revalidation 申请返美。订票前让 ISSS 核对国籍、往返日期和所有经停地；学校建议行程少于 30 天。须维持有效身份，携带有效护照、I-94、带有效旅行签字的 I-20 和资金证明。在国外申请新的美国签证后，本次返程就不能使用这项规则。入境加拿大或墨西哥所需的签证另查，返美由 CBP 在口岸决定。
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+去波多黎各。美国本土往返波多黎各、全程只经美国机场，属于美国境内行程。维持 F-1 身份的学生通常可以持过期签证贴纸出行，随身带有效护照、I-20 和 I-94。若航班在外国转机，或邮轮停靠外国港口，订票前请 ISSS 按国际行程核对。
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← 按主题查新生手册](/zh/guides/handbook/fall-2026/#section-7)
