@@ -43,7 +43,7 @@
     "dining_detail": "Restaurants and cafés",
     "shopping_detail": "Grocery stores and shopping guides",
     "cinema_detail": "Theaters, showtimes and student prices",
-    "events_detail": "What’s on in all three cities",
+    "events_detail": "Broadway tours, home games and events across the three cities",
     "careers_detail": "From Handshake to Grad Success",
     "trips_detail": "Davenport and other nearby stops",
     "transit_detail": "Buses, bikes and airport rides",
@@ -65,7 +65,37 @@
       "December {year}"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene screenings with on-screen captions"
+    "captions": "FilmScene screenings with on-screen captions",
+    "event_zone": "Times are local to Iowa (U.S. Central Time).",
+    "event_kinds": {
+      "musical": "Musical",
+      "market": "Market",
+      "concert": "Concert",
+      "storytime": "Storytime for children",
+      "festival": "Festival",
+      "play": "Play",
+      "comedy": "Comedy show",
+      "broadway": "Touring Broadway shows",
+      "women_basketball": "Women’s basketball",
+      "men_basketball": "Men’s basketball"
+    },
+    "marcus_formats": "Standard screenings and selected films in RealD 3D. Check the format beside the showtime.",
+    "marcus_format_link": "Marcus locations with RealD 3D",
+    "event_admission": {
+      "ticket": "Ticket required",
+      "free": "Free admission",
+      "free_ticket": "Free ticket required"
+    },
+    "event_claim": "Free tickets available from",
+    "event_check_time": "Check times with the organizer",
+    "broadway": "Touring Broadway shows",
+    "sports": "Home games",
+    "ticket_link": "Official tickets",
+    "student_sports": "UI students need a paid ticket for men’s and women’s basketball. Check student ticket availability before choosing a game.",
+    "student_portal": "Hawkeye student tickets",
+    "student_balcony": "Student and youth tickets are US${price} for a limited number of upper-balcony seats. Fees may apply.",
+    "calendar_months": "Jump to a month",
+    "calendar_empty": "No events in this category are listed for this month yet."
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -111,7 +141,7 @@
     "dining_detail": "附近的餐厅与咖啡馆",
     "shopping_detail": "买菜地点和购物教程",
     "cinema_detail": "影院、放映类型和学生票价",
-    "events_detail": "三座城市的每月活动",
+    "events_detail": "百老汇巡演、主场球赛和三城活动",
     "careers_detail": "从 Handshake 到 Grad Success",
     "trips_detail": "Davenport 和周边目的地",
     "transit_detail": "公交、骑行和机场接送",
@@ -133,7 +163,42 @@
       "{year}年12月"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene 公开字幕场次"
+    "captions": "FilmScene 公开字幕场次",
+    "event_zone": "活动时间均为爱荷华当地时间（美国中部时间）。",
+    "event_kinds": {
+      "musical": "音乐剧",
+      "market": "市集",
+      "concert": "音乐会",
+      "storytime": "儿童故事会",
+      "festival": "节庆活动",
+      "play": "话剧",
+      "comedy": "喜剧演出",
+      "broadway": "百老汇巡演",
+      "women_basketball": "女子篮球",
+      "men_basketball": "男子篮球"
+    },
+    "marcus_formats": "有普通场次，部分影片另有 RealD 3D 场。选票时可在场次旁查看放映格式。",
+    "marcus_format_link": "查看提供 RealD 3D 的 Marcus 影院",
+    "home_phrases": [
+      "爱荷华大学",
+      "留学生",
+      "生活指南"
+    ],
+    "event_admission": {
+      "ticket": "需购票",
+      "free": "免费入场",
+      "free_ticket": "免费，需领票"
+    },
+    "event_claim": "免费领票开放时间",
+    "event_check_time": "具体时间请查看主办方页面",
+    "broadway": "百老汇巡演",
+    "sports": "主场球赛",
+    "ticket_link": "官方购票",
+    "student_sports": "爱荷华大学学生看男篮和女篮都需要买票。选场次前可以先查学生票还有没有。",
+    "student_portal": "Hawkeyes 学生票入口",
+    "student_balcony": "学生和青少年票每张 {price} 美元，仅限上层楼座，数量有限，可能另收手续费。",
+    "calendar_months": "选择月份",
+    "calendar_empty": "本月暂未收录这类活动。"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -179,7 +244,7 @@
     "dining_detail": "Restaurantes y cafeterías",
     "shopping_detail": "Supermercados y guías de compra",
     "cinema_detail": "Salas, películas y tarifas para estudiantes",
-    "events_detail": "La agenda de las tres ciudades",
+    "events_detail": "Giras de Broadway, partidos en casa y actividades en las tres ciudades",
     "careers_detail": "De Handshake a Grad Success",
     "trips_detail": "Davenport y otros destinos cercanos",
     "transit_detail": "Autobuses, bicicletas y traslados al aeropuerto",
@@ -201,7 +266,37 @@
       "diciembre de {year}"
     ],
     "digits": "0123456789",
-    "captions": "Sesiones de FilmScene con subtítulos en pantalla"
+    "captions": "Sesiones de FilmScene con subtítulos en pantalla",
+    "event_zone": "Los horarios corresponden a la hora local de Iowa (hora central de EE. UU.).",
+    "event_kinds": {
+      "musical": "Teatro musical",
+      "market": "Mercado",
+      "concert": "Concierto",
+      "storytime": "Cuentacuentos infantil",
+      "festival": "Festival",
+      "play": "Obra de teatro",
+      "comedy": "Espectáculo de comedia",
+      "broadway": "Giras de Broadway",
+      "women_basketball": "Baloncesto femenino",
+      "men_basketball": "Baloncesto masculino"
+    },
+    "marcus_formats": "Hay funciones en formato estándar y algunas películas en RealD 3D. Consulta el formato junto al horario.",
+    "marcus_format_link": "Cines Marcus con RealD 3D",
+    "event_admission": {
+      "ticket": "Se requiere entrada",
+      "free": "Entrada gratuita",
+      "free_ticket": "Se requiere entrada gratuita"
+    },
+    "event_claim": "Entradas gratuitas disponibles desde",
+    "event_check_time": "Consulta el horario en la web del organizador",
+    "broadway": "Giras de Broadway",
+    "sports": "Partidos en casa",
+    "ticket_link": "Comprar entradas oficiales",
+    "student_sports": "El alumnado de la Universidad de Iowa necesita una entrada de pago para el baloncesto masculino y femenino. Consulta la disponibilidad de entradas para estudiantes antes de elegir un partido.",
+    "student_portal": "Entradas de los Hawkeyes para estudiantes",
+    "student_balcony": "Las entradas para estudiantes y jóvenes cuestan {price} dólares y solo se ofrecen en el balcón superior. Hay pocas localidades y pueden aplicarse cargos adicionales.",
+    "calendar_months": "Elegir un mes",
+    "calendar_empty": "Todavía no hay actividades de esta categoría para este mes."
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -247,7 +342,7 @@
     "dining_detail": "مطاعم ومقاهٍ قريبة",
     "shopping_detail": "متاجر البقالة وأدلة التسوق",
     "cinema_detail": "دور السينما والأفلام وتذاكر الطلاب",
-    "events_detail": "برنامج الفعاليات في المدن الثلاث",
+    "events_detail": "عروض برودواي ومباريات على أرض الفريق وفعاليات في المدن الثلاث",
     "careers_detail": "من Handshake إلى Grad Success",
     "trips_detail": "دافنبورت ووجهات أخرى قريبة",
     "transit_detail": "الحافلات والدراجات والنقل من المطار",
@@ -269,7 +364,37 @@
       "ديسمبر {year}"
     ],
     "digits": "0123456789",
-    "captions": "عروض FilmScene المصحوبة بنصّ ظاهر على الشاشة"
+    "captions": "عروض FilmScene المصحوبة بنصّ ظاهر على الشاشة",
+    "event_zone": "تُعرض المواعيد بالتوقيت المحلي لولاية آيوا (التوقيت المركزي الأمريكي).",
+    "event_kinds": {
+      "musical": "مسرحية غنائية",
+      "market": "سوق",
+      "concert": "حفل موسيقي",
+      "storytime": "قراءة قصص للأطفال",
+      "festival": "مهرجان",
+      "play": "مسرحية",
+      "comedy": "عرض كوميدي",
+      "broadway": "عروض برودواي المتجولة",
+      "women_basketball": "كرة السلة للسيدات",
+      "men_basketball": "كرة السلة للرجال"
+    },
+    "marcus_formats": "تتوفر عروض عادية وأفلام مختارة بتقنية RealD 3D. تحقّق من صيغة العرض بجانب موعده.",
+    "marcus_format_link": "دور سينما Marcus التي توفر RealD 3D",
+    "event_admission": {
+      "ticket": "يلزم شراء تذكرة",
+      "free": "الدخول مجاني",
+      "free_ticket": "يلزم حجز تذكرة مجانية"
+    },
+    "event_claim": "تتوفر التذاكر المجانية ابتداءً من",
+    "event_check_time": "تحقّق من المواعيد لدى الجهة المنظمة",
+    "broadway": "عروض برودواي المتجولة",
+    "sports": "مباريات على أرض الفريق",
+    "ticket_link": "شراء التذاكر من الجهة الرسمية",
+    "student_sports": "يحتاج طلاب جامعة آيوا إلى شراء تذكرة لحضور مباريات كرة السلة للرجال والسيدات. تحقّق من توافر تذاكر الطلاب قبل اختيار المباراة.",
+    "student_portal": "تذاكر هوك آيز للطلاب",
+    "student_balcony": "سعر التذكرة للطلاب واليافعين {price} دولارًا، وهي متاحة لعدد محدود من مقاعد الشرفة العلوية فقط. قد تُضاف رسوم.",
+    "calendar_months": "اختر الشهر",
+    "calendar_empty": "لا توجد فعاليات مدرجة ضمن هذه الفئة لهذا الشهر حتى الآن."
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -315,7 +440,7 @@
     "dining_detail": "आस-पास के रेस्तराँ और कैफ़े",
     "shopping_detail": "किराने की दुकानें और खरीदारी के सुझाव",
     "cinema_detail": "सिनेमाघर, फ़िल्में और छात्र टिकट",
-    "events_detail": "तीनों शहरों के कार्यक्रम",
+    "events_detail": "ब्रॉडवे शो, घरेलू मैच और तीनों शहरों के कार्यक्रम",
     "careers_detail": "Handshake से Grad Success तक",
     "trips_detail": "डेवनपोर्ट और आस-पास की जगहें",
     "transit_detail": "बस, साइकिल और हवाई अड्डे से यात्रा",
@@ -337,7 +462,37 @@
       "दिसंबर {year}"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene के शो जिनमें संवाद स्क्रीन पर लिखे दिखते हैं"
+    "captions": "FilmScene के शो जिनमें संवाद स्क्रीन पर लिखे दिखते हैं",
+    "event_zone": "सभी समय आयोवा के स्थानीय समय (यूएस सेंट्रल टाइम) के अनुसार हैं।",
+    "event_kinds": {
+      "musical": "संगीत नाटक",
+      "market": "बाज़ार",
+      "concert": "संगीत कार्यक्रम",
+      "storytime": "बच्चों के लिए कहानी पाठ",
+      "festival": "उत्सव",
+      "play": "नाटक",
+      "comedy": "कॉमेडी शो",
+      "broadway": "ब्रॉडवे के टूरिंग शो",
+      "women_basketball": "महिला बास्केटबॉल",
+      "men_basketball": "पुरुष बास्केटबॉल"
+    },
+    "marcus_formats": "सामान्य शो के साथ कुछ फ़िल्में RealD 3D में भी दिखाई जाती हैं। शो के समय के पास उसका फ़ॉर्मैट देखें।",
+    "marcus_format_link": "RealD 3D वाले Marcus सिनेमाघर",
+    "event_admission": {
+      "ticket": "टिकट ज़रूरी है",
+      "free": "प्रवेश निःशुल्क",
+      "free_ticket": "निःशुल्क टिकट लेना ज़रूरी है"
+    },
+    "event_claim": "निःशुल्क टिकट मिलने की शुरुआत",
+    "event_check_time": "समय की पुष्टि आयोजक की वेबसाइट पर करें",
+    "broadway": "ब्रॉडवे के टूरिंग शो",
+    "sports": "घरेलू मैच",
+    "ticket_link": "आधिकारिक टिकट खरीदें",
+    "student_sports": "आयोवा विश्वविद्यालय के छात्रों को पुरुष और महिला बास्केटबॉल मैच देखने के लिए टिकट खरीदना होता है। मैच चुनने से पहले छात्र टिकट की उपलब्धता देखें।",
+    "student_portal": "हॉकआइज़ के छात्र टिकट",
+    "student_balcony": "छात्रों और युवाओं के लिए टिकट {price} अमेरिकी डॉलर का है। इस दर पर केवल ऊपरी बालकनी की कुछ सीटें उपलब्ध हैं। अतिरिक्त शुल्क लग सकता है।",
+    "calendar_months": "महीना चुनें",
+    "calendar_empty": "इस महीने के लिए इस श्रेणी में अभी कोई कार्यक्रम दर्ज नहीं है।"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -383,7 +538,7 @@
     "dining_detail": "주변 식당과 카페",
     "shopping_detail": "식료품점과 장보기 안내",
     "cinema_detail": "영화관, 상영작과 학생 요금",
-    "events_detail": "세 도시의 행사 일정",
+    "events_detail": "브로드웨이 투어 공연, 홈경기, 세 도시의 행사",
     "careers_detail": "Handshake부터 Grad Success까지",
     "trips_detail": "대번포트와 가까운 여행지",
     "transit_detail": "버스, 자전거와 공항 교통편",
@@ -405,7 +560,37 @@
       "{year}년 12월"
     ],
     "digits": "0123456789",
-    "captions": "FilmScene 화면 자막 상영 일정"
+    "captions": "FilmScene 화면 자막 상영 일정",
+    "event_zone": "행사 시각은 아이오와 현지 시간(미국 중부 시간) 기준입니다.",
+    "event_kinds": {
+      "musical": "뮤지컬",
+      "market": "마켓",
+      "concert": "콘서트",
+      "storytime": "어린이 이야기 시간",
+      "festival": "축제",
+      "play": "연극",
+      "comedy": "코미디 공연",
+      "broadway": "브로드웨이 투어 공연",
+      "women_basketball": "여자 농구",
+      "men_basketball": "남자 농구"
+    },
+    "marcus_formats": "일반 상영 외에 일부 영화는 RealD 3D로도 상영합니다. 상영 시간 옆에서 형식을 확인하세요.",
+    "marcus_format_link": "RealD 3D 상영관이 있는 Marcus 영화관",
+    "event_admission": {
+      "ticket": "티켓 구매 필요",
+      "free": "무료 입장",
+      "free_ticket": "무료 티켓 예약 필요"
+    },
+    "event_claim": "무료 티켓 예약 시작",
+    "event_check_time": "정확한 시간은 주최 측 안내를 확인하세요",
+    "broadway": "브로드웨이 투어 공연",
+    "sports": "홈경기",
+    "ticket_link": "공식 예매",
+    "student_sports": "아이오와 대학교 학생도 남녀 농구 경기를 보려면 유료 티켓이 필요합니다. 경기를 고르기 전에 학생 티켓이 남아 있는지 확인하세요.",
+    "student_portal": "호크아이즈 학생 티켓",
+    "student_balcony": "학생·청소년 티켓은 {price}달러이며 상층 발코니의 일부 좌석에만 적용됩니다. 수수료가 추가될 수 있습니다.",
+    "calendar_months": "월 선택",
+    "calendar_empty": "이번 달에는 이 분류에 등록된 행사가 아직 없습니다."
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -451,7 +636,7 @@
     "dining_detail": "Nhà hàng và quán cà phê",
     "shopping_detail": "Cửa hàng thực phẩm và hướng dẫn mua sắm",
     "cinema_detail": "Rạp phim, suất chiếu và giá vé sinh viên",
-    "events_detail": "Lịch sự kiện của ba thành phố",
+    "events_detail": "Nhạc kịch Broadway lưu diễn, các trận sân nhà và sự kiện ở cả ba thành phố",
     "careers_detail": "Từ Handshake đến Grad Success",
     "trips_detail": "Davenport và các điểm đến lân cận",
     "transit_detail": "Xe buýt, xe đạp và đi lại từ sân bay",
@@ -473,7 +658,37 @@
       "tháng 12 năm {year}"
     ],
     "digits": "0123456789",
-    "captions": "Suất chiếu FilmScene có phụ đề hiển thị trên màn hình"
+    "captions": "Suất chiếu FilmScene có phụ đề hiển thị trên màn hình",
+    "event_zone": "Giờ sự kiện là giờ địa phương tại Iowa (giờ miền Trung Hoa Kỳ).",
+    "event_kinds": {
+      "musical": "Nhạc kịch",
+      "market": "Chợ",
+      "concert": "Hòa nhạc",
+      "storytime": "Giờ kể chuyện cho trẻ em",
+      "festival": "Lễ hội",
+      "play": "Kịch nói",
+      "comedy": "Biểu diễn hài",
+      "broadway": "Nhạc kịch Broadway lưu diễn",
+      "women_basketball": "Bóng rổ nữ",
+      "men_basketball": "Bóng rổ nam"
+    },
+    "marcus_formats": "Ngoài các suất chiếu thường, một số phim còn có suất RealD 3D. Xem định dạng bên cạnh giờ chiếu.",
+    "marcus_format_link": "Các rạp Marcus có RealD 3D",
+    "event_admission": {
+      "ticket": "Cần mua vé",
+      "free": "Vào cửa miễn phí",
+      "free_ticket": "Cần lấy vé miễn phí"
+    },
+    "event_claim": "Bắt đầu phát vé miễn phí",
+    "event_check_time": "Xem giờ cụ thể trên trang của ban tổ chức",
+    "broadway": "Nhạc kịch Broadway lưu diễn",
+    "sports": "Các trận trên sân nhà",
+    "ticket_link": "Mua vé chính thức",
+    "student_sports": "Sinh viên Đại học Iowa cần mua vé để xem các trận bóng rổ nam và nữ. Hãy kiểm tra xem còn vé sinh viên hay không trước khi chọn trận.",
+    "student_portal": "Vé Hawkeyes dành cho sinh viên",
+    "student_balcony": "Vé dành cho học sinh, sinh viên và thanh thiếu niên có giá {price} USD, chỉ áp dụng cho một số ghế ở ban công tầng trên. Có thể có phụ phí.",
+    "calendar_months": "Chọn tháng",
+    "calendar_empty": "Tháng này chưa có sự kiện nào được liệt kê trong mục này."
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -519,7 +734,7 @@
     "dining_detail": "Restaurants et cafés",
     "shopping_detail": "Magasins et conseils pour les courses",
     "cinema_detail": "Cinémas, séances et tarifs étudiants",
-    "events_detail": "Le programme des trois villes",
+    "events_detail": "Tournées de Broadway, matchs à domicile et sorties dans les trois villes",
     "careers_detail": "De Handshake à Grad Success",
     "trips_detail": "Davenport et les environs",
     "transit_detail": "Bus, vélo et trajets depuis l’aéroport",
@@ -541,7 +756,37 @@
       "décembre {year}"
     ],
     "digits": "0123456789",
-    "captions": "Séances FilmScene avec sous-titres affichés à l’écran"
+    "captions": "Séances FilmScene avec sous-titres affichés à l’écran",
+    "event_zone": "Les horaires sont indiqués à l’heure locale de l’Iowa (heure du Centre des États-Unis).",
+    "event_kinds": {
+      "musical": "Comédie musicale",
+      "market": "Marché",
+      "concert": "Concert",
+      "storytime": "Heure du conte pour enfants",
+      "festival": "Festival",
+      "play": "Pièce de théâtre",
+      "comedy": "Spectacle humoristique",
+      "broadway": "Spectacles de Broadway en tournée",
+      "women_basketball": "Basket féminin",
+      "men_basketball": "Basket masculin"
+    },
+    "marcus_formats": "Les cinémas proposent des séances classiques et certains films en RealD 3D. Le format figure à côté de l’horaire.",
+    "marcus_format_link": "Cinémas Marcus équipés de RealD 3D",
+    "event_admission": {
+      "ticket": "Billet obligatoire",
+      "free": "Entrée gratuite",
+      "free_ticket": "Billet gratuit à réserver"
+    },
+    "event_claim": "Réservation des billets gratuits à partir du",
+    "event_check_time": "Vérifiez les horaires auprès de l’organisateur",
+    "broadway": "Spectacles de Broadway en tournée",
+    "sports": "Matchs à domicile",
+    "ticket_link": "Billetterie officielle",
+    "student_sports": "Les matchs de basket masculin et féminin sont payants pour les étudiants de l’Université de l’Iowa. Vérifiez les places disponibles au tarif étudiant avant de choisir un match.",
+    "student_portal": "Billetterie étudiante des Hawkeyes",
+    "student_balcony": "Les billets pour les étudiants et les jeunes coûtent {price} dollars et sont réservés à un nombre limité de places au balcon supérieur. Des frais peuvent s’ajouter.",
+    "calendar_months": "Choisir un mois",
+    "calendar_empty": "Aucun événement de cette catégorie n’est encore répertorié pour ce mois."
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -587,7 +832,7 @@
     "dining_detail": "কাছাকাছি রেস্তোরাঁ ও ক্যাফে",
     "shopping_detail": "মুদির দোকান ও কেনাকাটার পরামর্শ",
     "cinema_detail": "সিনেমা হল, শো ও শিক্ষার্থী টিকিট",
-    "events_detail": "তিন শহরের অনুষ্ঠানের সূচি",
+    "events_detail": "ব্রডওয়ের শো, নিজেদের মাঠের খেলা ও তিন শহরের অনুষ্ঠান",
     "careers_detail": "Handshake থেকে Grad Success",
     "trips_detail": "ড্যাভেনপোর্ট ও কাছাকাছি গন্তব্য",
     "transit_detail": "বাস, সাইকেল ও বিমানবন্দর থেকে যাতায়াত",
@@ -609,7 +854,37 @@
       "ডিসেম্বর {year}"
     ],
     "digits": "০১২৩৪৫৬৭৮৯",
-    "captions": "FilmScene-এ পর্দায় ক্যাপশনসহ প্রদর্শনী"
+    "captions": "FilmScene-এ পর্দায় ক্যাপশনসহ প্রদর্শনী",
+    "event_zone": "অনুষ্ঠানের সময় আইওয়ার স্থানীয় সময় অনুযায়ী দেওয়া হয়েছে (যুক্তরাষ্ট্রের কেন্দ্রীয় সময়)।",
+    "event_kinds": {
+      "musical": "সংগীতনাট্য",
+      "market": "বাজার",
+      "concert": "সংগীতানুষ্ঠান",
+      "storytime": "শিশুদের গল্প শোনার আসর",
+      "festival": "উৎসব",
+      "play": "নাটক",
+      "comedy": "কমেডি শো",
+      "broadway": "ব্রডওয়ের সফররত মঞ্চনাটক",
+      "women_basketball": "নারীদের বাস্কেটবল",
+      "men_basketball": "পুরুষদের বাস্কেটবল"
+    },
+    "marcus_formats": "সাধারণ প্রদর্শনীর পাশাপাশি কিছু ছবি RealD 3D-তেও দেখানো হয়। সময়ের পাশে প্রদর্শনীর ধরন দেখুন।",
+    "marcus_format_link": "যেসব Marcus প্রেক্ষাগৃহে RealD 3D আছে",
+    "event_admission": {
+      "ticket": "টিকিট প্রয়োজন",
+      "free": "বিনামূল্যে প্রবেশ",
+      "free_ticket": "বিনামূল্যের টিকিট নিতে হবে"
+    },
+    "event_claim": "বিনামূল্যের টিকিট পাওয়া যাবে",
+    "event_check_time": "সময় জানতে আয়োজকের ওয়েবসাইট দেখুন",
+    "broadway": "ব্রডওয়ের সফররত মঞ্চনাটক",
+    "sports": "নিজেদের মাঠের খেলা",
+    "ticket_link": "অফিশিয়াল টিকিট কিনুন",
+    "student_sports": "আইওয়া বিশ্ববিদ্যালয়ের শিক্ষার্থীদের পুরুষ ও নারী দলের বাস্কেটবল খেলা দেখতে টিকিট কিনতে হয়। খেলা বেছে নেওয়ার আগে শিক্ষার্থীদের টিকিট পাওয়া যাচ্ছে কি না দেখে নিন।",
+    "student_portal": "হকআইজের শিক্ষার্থী টিকিট",
+    "student_balcony": "শিক্ষার্থী ও কিশোর-কিশোরীদের টিকিটের দাম {price} মার্কিন ডলার। এই দামে কেবল ওপরের ব্যালকনিতে সীমিতসংখ্যক আসন পাওয়া যায়। অতিরিক্ত ফি প্রযোজ্য হতে পারে।",
+    "calendar_months": "মাস বেছে নিন",
+    "calendar_empty": "এই মাসে এই বিভাগে এখনো কোনো অনুষ্ঠান তালিকাভুক্ত হয়নি।"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -655,7 +930,7 @@
     "dining_detail": "Restaurantes e cafés",
     "shopping_detail": "Mercados e guias de compras",
     "cinema_detail": "Cinemas, sessões e ingressos para estudantes",
-    "events_detail": "A programação das três cidades",
+    "events_detail": "Turnês da Broadway, jogos em casa e eventos nas três cidades",
     "careers_detail": "Do Handshake ao Grad Success",
     "trips_detail": "Davenport e outros destinos próximos",
     "transit_detail": "Ônibus, bicicletas e transporte do aeroporto",
@@ -677,7 +952,37 @@
       "dezembro de {year}"
     ],
     "digits": "0123456789",
-    "captions": "Sessões da FilmScene com legendas na tela"
+    "captions": "Sessões da FilmScene com legendas na tela",
+    "event_zone": "Os horários seguem a hora local de Iowa (fuso central dos Estados Unidos).",
+    "event_kinds": {
+      "musical": "Teatro musical",
+      "market": "Feira",
+      "concert": "Concerto",
+      "storytime": "Hora do conto para crianças",
+      "festival": "Festival",
+      "play": "Peça de teatro",
+      "comedy": "Espetáculo de comédia",
+      "broadway": "Espetáculos da Broadway em turnê",
+      "women_basketball": "Basquete feminino",
+      "men_basketball": "Basquete masculino"
+    },
+    "marcus_formats": "Há sessões convencionais e alguns filmes em RealD 3D. Confira o formato ao lado do horário da sessão.",
+    "marcus_format_link": "Cinemas Marcus com RealD 3D",
+    "event_admission": {
+      "ticket": "Ingresso obrigatório",
+      "free": "Entrada gratuita",
+      "free_ticket": "É preciso retirar um ingresso gratuito"
+    },
+    "event_claim": "Ingressos gratuitos disponíveis a partir de",
+    "event_check_time": "Consulte o horário no site do organizador",
+    "broadway": "Espetáculos da Broadway em turnê",
+    "sports": "Jogos em casa",
+    "ticket_link": "Comprar ingressos oficiais",
+    "student_sports": "Estudantes da Universidade de Iowa precisam comprar ingresso para os jogos de basquete masculino e feminino. Consulte a disponibilidade de ingressos estudantis antes de escolher o jogo.",
+    "student_portal": "Ingressos dos Hawkeyes para estudantes",
+    "student_balcony": "O ingresso para estudantes e jovens custa {price} dólares e vale apenas para um número limitado de lugares no balcão superior. Pode haver taxas adicionais.",
+    "calendar_months": "Escolher um mês",
+    "calendar_empty": "Ainda não há eventos desta categoria listados para este mês."
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -723,7 +1028,7 @@
     "dining_detail": "Migahawa na mikahawa",
     "shopping_detail": "Maduka ya vyakula na mwongozo wa ununuzi",
     "cinema_detail": "Majumba ya sinema, filamu na bei za wanafunzi",
-    "events_detail": "Ratiba ya matukio katika miji mitatu",
+    "events_detail": "Maonyesho ya Broadway, mechi za nyumbani na matukio katika miji yote mitatu",
     "careers_detail": "Kuanzia Handshake hadi Grad Success",
     "trips_detail": "Davenport na maeneo mengine ya karibu",
     "transit_detail": "Mabasi, baiskeli na usafiri wa uwanja wa ndege",
@@ -745,6 +1050,36 @@
       "Desemba {year}"
     ],
     "digits": "0123456789",
-    "captions": "Maonyesho ya FilmScene yenye manukuu kwenye skrini"
+    "captions": "Maonyesho ya FilmScene yenye manukuu kwenye skrini",
+    "event_zone": "Saa zilizoonyeshwa ni za Iowa (saa za Kati za Marekani).",
+    "event_kinds": {
+      "musical": "Tamthilia ya muziki",
+      "market": "Soko",
+      "concert": "Tamasha la muziki",
+      "storytime": "Usomaji wa hadithi kwa watoto",
+      "festival": "Tamasha",
+      "play": "Tamthilia",
+      "comedy": "Onyesho la vichekesho",
+      "broadway": "Maonyesho ya Broadway yanayozuru",
+      "women_basketball": "Mpira wa kikapu wa wanawake",
+      "men_basketball": "Mpira wa kikapu wa wanaume"
+    },
+    "marcus_formats": "Kuna maonyesho ya kawaida na baadhi ya filamu huonyeshwa pia katika RealD 3D. Angalia aina ya onyesho kando ya saa yake.",
+    "marcus_format_link": "Sinema za Marcus zenye RealD 3D",
+    "event_admission": {
+      "ticket": "Tiketi inahitajika",
+      "free": "Kiingilio ni bure",
+      "free_ticket": "Tiketi ya bure inahitajika"
+    },
+    "event_claim": "Tiketi za bure zinapatikana kuanzia",
+    "event_check_time": "Angalia saa za tukio kwenye tovuti ya waandaaji",
+    "broadway": "Maonyesho ya Broadway yanayozuru",
+    "sports": "Mechi za nyumbani",
+    "ticket_link": "Nunua tiketi rasmi",
+    "student_sports": "Wanafunzi wa Chuo Kikuu cha Iowa wanahitaji kununua tiketi kwa mechi za mpira wa kikapu za wanaume na za wanawake. Angalia kama tiketi za wanafunzi zinapatikana kabla ya kuchagua mechi.",
+    "student_portal": "Tiketi za Hawkeyes kwa wanafunzi",
+    "student_balcony": "Tiketi za wanafunzi na vijana zinagharimu dola {price} za Marekani na zinapatikana kwa viti vichache tu kwenye roshani ya juu. Ada za ziada zinaweza kutozwa.",
+    "calendar_months": "Chagua mwezi",
+    "calendar_empty": "Bado hakuna matukio yaliyoorodheshwa katika aina hii kwa mwezi huu."
   }
 }
