@@ -20,6 +20,21 @@ related: handbook/fall-2026
 - [University HR · Form I-9](https://hr.uiowa.edu/i-9)
 - [تأمين الشهر الأول إذا بدأت الدراسة في أواخر أغسطس](/ar/guides/handbook/student-health/)
 
+## منح البكالوريوس والدراسات العليا
+
+- [Iowa Scholarship Portal](https://scholarships.uiowa.edu/) — يمكن لطلبة البكالوريوس تعبئة General Application كل عام، ثم مراجعة شروط كل منحة وأسئلتها الإضافية وموعد إغلاقها.
+- [Peace, Charlie One World Scholarship](https://international.uiowa.edu/students/other-scholarships/peace-charlie-one-world-scholarship) — لطلبة البكالوريوس في الجامعة المسجلين بدوام كامل، ممن يتمتعون بوضع أكاديمي جيد ويحافظون على وضع F-1 أو J-1 ساري المفعول ويستطيعون إثبات الحاجة المالية. يُقدَّم الطلب عبر بوابة المنح. الموعد المنشور لفصل الربيع 10 ديسمبر، ولفصل الخريف 10 يونيو.
+- [Graduate College · Internal Fellowships](https://grad.uiowa.edu/funding/fellowships) — يمكن لطلبة الماجستير والدكتوراه البحث عن زمالات Graduate College بحسب مرحلة الدراسة. تحقّق ممن يحق له تقديم الطلب واسأل منسق البرنامج عن المهلة الداخلية للترشيح.
+- [منح أخرى للطلبة الدوليين](https://international.uiowa.edu/students/international-student-scholarships)
+
+## حجز غرفة للدراسة أو قاعة دراسية
+
+- [Student Space](https://studentspace.uiowa.edu/) — للدراسة بمفردك أو لحضور اجتماع عبر الإنترنت، اختر غرفة فردية متاحة عبر Student Space.
+- [Main Library · Learning Commons](https://www.lib.uiowa.edu/commons/group-spaces/) — للدراسة الجماعية، ادخل إلى تقويم Outlook باستخدام HawkID، وأنشئ حدثًا وادعُ زملاءك. في Room Finder ابحث عن “Library Learning Commons Study Space” في حقل Building، ثم اختر الغرفة وأرسل الدعوة. انتظر رسالة قبول الحجز من الغرفة. ويمكنك حجز غرفة شاغرة من الشاشة عند بابها.
+- [Learning Commons · 2-2-2-2](https://www.lib.uiowa.edu/about/policies/group-spaces/) — غرف المجموعات في المكتبة الرئيسية مخصصة لطالبين على الأقل. يستطيع كل طالب إجراء حجزين أسبوعيًا، لمدة لا تتجاوز ساعتين للحجز، وقبل الموعد بأسبوعين على الأكثر.
+- [Student Organization Events](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) — تُعيّن المنظمة الطلابية المسجَّلة ممثلًا طلابيًا واحدًا لتقديم الطلب وانتظار رسالة الموافقة. لمشروع دراسي، اطلب من مدرّس المقرر حجز القاعة. وللمذاكرة مساءً، راجع قائمة القاعات المفتوحة لهذا الفصل.
+- [Student Learning Spaces](https://classrooms.uiowa.edu/spaces/student-learning-spaces)
+
 ## روابط وموارد
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)

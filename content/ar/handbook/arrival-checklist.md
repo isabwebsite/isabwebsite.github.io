@@ -38,4 +38,20 @@ related: handbook/fall-2026
 - [البنوك والائتمان وSSN والضرائب](/ar/guides/handbook/banking-tax/)
 - [من أين نبدأ عندما تصبح الحياة اليومية صعبة](/ar/guides/practical/student-support/)
 
+## تجديد جواز السفر وتأشيرة F-1 والسفر
+
+إذا انتهت التأشيرة أثناء دراستك في الولايات المتحدة، يمكنك البقاء ما دمت تحافظ على وضع F-1 ويسمح سجل I-94 بإقامتك. لتجديد جواز السفر راجع قنصلية البلد الذي أصدره.
+
+الجواز الصيني العادي في آيوا. قدّم الطلب عبر تطبيق 中国领事 واختر القنصلية العامة للصين في شيكاغو. عندما تظهر الحالة «初审通过复审中»، أرسل الأوراق المطلوبة بالبريد وفق التعليمات.
+
+[中国驻芝加哥总领馆 · Chicago](https://chicago.china-consulate.gov.cn/chn/lsfw/zj/sfbz/202511/t20251122_11758131.htm)
+
+كندا أو المكسيك. يمكن لبعض الطلاب بعد رحلة قصيرة طلب العودة إلى الولايات المتحدة بتأشيرة منتهية بموجب قاعدة إعادة التحقق التلقائي من صلاحية التأشيرة. قبل الحجز راجع مع ISSS التواريخ وجميع محطات العبور والاستثناءات المرتبطة بالجنسية. توصي الجامعة بأقل من 30 يوماً. حافظ على وضعك القانوني واحمل جواز سفر سارياً وI-94 وI-20 بتوقيع سفر سارٍ وإثباتاً للتمويل. إذا طلبت تأشيرة أمريكية جديدة أثناء الرحلة فلن تستطيع استخدام هذه القاعدة. تحقّق أيضاً من شروط دخول بلد الوجهة. تتخذ CBP قرار الدخول عند الحدود الأمريكية.
+
+[UIowa ISSS · F-1](https://international.uiowa.edu/ISSS/current-students/f-1-students/visa-renewal) · [U.S. Department of State · Automatic Revalidation](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html) · [Canada · IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html) · [México · Visas](https://consulmex.sre.gob.mx/miami/index.php/avisos/5-consulares/visas)
+
+بورتوريكو. السفر ذهاباً وإياباً من البر الرئيسي الأمريكي عبر مطارات أمريكية حصراً رحلة داخلية. يستطيع الطالب الذي يحافظ على وضع F-1 عادةً السفر حتى لو انتهت تأشيرته. احمل جوازك الساري وI-20 وI-94. إذا شمل المسار مطاراً أجنبياً أو توقّفت السفينة السياحية في ميناء أجنبي، راجع ISSS قبل الحجز.
+
+[Puerto Rico · ISSS](https://isss.illinoisstate.edu/travel/documents/)
+
 [← الدليل حسب الموضوع](/ar/guides/handbook/fall-2026/#section-7)
