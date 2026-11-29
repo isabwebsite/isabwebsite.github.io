@@ -18,6 +18,9 @@ related: handbook/fall-2026
 1. **MMR** — টিকার নথি দেখুন। আবশ্যিক MMR ডোজের প্রমাণ না থাকলে নিজে Student Health-এ 319-335-8394 নম্বরে ফোন করুন। কী জমা দিতে হবে জেনে নিন এবং প্রয়োজনে টিকা নেওয়ার সময় ঠিক করুন। [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — HawkID দিয়ে MyUI-তে লগইন করে দেখুন। সমস্যা হলে ITS-এর সঙ্গে যোগাযোগ করুন। ছাত্র পরিচয়পত্র Iowa One Card নেওয়ার নির্দেশনা MyUI-তে দেখুন। কার্ড অফিসে বিশ্ববিদ্যালয় গ্রহণ করে এমন বৈধ সরকারি ছবিযুক্ত পরিচয়পত্র নিয়ে যান। [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
 
+- [RA বা TA হিসেবে কাজে যোগদান](/bn/guides/handbook/study-funding/)
+- [আগস্টের শেষে ক্লাস শুরু হলে প্রথম মাসের বিমা](/bn/guides/handbook/student-health/)
+
 - [যাতায়াত, ড্রাইভিং লাইসেন্স ও গাড়ি কেনা](/bn/guides/handbook/driving/)
 - [ফোন, ওয়াই-ফাই ও ক্যাম্পাস অ্যাপ](/bn/guides/handbook/phone-internet/)
 - [স্বাস্থ্য, টিকা ও বিমা](/bn/guides/handbook/student-health/)
