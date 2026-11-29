@@ -13,6 +13,16 @@ tags: Banking, credit, SSN and taxes, handbook
 related: handbook/fall-2026
 ---
 
+## Student cards: compare cash back on your usual spending
+
+These three cards have no annual fee. On $100 of eligible dining, 3% earns $3 and 1.5% earns $1.50. Merchant categories matter: Savor’s grocery category excludes superstores such as Walmart and Target.
+
+- [Capital One Quicksilver Student](https://www.capitalone.com/credit-cards/quicksilver-student/) — Earn 1.5% on eligible purchases without tracking categories.
+- [Capital One Savor Student](https://www.capitalone.com/credit-cards/savor-student/) — Earn 3% at eligible grocery stores and on dining, entertainment and select streaming, and 1% on other ordinary purchases.
+- [Discover it Student Cash Back](https://www.discover.com/credit-cards/student-credit-card/it-card/) — Activate each quarter to earn 5% in the featured categories up to the quarterly limit. Other purchases and amounts over the cap earn 1%. First-year Cashback Match matches earned rewards after the first year under the offer terms.
+
+Check the current application for a welcome bonus, spending threshold and deadline. Pay the full statement balance by the due date and compare any merchant card fee with the reward.
+
 ## Resources
 
 - [ISSS · SSN & ITIN](https://international.uiowa.edu/isss/current-students/SSN-and-ITIN)

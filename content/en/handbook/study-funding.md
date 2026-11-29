@@ -13,6 +13,13 @@ tags: Courses, assistantships and research funding, handbook
 related: handbook/fall-2026
 ---
 
+## Starting an RA or TA appointment
+
+After accepting the offer, contact your department HR representative promptly to schedule I-9 verification. Confirm the first paid workday and ask which acceptable documents to bring. Complete Section 1 by your first day of work. The employer generally completes Section 2 within three business days after that. Find My HR Rep in Employee Self-Service.
+
+- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
+- [An August start and the first insurance bill](/en/guides/handbook/student-health/)
+
 ## Resources
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)
