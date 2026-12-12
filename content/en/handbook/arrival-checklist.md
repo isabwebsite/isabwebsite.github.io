@@ -6,12 +6,18 @@ category: home
 title: First week checklist
 summary: Before landing, save your address, key pickup instructions and the route from the airport. On arrival, check your personal iHawk tasks and orientation schedule.
 takeaway: During the first week, connect to eduroam, check your vaccine records and insurance start date, and plan a return trip from the grocery store. If you have a job offer, review the SSN instructions.
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: First week checklist, handbook
 related: handbook/fall-2026
 ---
+
+## Before you land: Plan the last mile
+
+Arriving on a Sunday or late at night? Work out the ride from your airport shuttle stop to your door before booking. Check where you can get dinner or groceries near your housing that evening, or pack something to eat. Don’t assume a campus food pantry is open on the weekend.
+
+[Airport pickup and last-mile options](/en/guides/ride/cid-arrival/) · [UIowa Food Pantry hours](https://foodpantry.org.uiowa.edu/)
 
 ## Two things to do the day you arrive
 
