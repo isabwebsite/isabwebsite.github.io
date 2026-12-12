@@ -29,8 +29,10 @@
         if (target.pathname.endsWith('/notes/') && current.searchParams.has('topic')) {
           target.searchParams.set('topic', current.searchParams.get('topic'));
         }
-        const sameArticle = current.pathname.includes('/guides/') &&
-          current.pathname.split('/').slice(2).join('/') === target.pathname.split('/').slice(2).join('/');
+        const isBook = path => /^\/(?:[a-z]{2}\/)?handbook\/$/.test(path);
+        const sameArticle = (current.pathname.includes('/guides/') &&
+          current.pathname.split('/').slice(2).join('/') === target.pathname.split('/').slice(2).join('/')) ||
+          (isBook(target.pathname) && (isBook(current.pathname) || document.querySelector('.book-header')));
         const section = /^#section-(\d+)$/.exec(current.hash);
         if (sameArticle && section && Number(section[1]) <= Number(link.dataset.sections)) {
           target.hash = current.hash;

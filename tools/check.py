@@ -112,7 +112,7 @@ def main():
             for chosen in LANGS:
                 if section.startswith('guides/'):
                     record = b.get(chosen, handbook)
-                    expected.append((record['lang'], record['path']))
+                    expected.append((record['lang'], b.canonical_path(record['path'])))
                 else:
                     target = '/' if chosen == 'en' and not section else f'/{chosen}/{section}'
                     expected.append((chosen, target))
@@ -131,8 +131,21 @@ def main():
     reference = topic_links(b.get('en', handbook))
     for code in LANGS:
         edition = b.get(code, handbook)
-        if edition['path'] not in pages[dist / code / 'handbook/index.html'].refs:
-            errors.append('Handbook shortcut misses current edition: ' + code)
+        stable = b.canonical_path(edition['path'])
+        if edition['lang'] != code:
+            if stable not in pages[dist / code / 'handbook/index.html'].refs:
+                errors.append('Missing handbook fallback: ' + code)
+            continue
+        if stable not in pages[dist / code / 'index.html'].refs or stable not in pages[dist / 'directory/index.html'].refs:
+            errors.append('Homepage or language directory misses handbook: ' + code)
+        for address in {stable, edition['path'], f'/{code}/handbook/'}:
+            book = pages[dist / address.strip('/') / 'index.html']
+            if book.refresh or 'section-7' not in book.ids or book.language_links != pages[dist / edition['path'].strip('/') / 'index.html'].language_links:
+                errors.append('Handbook must open with its topic list and language links: ' + address)
+        first = pages[dist / code / 'guides/handbook/arrival-checklist/index.html']
+        travel = f'/{code}/guides/handbook/f-1-travel/'
+        if 'section-3' not in first.ids or travel not in first.refs or travel.removeprefix('/'+code) not in reference:
+            errors.append('Missing travel guide or original first-week bookmark: ' + code)
         destinations = topic_links(edition)
         for target in reference:
             route = target.partition('#')[0]
@@ -144,10 +157,8 @@ def main():
             if target not in destinations:
                 errors.append('Missing handbook destination: ' + code + target)
             path = dist / article['path'].strip('/') / 'index.html'
-            if path in pages and edition['path'] + '#section-7' not in pages[path].refs:
+            if path in pages and stable + '#section-7' not in pages[path].refs:
                 errors.append('Missing link back to handbook topics: ' + article['path'])
-    if b.get('en', handbook)['path'] not in pages[dist / 'handbook/index.html'].refs:
-        errors.append('The shared handbook address should open the English edition')
     adjacent = inline('[超市](/zh/explore/groceries/)，再查[公交](/zh/explore/transit/)。')
     if adjacent.count('<a href=') != 2 or 'href="/zh/explore/groceries/"' not in adjacent:
         errors.append('Adjacent links in prose must keep their separate destinations')
@@ -174,9 +185,22 @@ def main():
                 errors.append('Incorrect homepage language links: ' + path)
     sitemap = dist / 'sitemap.xml'
     if sitemap.exists():
-        urls = [node.text for node in ElementTree.parse(sitemap).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-        if any(urlsplit(url).path == '/en/' for url in urls) or len(urls) != len(set(urls)):
+        entries = ElementTree.parse(sitemap).findall('{*}url')
+        urls = [node.findtext('{*}loc') for node in entries]
+        dates = {node.findtext('{*}loc'): node.findtext('{*}lastmod') for node in entries}
+        base = pages[dist / 'index.html'].canonical.rstrip('/')
+        if any(b.canonical_path(urlsplit(url).path) != urlsplit(url).path for url in urls) or len(urls) != len(set(urls)):
             errors.append('Sitemap should contain each canonical URL once')
+        for path, article in b.articles_at.items():
+            address = base + b.canonical_path(path)
+            page = pages[dist / path.strip('/') / 'index.html']
+            if page.canonical != address or dates.get(address) != article['edited']:
+                errors.append('Incorrect canonical URL or edit date: ' + path)
+            alternates = {lang: base + value for lang, value in b.translations(path).items()}
+            if 'en' in alternates:
+                alternates['x-default'] = alternates['en']
+            if page.alternates != alternates or not set(alternates.values()).issubset(dates.keys()):
+                errors.append('Missing article language links in page or sitemap: ' + path)
     # Never publish local paths, personal account IDs or secrets with the website.
     patterns=[r'/Users/',r'(?i)[A-Za-z0-9._%+-]+@(?:gmail|outlook|hotmail|icloud|yahoo)\.com',r'(?i)NETLIFY_AUTH_TOKEN',r'(?i)sk-proj-[A-Za-z0-9_-]{10,}']
     leaks=[]

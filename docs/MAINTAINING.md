@@ -4,7 +4,7 @@ You do not need to write code. Your role is to choose useful material, check the
 
 The website opens in **English**. Keep new notes and the main maintenance instructions in English, with other language versions where available. The journal is independently edited by students. Links to school resources are welcome; do not present the journal as an official school website.
 
-Share the [English homepage](https://isabwebsite.github.io/) or the [language directory](https://isabwebsite.github.io/directory/) when listing the guide on a campus page. Each publication rebuilds the public sitemap and the links between language editions. Publishing and search discovery work through the club repository without a Google account. Future editors can update the homepage titles and introductions in `theme/dashboard.json`.
+Share the [English homepage](https://isabwebsite.github.io/) or the [language directory](https://isabwebsite.github.io/directory/) when listing the guide on a campus page. Each publication rebuilds the public sitemap and the links between language editions. Anyone can reach the published pages without a Google account. Google decides which pages to index. Future editors can update the homepage titles and introductions in `theme/dashboard.json`.
 
 ## Edit in your browser
 
@@ -60,6 +60,16 @@ Copy this request into your AI tool and replace the words in brackets.
 > Update [topic] using [source link] in the current handbook selected by theme/editorial.json. Write the first useful action in plain English and Chinese. Check the dated source and any costs, eligibility or login. Preserve the edition PDF, credits, existing links and section numbers. Keep the topic index at #section-7 and check the corresponding sections in every available language. Tell me which translations still need review. Show me the local preview on mobile and desktop before publishing.
 
 When the edition changes, ask the AI to check every return link, the homepage, the PDF date and the short handbook links. A web edit does not change the attached PDF.
+
+### Help readers find the guide
+
+Share [the English handbook](https://isabwebsite.github.io/handbook/) or choose a [language-specific link](https://isabwebsite.github.io/directory/). These addresses keep working when the PDF changes. The build keeps older edition URLs readable and tells search engines which address to use. Each article’s `edited` date supplies its sitemap update date. Change it only when you make a meaningful edit.
+
+If the committee has a transferable Google account, use a [Search Console URL-prefix property](https://support.google.com/webmasters/answer/9008080) for `https://isabwebsite.github.io/`. Verify with that account, submit [sitemap.xml](https://isabwebsite.github.io/sitemap.xml) and [inspect sample URLs](https://support.google.com/webmasters/answer/9012289) including the handbook in two languages. A sitemap can help discovery but cannot guarantee indexing. Never put a password or account recovery code in this project.
+
+### Check the travel guide
+
+Use the [English travel guide](../content/en/handbook/f-1-travel.md) and the corresponding translations. Recheck the linked immigration and consular sources before changing rules. Keep the link in the third section of the arrival checklist so older bookmarks still lead readers to the guide. Route personal cases to an adviser.
 
 ### Before each orientation
 

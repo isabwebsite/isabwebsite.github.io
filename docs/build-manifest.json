@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "articles": 880,
-  "unique_articles": 80,
-  "routes": 1236,
+  "articles": 891,
+  "unique_articles": 81,
+  "routes": 1247,
   "languages": [
     "en",
     "zh",
@@ -136,6 +136,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/f-1-travel.md",
+      "path": "/ar/guides/handbook/f-1-travel/",
+      "lang": "ar",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/fall-2026.md",
@@ -778,6 +786,14 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/bn/handbook/f-1-travel.md",
+      "path": "/bn/guides/handbook/f-1-travel/",
+      "lang": "bn",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/bn/handbook/fall-2026.md",
       "path": "/bn/guides/handbook/fall-2026/",
       "lang": "bn",
@@ -1416,6 +1432,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/en/handbook/f-1-travel.md",
+      "path": "/en/guides/handbook/f-1-travel/",
+      "lang": "en",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/fall-2026.md",
@@ -2058,6 +2082,14 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/es/handbook/f-1-travel.md",
+      "path": "/es/guides/handbook/f-1-travel/",
+      "lang": "es",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/es/handbook/fall-2026.md",
       "path": "/es/guides/handbook/fall-2026/",
       "lang": "es",
@@ -2696,6 +2728,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/f-1-travel.md",
+      "path": "/fr/guides/handbook/f-1-travel/",
+      "lang": "fr",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/fall-2026.md",
@@ -3338,6 +3378,14 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/hi/handbook/f-1-travel.md",
+      "path": "/hi/guides/handbook/f-1-travel/",
+      "lang": "hi",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/hi/handbook/fall-2026.md",
       "path": "/hi/guides/handbook/fall-2026/",
       "lang": "hi",
@@ -3976,6 +4024,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/f-1-travel.md",
+      "path": "/ko/guides/handbook/f-1-travel/",
+      "lang": "ko",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/fall-2026.md",
@@ -4618,6 +4674,14 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/pt/handbook/f-1-travel.md",
+      "path": "/pt/guides/handbook/f-1-travel/",
+      "lang": "pt",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/pt/handbook/fall-2026.md",
       "path": "/pt/guides/handbook/fall-2026/",
       "lang": "pt",
@@ -5256,6 +5320,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/f-1-travel.md",
+      "path": "/sw/guides/handbook/f-1-travel/",
+      "lang": "sw",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/fall-2026.md",
@@ -5898,6 +5970,14 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/vi/handbook/f-1-travel.md",
+      "path": "/vi/guides/handbook/f-1-travel/",
+      "lang": "vi",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/vi/handbook/fall-2026.md",
       "path": "/vi/guides/handbook/fall-2026/",
       "lang": "vi",
@@ -6536,6 +6616,14 @@
       "key": "handbook/english-assessments",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/zh/handbook/f-1-travel.md",
+      "path": "/zh/guides/handbook/f-1-travel/",
+      "lang": "zh",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/fall-2026.md",

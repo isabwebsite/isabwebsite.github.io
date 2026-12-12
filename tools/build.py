@@ -133,6 +133,24 @@ class Builder:
     self.article_order = {(a['lang'], a['key']): i for i, a in enumerate(self.articles)}
     if len(self.by_key)!=len(self.articles):raise ValueError('Duplicate language/article route')
     self.aliases=json.loads((ROOT/'theme/aliases.json').read_text());self.editorial=json.loads((ROOT/'theme/editorial.json').read_text());self.routes=set();self.redirects=set();self.out=None
+    # Keep old edition links readable, even with a shared #section fragment.
+    self.book_paths = {}
+    self.articles_at = {a['path']: a for a in self.articles}
+    for code in LANGS:
+        edition = self.by_key.get((code, self.editorial['handbook_note']))
+        if edition:
+            path = '/handbook/' if code == DEFAULT_LANG else f'/{code}/handbook/'
+            self.book_paths[edition['path']] = path
+            self.articles_at[path] = edition
+    if '/handbook/' not in self.articles_at:
+        raise ValueError('The current handbook needs an English edition')
+
+ def canonical_path(self, path):
+    if path == '/en/':
+        return '/'
+    if path == '/en/handbook/':
+        return '/handbook/'
+    return self.book_paths.get(path, path)
  def records(self,lang):
     keys=sorted({a['key'] for a in self.articles})
     return [self.get(lang,key) for key in keys]
@@ -145,6 +163,8 @@ class Builder:
     label=tr('past' if self.past(a) else ('current' if a.get('event_end') else 'future'),lang)
     return f'<span class="status-tag" data-event-end="{a.get("event_end","")}" data-event-state="{a.get("event_status","")}">{label}</span>'
  def translations(self, path):
+    if self.canonical_path(path) in self.book_paths.values():
+        return {self.articles_at[url]['lang']: url for url in self.book_paths.values()}
     lang, _, section = path.strip('/').partition('/')
     if section.startswith('guides/'):
         key = section[len('guides/'):]
@@ -164,8 +184,8 @@ class Builder:
         fallback = f' <small><bdi lang="{target_lang}">{LANGS[target_lang]}</bdi></small>' if code != target_lang else ''
         target = targets.get(target_lang, dashboard.home_path(target_lang))
         chapter_count = ''
-        if '/guides/' in target:
-            record = self.by_key[target_lang, target.split('/guides/')[1].rstrip('/')]
+        if target in self.articles_at:
+            record = self.articles_at[target]
             chapter_count = f' data-sections="{len(record["headings"])}"'
         links.append(f'<a href="{target}" hreflang="{target_lang}"{chapter_count}{selected}>'
                      f'<bdi lang="{code}" dir="{direction}">{escape(name)}</bdi>{fallback}</a>')
@@ -176,11 +196,11 @@ class Builder:
  def search_metadata(self, path):
     if not self.public_url or path == '/404.html':
         return '<meta name="robots" content="noindex,nofollow">'
-    canonical = '/' if path == '/en/' else path
+    canonical = self.canonical_path(path)
     url = self.public_url + canonical
     tags = [f'<link rel="canonical" href="{escape(url, quote=True)}">']
     lang = path.lstrip('/').partition('/')[0]
-    if path != '/' and lang not in LANGS:
+    if path not in ('/', '/handbook/') and lang not in LANGS:
         return ''.join(tags)
     alternatives = self.translations(path)
     if DEFAULT_LANG in alternatives:
@@ -191,6 +211,14 @@ class Builder:
         website = {'@context': 'https://schema.org', '@type': 'WebSite', 'url': url,
                    'name': 'ISAB Everyday Journal', 'alternateName': ['UIowa International Student Life Guide', 'ISAB Iowa City Student Guide', 'ISAB']}
         tags.append('<script type="application/ld+json">' + json.dumps(website).replace('<', r'\u003c') + '</script>')
+    article = self.articles_at.get(canonical)
+    if article and article['kind'] == 'handbook':
+        data = {'@context': 'https://schema.org', '@type': 'Article',
+                'mainEntityOfPage': url, 'headline': article['title'], 'inLanguage': article['lang'],
+                'description': article['summary'], 'dateModified': article['edited'],
+                'author': {'@type': 'Organization', 'name': 'International Student Advisory Board',
+                           'url': self.public_url + '/' + article['lang'] + '/about/'}}
+        tags.append('<script type="application/ld+json">' + json.dumps(data).replace('<', r'\u003c') + '</script>')
     return ''.join(tags)
  def write(self,path,html):
     dest=self.out/path.strip('/')
@@ -201,6 +229,9 @@ class Builder:
     if path not in self.redirects:
         html = html.replace('<!-- language menu -->', self.language_menu(language if language in LANGS else DEFAULT_LANG, path), 1)
         html = html.replace('<!-- search metadata -->', self.search_metadata(path), 1)
+        # Editors can leave edition-specific links in the original Markdown.
+        for old, stable in self.book_paths.items():
+            html = html.replace('href="' + old, 'href="' + stable)
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html,encoding='utf-8');self.routes.add(path)
  def shell(self,title,body,lang=DEFAULT_LANG,active='',description=''):
     zh=lang=='zh';home=dashboard.home_path(lang)
@@ -365,7 +396,12 @@ class Builder:
         f'<a href="/{lang}/notes/">{tr("all",lang)} ↗</a></div>'
         f'<div class="cards-three">{"".join(self.card(r,lang) for r in related)}</div></section></main>'
     )
-    self.write(a['path'], self.shell(page_title, body, lang, 'handbook' if in_handbook else 'notes', a['summary']))
+    page = self.shell(page_title, body, lang, 'handbook' if in_handbook else 'notes', a['summary'])
+    self.write(a['path'], page)
+    if handbook_page:
+        self.write(self.book_paths[a['path']], page)
+        if lang == DEFAULT_LANG:
+            self.write('/en/handbook/', page)
  def catalog(self,lang,category='',kind='',path=None):
     zh=lang=='zh';records=[a for a in self.records(lang) if (not category or a['category']==category) and (not kind or a['kind']==kind)]
     records.sort(key=lambda a:(self.past(a),-date.fromisoformat(a['edited']).toordinal(),a['title']))
@@ -389,9 +425,9 @@ class Builder:
       self.out=Path(temp);shutil.copytree(ROOT/'assets',self.out/'assets')
       for src,name in [('theme/styles.css','theme.css'),('theme/site.js','journal.js')]:shutil.copyfile(ROOT/src,self.out/name)
       for a in self.articles:self.article(a)
-      self.redirect('/handbook/',self.get(DEFAULT_LANG,self.editorial['handbook_note'])['path'],DEFAULT_LANG)
       for lang in LANGS:
-        self.redirect(f'/{lang}/handbook/',self.get(lang,self.editorial['handbook_note'])['path'],lang)
+        if (lang, self.editorial['handbook_note']) not in self.by_key:
+            self.redirect(f'/{lang}/handbook/', '/handbook/', lang)
         self.home(lang);self.catalog(lang);self.about(lang);dashboard.explore(self,lang)
         for category in CATS:self.catalog(lang,category=category,path=f'/{lang}/topics/{category}/')
         for old,kind in [('journal','journal'),('practical','practical'),('transport','ride'),('life','note')]:self.catalog(lang,kind=kind,path=f'/{lang}/topics/{old}/')
@@ -401,14 +437,31 @@ class Builder:
         for old,new in self.aliases.items():
           a=self.get(lang,new)
           if a:self.redirect(f'/{lang}/guides/{old}/',a['path'],lang)
-      language_list=''.join(f'<li><a hreflang="{code}" lang="{code}" href="{dashboard.home_path(code)}">{name}</a></li>' for code,name in LANGS.items())
-      self.write('/directory/',self.shell('Languages',f'<main id="main" class="about-page"><h1>Choose your language</h1><ul class="language-directory">{language_list}</ul></main>','en'))
+      books = self.translations('/handbook/')
+      language_list = []
+      for code, name in LANGS.items():
+        book = (f'<a href="{books[code]}" hreflang="{code}">{escape(dashboard.UI[code]["handbook_title"])}</a>'
+                if code in books else '')
+        language_list.append(f'<li lang="{code}" dir="auto"><a hreflang="{code}" '
+                             f'href="{dashboard.home_path(code)}">{name}</a>{book}</li>')
+      directory = ('<main id="main" class="about-page"><h1>Choose your language</h1>'
+                   '<p>Choose a language for the Iowa City student guide or go straight to the international student handbook.</p>'
+                   f'<ul class="language-directory">{"".join(language_list)}</ul></main>')
+      self.write('/directory/',self.shell('International student handbooks by language',directory,'en',
+                 description='Find student-written guides to studying and living in Iowa City in your language.'))
       self.write('/404.html',self.shell('Page not found','<main id="main" class="about-page"><h1>This page may have moved.</h1><p>Find the note you need in the journal.</p><a class="button primary" href="/en/notes/">Browse all notes ↗</a></main>'))
       (self.out/'legacy-routes.json').write_text(json.dumps(self.aliases,ensure_ascii=False))
       # URL metadata is generated only for an explicitly chosen public address.
       if self.public_url:
-        public_paths = sorted(p for p in self.routes - self.redirects if p.endswith('/') and p != '/en/')
-        xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(self.public_url+p)+'</loc></url>' for p in public_paths)+'</urlset>'
+        entries = []
+        for path in sorted(self.routes - self.redirects):
+            if not path.endswith('/') or path != self.canonical_path(path):
+                continue
+            note = self.articles_at.get(path)
+            modified = f'<lastmod>{note["edited"]}</lastmod>' if note else ''
+            entries.append(f'<url><loc>{escape(self.public_url + path)}</loc>{modified}</url>')
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + '\n'.join(entries) + '\n</urlset>\n')
         (self.out/'sitemap.xml').write_text(xml);(self.out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+self.public_url+'/sitemap.xml\n')
       else:(self.out/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
       (self.out/'build-info.json').write_text(json.dumps({'built_for':'public' if self.public_url else 'local-preview','date':self.today,'articles':len(self.articles),'routes':len(self.routes)},indent=2))
