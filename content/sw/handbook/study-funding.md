@@ -6,7 +6,7 @@ category: study
 title: Masomo, kazi za usaidizi na ufadhili
 summary: Katika ICON soma muhtasari wa kozi kwa tarehe na uzito wa kazi, mitihani na miradi. Uliza kuhusu marejeo wakati wa kuonana na mwalimu.
 takeaway: Kubaliana na msimamizi kuhusu majukumu ya TA au RA. Tafuta ufadhili kwenye Pivot-RP na hakiki masharti ya mfadhili.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:33-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Masomo, kazi za usaidizi na ufadhili, handbook

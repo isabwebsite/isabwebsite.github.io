@@ -6,7 +6,7 @@ category: care
 title: 진료·예방접종·건강보험
 summary: 예방접종 기록과 결핵 검진은 Student Health에, 보험료와 가족 보장 및 개시일은 University Benefits에 문의하세요.
 takeaway: 예약 전에 보험 적용 기관인지 확인하세요. 심리 상담은 University Counseling Service에서 안내합니다.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:12-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 진료·예방접종·건강보험, handbook

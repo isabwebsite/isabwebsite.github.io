@@ -6,7 +6,7 @@ category: home
 title: 第一次去社团活动，一个人去可以吗？
 summary: 先挑一个感兴趣的社团，问问第一次参加要做什么。去看看，再决定要不要加入。
 takeaway: 下面的英文名来自 2026 年秋季手册。去 Engage 搜一下，确认近期活动的日期、房间号和报名方式。
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 社团, 第一次活动, 同伴导师, Engage, iPeer, GradLife, handbook

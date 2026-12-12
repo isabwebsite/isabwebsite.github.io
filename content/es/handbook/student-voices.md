@@ -6,7 +6,7 @@ category: home
 title: Voces estudiantiles y créditos
 summary: ISAB da la bienvenida a quienes llegan a Iowa. Cuatro estudiantes cuentan en sus propias palabras cómo encontraron apoyo y amistades. Se conserva el original inglés.
 takeaway: El manual nació en 2023 durante las prácticas de Stephen Ogunnubi en ISSS. Los créditos siguen a los testimonios.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:19-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Voces estudiantiles y créditos, handbook

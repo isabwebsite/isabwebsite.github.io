@@ -6,7 +6,7 @@ category: home
 title: Student voices and handbook contributors
 summary: ISAB welcomes incoming students to Iowa. Four contributors describe how they found community and support after arrival. Their original English accounts appear below.
 takeaway: The handbook began with Stephen Ogunnubi’s 2023 practicum at ISSS and a team of international students. Credits follow the student accounts.
-edited: 2026-11-28
+edited: 2026-11-28T20:20:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Student voices and handbook contributors, handbook

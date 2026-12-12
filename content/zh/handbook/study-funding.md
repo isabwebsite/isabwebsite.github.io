@@ -6,7 +6,7 @@ category: study
 title: 找教室、订自习室和申请资助
 summary: 明天去哪栋楼、第一份作业交在哪儿、找不到课程该问谁？往下还能查助研助教入职、奖学金和小组自习室预约。
 takeaway: 在 MyUI 的 Class Schedule 里切到 List View 看完整课表，再到 ICON 看课前阅读和作业。
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: handbook, 上课, 课程大纲, syllabus, ICON, Canvas, MyUI, 教室, 作业, office hours, 自习室, 奖学金, 研究资助, TA, RA, Pivot-RP

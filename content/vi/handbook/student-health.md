@@ -6,7 +6,7 @@ category: care
 title: Khám bệnh, tiêm chủng và bảo hiểm
 summary: Hỏi Student Health về tiêm chủng và sàng lọc lao. Hỏi University Benefits về phí, bảo hiểm cho người thân và ngày hiệu lực.
 takeaway: Kiểm tra mạng lưới bảo hiểm trước khi đặt lịch khám. University Counseling Service cung cấp hỗ trợ tâm lý.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:51-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Khám bệnh, tiêm chủng và bảo hiểm, handbook

@@ -6,7 +6,7 @@ category: move
 title: السفر بتأشيرة F-1 وتجديد جواز السفر
 summary: هل تنتهي صلاحية تأشيرتك خلال الفصل؟ راجع ما تحتاجه لمواصلة الدراسة في آيوا أو العودة إلى الولايات المتحدة بعد العطلة.
 takeaway: قبل الحجز، تأكد من صلاحية جواز السفر والتأشيرة وتوقيع السفر على نموذج I-20 يوم عودتك. تواصل مع ISSS إذا لم تكن متأكداً.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

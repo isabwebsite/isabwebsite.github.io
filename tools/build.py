@@ -113,6 +113,13 @@ def read_article(path):
         if not m.get(key):raise ValueError(str(path)+': missing '+key)
     if m['lang'] not in LANGS or m['category'] not in CATS:raise ValueError('Unknown language/category: '+str(path))
     if not re.fullmatch('[a-z0-9-]+',m['slug']) or not re.fullmatch('[a-z]+',m['kind']):raise ValueError('Invalid article path')
+    # Day-only edits still work. A timestamp must describe the actual edit, never a rebuild.
+    if 'T' in m['edited']:
+        stamp = datetime.fromisoformat(m['edited'].replace('Z', '+00:00'))
+        if stamp.utcoffset() is None:
+            raise ValueError(f'{path}: use YYYY-MM-DD or a timestamp with a timezone')
+        m['edited'] = stamp.date().isoformat()
+        m['edited_at'] = stamp.isoformat()
     for k in ['edited','checked','event_end']:
         if m.get(k):date.fromisoformat(m[k])
     if m.get('url') and not m['url'].startswith('https://'):raise ValueError('Resource URL must use HTTPS')
@@ -215,9 +222,13 @@ class Builder:
     if article and article['kind'] == 'handbook':
         data = {'@context': 'https://schema.org', '@type': 'Article',
                 'mainEntityOfPage': url, 'headline': article['title'], 'inLanguage': article['lang'],
-                'description': article['summary'], 'dateModified': article['edited'],
+                'description': article['summary'],
                 'author': {'@type': 'Organization', 'name': 'International Student Advisory Board',
                            'url': self.public_url + '/' + article['lang'] + '/about/'}}
+        if article.get('edited_at'):
+            data['dateModified'] = article['edited_at']
+        if article.get('cover'):
+            data['image'] = self.public_url + '/' + quote(article['cover'].lstrip('/'))
         tags.append('<script type="application/ld+json">' + json.dumps(data).replace('<', r'\u003c') + '</script>')
     return ''.join(tags)
  def write(self,path,html):

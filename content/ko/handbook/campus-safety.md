@@ -6,7 +6,7 @@ category: care
 title: 캠퍼스 안전과 행사
 summary: Hawk Alert 연락처와 Nite Ride 정류장을 확인하고, 기상 악화나 긴급 상황에서는 학교 공지를 보세요.
 takeaway: 집회나 대형 행사 전에는 학교 지침을 확인하세요. 주최자는 Campus Safety와 출입 및 안전 문제를 상의할 수 있습니다.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 캠퍼스 안전과 행사, handbook

@@ -6,7 +6,7 @@ category: move
 title: 交通、驾照与买车
 summary: 先查机场接驳和第一趟公交。如果已有外国驾照，先读 Iowa DOT 给学生的说明，再决定是否预约笔试或路考。
 takeaway: 在车行或向私人卖家付款前，先核对 title（车辆所有权证）、过户材料、注册费用和车险报价。Iowa DOT 的车辆登记页列出了县财务办公室的办理入口。
-edited: 2026-11-28
+edited: 2026-11-28T21:08:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 交通、驾照与买车, handbook

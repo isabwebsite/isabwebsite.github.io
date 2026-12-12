@@ -6,7 +6,7 @@ category: care
 title: الصحة واللقاحات والتأمين
 summary: تواصل مع Student Health بشأن اللقاحات وفحص السل، ومع University Benefits بشأن الأقساط وتغطية أفراد الأسرة وتاريخ البدء.
 takeaway: تحقق من شبكة التأمين قبل حجز الموعد. يقدم University Counseling Service الدعم النفسي.
-edited: 2026-11-28
+edited: 2026-11-28T21:30:07-06:00
 checked: 2026-11-28
 site: ISAB
 tags: الصحة واللقاحات والتأمين, handbook

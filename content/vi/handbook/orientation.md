@@ -6,7 +6,7 @@ category: home
 title: Định hướng và sinh hoạt nhóm cho sinh viên quốc tế tại UIowa
 summary: Tuần định hướng mùa xuân năm 2027 diễn ra từ ngày 11 đến 15 tháng 1 cho sinh viên đại học, sau đại học và các chương trình chuyên nghiệp. Mỗi nhóm có lịch riêng.
 takeaway: Hoàn thành danh sách việc cần làm trên iHawk rồi chụp màn hình ngày, giờ và phòng của từng buổi họp nhóm.
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: Định hướng mùa xuân 11–15/1/2027

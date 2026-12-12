@@ -6,7 +6,7 @@ category: home
 title: 国际学生故事与手册编写者
 summary: ISAB 在手册开篇欢迎新同学来到爱荷华。四位国际学生记录了如何适应课程、寻找朋友、使用 ISSS 资源。下方保留他们署名的英文原文。
 takeaway: 这份手册始于 2023 年 Stephen Ogunnubi 在 ISSS 的实习项目，由国际学生共同编写。学生故事之后是原手册的编写和修订名单。
-edited: 2026-11-28
+edited: 2026-11-28T20:19:02-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 国际学生故事与手册编写者, handbook

@@ -6,7 +6,7 @@ category: home
 title: Téléphone, wifi et application du campus
 summary: Pour une SIM ou eSIM, vérifiez le déverrouillage du téléphone, la couverture à domicile, les données et le tarif mensuel.
 takeaway: ITS explique la connexion à eduroam. L’application universitaire rassemble horaires, plans, rendez-vous et activités.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: Téléphone, wifi et application du campus, handbook

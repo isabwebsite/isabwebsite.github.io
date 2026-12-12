@@ -6,7 +6,7 @@ category: study
 title: Classes, study rooms and funding
 summary: Find tomorrow’s room, check what’s due and see where to ask for help. Studying with friends? The room booking steps are below.
 takeaway: Open MyUI in List View to see every enrolled course. Then check the course site in ICON for readings and assignments.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: handbook, courses, syllabus, ICON, Canvas, MyUI, classroom, first assignment, office hours, study room, scholarships, Pivot-RP, TA, RA, research funding

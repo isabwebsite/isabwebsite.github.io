@@ -6,7 +6,7 @@ category: home
 title: Teléfono, wifi y aplicación del campus
 summary: Para elegir una SIM o eSIM, comprueba el desbloqueo del teléfono, la cobertura, los datos y el precio mensual.
 takeaway: ITS explica cómo conectar eduroam. La aplicación de la universidad reúne horarios de clase, mapas, citas y actividades.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: Teléfono, wifi y aplicación del campus, handbook

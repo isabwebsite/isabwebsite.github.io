@@ -6,7 +6,7 @@ category: study
 title: Cours, assistanats et financement
 summary: Dans ICON, consultez les échéances et la pondération des devoirs, contrôles et projets. Profitez des permanences pour poser vos questions.
 takeaway: Précisez vos missions de TA ou RA avec votre responsable. Cherchez des financements dans Pivot-RP et vérifiez les critères auprès du financeur.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:39-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Cours, assistanats et financement, handbook

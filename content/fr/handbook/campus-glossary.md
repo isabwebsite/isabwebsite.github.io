@@ -6,7 +6,7 @@ category: study
 title: Sigles et représentation étudiante
 summary: HawkID est votre identifiant de connexion, UID votre numéro universitaire et Iowa One Card votre carte avec photo. MyUI gère inscriptions et factures, ICON les cours et notes.
 takeaway: Les noms anglais ci-dessous permettent de retrouver les bâtiments, services et instances étudiantes.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:48-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Sigles et représentation étudiante, handbook

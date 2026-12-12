@@ -6,7 +6,7 @@ category: study
 title: What do those campus abbreviations mean?
 summary: A room number, a login and a student group can all look like a string of letters. Start with where you saw them.
 takeaway: In a classroom location, SH means Schaeffer Hall. Next to a course credit value, s.h. means semester hours.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-11-28
 site: ISAB
 tags: campus glossary, campus abbreviations, building codes, SH, IMU, UCC, HawkID, UID, MyUI, ICON, handbook

@@ -6,7 +6,7 @@ category: home
 title: How to go to your first club meeting
 summary: Pick one group you’d like to meet. You can ask what a first visit is like before deciding whether to join.
 takeaway: Search for the group in Engage and confirm the meeting date, room and any sign-up steps. The names below come from the Fall 2026 handbook.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-11-28
 site: ISAB
 tags: student organizations, clubs, first meeting, peer mentors, Engage, iPeer, GradLife, handbook

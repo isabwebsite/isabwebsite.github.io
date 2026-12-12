@@ -6,7 +6,7 @@ category: care
 title: Santé, vaccins et assurance
 summary: Student Health s’occupe des vaccins et du dépistage de la tuberculose. University Benefits renseigne sur les cotisations, les proches et la date de couverture.
 takeaway: Avant un rendez-vous, vérifiez le réseau de soins. University Counseling Service propose un soutien psychologique.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:39-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Santé, vaccins et assurance, handbook

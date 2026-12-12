@@ -6,7 +6,7 @@ category: study
 title: Môn học, trợ giảng và kinh phí nghiên cứu
 summary: Mở đề cương trên ICON để xem trọng số và hạn nộp bài, bài kiểm tra và đồ án. Hỏi giảng viên về trích dẫn trong giờ tiếp sinh viên.
 takeaway: Thống nhất nhiệm vụ TA hoặc RA với người hướng dẫn. Tìm nguồn tài trợ trong Pivot-RP rồi kiểm tra điều kiện của bên tài trợ.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:51-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Môn học, trợ giảng và kinh phí nghiên cứu, handbook

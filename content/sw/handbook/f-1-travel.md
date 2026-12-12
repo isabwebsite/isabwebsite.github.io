@@ -6,7 +6,7 @@ category: move
 title: Safari za wanafunzi wa F-1 na kuhuisha pasipoti
 summary: Visa yako itaisha muhula huu? Angalia unachohitaji kuendelea kusoma Iowa au kurejea Marekani baada ya likizo.
 takeaway: Kabla ya kukata tiketi, hakikisha pasipoti, visa na saini ya safari kwenye I-20 zitakuwa halali siku ya kurudi. Uliza ISSS kama huna uhakika.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

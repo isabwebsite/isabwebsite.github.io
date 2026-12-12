@@ -6,7 +6,7 @@ category: move
 title: Viajes con visa F-1 y renovación del pasaporte
 summary: ¿Tu visa vence este semestre? Revisa qué necesitas para seguir estudiando en Iowa o volver a Estados Unidos después de las vacaciones.
 takeaway: Antes de reservar, comprueba el pasaporte, la visa y la firma del I-20 para la fecha de regreso. Si tienes dudas, consulta a ISSS.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

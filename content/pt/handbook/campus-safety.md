@@ -6,7 +6,7 @@ category: care
 title: Segurança, alertas e eventos
 summary: Confira seus contatos no Hawk Alert e localize o ponto do Nite Ride. Acompanhe os avisos oficiais em uma emergência.
 takeaway: Consulte as diretrizes para manifestações e grandes eventos. Organizadores podem conversar com Campus Safety sobre segurança e acesso.
-edited: 2026-11-28
+edited: 2026-11-28T20:30:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Segurança, alertas e eventos, handbook

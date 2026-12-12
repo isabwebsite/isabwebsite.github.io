@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Offline checks for manuscript integrity, generated links and maintenance behavior."""
 from html.parser import HTMLParser
-from urllib.parse import urlsplit, unquote, urljoin
+from urllib.parse import urlsplit, unquote, urljoin, quote
 from pathlib import Path
+from datetime import datetime
 import json, re, tempfile
 from build import ROOT, Builder, LANGS, inline, markdown, read_article
 from dashboard import EVENTS, EVENT_TOPICS, event_row
@@ -174,6 +175,20 @@ def main():
     # Canonical addresses follow the actual page route, including non-article pages.
     with tempfile.TemporaryDirectory() as folder:
         probe=Builder('2026-11-06','https://preview.example');probe.out=Path(folder)
+        for article in probe.articles:
+            if article['kind'] != 'handbook':
+                continue
+            url = probe.canonical_path(article['path'])
+            metadata = probe.search_metadata(url)
+            data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', metadata)[1])
+            if data.get('image') != (probe.public_url + '/' + quote(article['cover'].lstrip('/')) if article.get('cover') else None):
+                errors.append('Wrong handbook image: ' + url)
+            if data.get('dateModified') != article.get('edited_at'):
+                errors.append('Wrong edit time: ' + url)
+            if 'dateModified' in data:
+                stamp = datetime.fromisoformat(data['dateModified'])
+                if stamp.utcoffset() is None or stamp.date().isoformat() != article['edited']:
+                    errors.append('Incorrect timezone or date: ' + url)
         probe.write('/zh/notes/',probe.shell('Notes','<main id="main"><h1>Notes</h1></main>'))
         if 'href="https://preview.example/zh/notes/"' not in (probe.out/'zh/notes/index.html').read_text():errors.append('Canonical route mismatch')
         for path in ('/', '/en/', '/zh/'):

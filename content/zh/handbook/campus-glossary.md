@@ -6,7 +6,7 @@ category: study
 title: 课表和邮件里的缩写是什么意思？
 summary: 找教室、填表和读活动通知，碰到的缩写各不相同。先看这串字母出现在哪里。
 takeaway: SH 写在教室号旁边，是 Schaeffer Hall 这栋楼。数字后面的 s.h. 要是出现在学分栏，指的是学分（semester hours）。
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 校园缩写, 楼名, 上课, 学分, SH, IMU, UCC, HawkID, UID, MyUI, ICON, handbook

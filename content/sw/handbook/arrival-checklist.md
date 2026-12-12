@@ -6,7 +6,7 @@ category: home
 title: Orodha ya wiki ya kwanza
 summary: Hifadhi anwani, maelekezo ya kuchukua funguo na njia kutoka uwanja wa ndege. Angalia kazi zako na ratiba ya utambulisho kwenye iHawk.
 takeaway: Unganisha eduroam, hakiki chanjo na tarehe ya kuanza kwa bima, kisha tafuta basi la kurudi kutoka dukani. Ukiwa na kazi, soma maelekezo ya SSN.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Orodha ya wiki ya kwanza, handbook

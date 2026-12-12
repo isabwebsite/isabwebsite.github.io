@@ -6,7 +6,7 @@ category: care
 title: Sécurité, alertes et rassemblements
 summary: Vérifiez vos coordonnées Hawk Alert et votre arrêt Nite Ride. Suivez les avis du campus pendant une urgence.
 takeaway: Consultez les consignes avant un rassemblement. Les organisateurs peuvent discuter de la sécurité et des accès avec Campus Safety.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:48-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Sécurité, alertes et rassemblements, handbook

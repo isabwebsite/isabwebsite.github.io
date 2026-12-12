@@ -6,7 +6,7 @@ category: home
 title: Banque, crédit, SSN et impôts
 summary: Demandez quels justificatifs accepte la banque. Comparez frais, intérêts et échéances. Vérifiez le destinataire et le change avant un virement.
 takeaway: Pour un emploi admissible, suivez les consignes SSN d’ISSS. Pour les impôts, vérifiez l’année et l’aide VITA adaptée à votre résidence fiscale.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:39-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Banque, crédit, SSN et impôts, handbook

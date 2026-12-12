@@ -6,7 +6,7 @@ category: home
 title: Vyama vya wanafunzi na walezi rika
 summary: Tumia majina ya Kiingereza yaliyo hapa chini kutafuta mawasiliano na mikutano katika orodha ya vyama ya chuo.
 takeaway: iPeer Connections ni kwa wanafunzi wa shahada ya kwanza. GradLife Peer-to-Peer ni kwa wanafunzi wa uzamili na shahada za kitaaluma. ISAB hushughulikia masuala ya wanafunzi wa kimataifa.
-edited: 2026-11-28
+edited: 2026-11-28T20:32:00-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Vyama vya wanafunzi na walezi rika, handbook

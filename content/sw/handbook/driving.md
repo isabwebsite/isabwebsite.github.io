@@ -6,7 +6,7 @@ category: move
 title: Usafiri, leseni na kununua gari
 summary: Panga safari ya basi. Ukiwa na leseni ya nchi nyingine, soma maelekezo ya Iowa DOT kwa wanafunzi kabla ya kuweka miadi ya mtihani.
 takeaway: Kabla ya kulipa, hakiki hati ya umiliki, uhamisho wa umiliki, usajili na gharama ya bima.
-edited: 2026-11-28
+edited: 2026-11-28T21:10:28-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Usafiri, leseni na kununua gari, handbook

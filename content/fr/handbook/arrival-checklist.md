@@ -6,7 +6,7 @@ category: home
 title: La première semaine
 summary: Enregistrez votre adresse, les modalités de remise des clés et le trajet depuis l’aéroport. Consultez vos démarches et votre accueil dans iHawk.
 takeaway: Connectez eduroam, vérifiez vaccins et assurance, puis repérez le bus de retour des courses. Si vous travaillez, consultez les démarches pour le SSN.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: La première semaine, handbook

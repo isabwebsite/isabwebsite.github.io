@@ -6,7 +6,7 @@ category: home
 title: 初到第一周，照着清单一件件办
 summary: 先解决怎么到住处、到哪儿拿钥匙。安顿下来，再看看第一周有哪些预约和材料跟自己有关。
 takeaway: 把住处地址、取钥匙的地点、联系人电话和接车确认信息放进同一条备忘录。登机前试试断网能不能打开。
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: handbook, 第一周, 清单, 迎新, 到校, iHawk, HawkID, Iowa One Card, 学生证, 钥匙, 超市, MMR, SSN

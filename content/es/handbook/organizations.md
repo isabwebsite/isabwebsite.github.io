@@ -6,7 +6,7 @@ category: home
 title: Asociaciones y mentoría
 summary: Busca el nombre inglés de los grupos del manual en el directorio universitario para encontrar contactos y reuniones actuales.
 takeaway: iPeer Connections conecta a estudiantes de grado. Para posgrado y estudios profesionales está GradLife Peer-to-Peer. ISAB representa inquietudes internacionales.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:19-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Asociaciones y mentoría, handbook

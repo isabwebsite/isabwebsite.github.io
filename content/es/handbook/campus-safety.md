@@ -6,7 +6,7 @@ category: care
 title: Seguridad, alertas y actos públicos
 summary: Revisa tus datos en Hawk Alert y localiza la parada de Nite Ride. Consulta los avisos oficiales durante una emergencia.
 takeaway: Para manifestaciones y actos multitudinarios, consulta las pautas de la universidad. Los organizadores pueden contactar con Campus Safety.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:19-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Seguridad, alertas y actos públicos, handbook

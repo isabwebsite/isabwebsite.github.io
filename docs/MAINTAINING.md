@@ -63,6 +63,10 @@ When the edition changes, ask the AI to check every return link, the homepage, t
 
 ### Help readers find the guide
 
+Keep using `YYYY-MM-DD` for the `edited` field. If the precise edit time is known, a timestamp with its UTC offset also works. An AI editor can read the time from the corresponding content commit. Never use the build time. The page and sitemap display the day. Only a verified timestamp goes into the article’s search metadata. Each edition uses its actual handbook cover.
+
+Try the [Google Rich Results Test](https://search.google.com/test/rich-results) with a public handbook URL. A successful fetch means the test could read the page. It does not confirm Google has indexed it.
+
 Share [the English handbook](https://isabwebsite.github.io/handbook/) or choose a [language-specific link](https://isabwebsite.github.io/directory/). These addresses keep working when the PDF changes. The build keeps older edition URLs readable and tells search engines which address to use. Each article’s `edited` date supplies its sitemap update date. Change it only when you make a meaningful edit.
 
 If the committee has a transferable Google account, use a [Search Console URL-prefix property](https://support.google.com/webmasters/answer/9008080) for `https://isabwebsite.github.io/`. Verify with that account, submit [sitemap.xml](https://isabwebsite.github.io/sitemap.xml) and [inspect sample URLs](https://support.google.com/webmasters/answer/9012289) including the handbook in two languages. A sitemap can help discovery but cannot guarantee indexing. Never put a password or account recovery code in this project.

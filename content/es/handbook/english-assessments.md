@@ -6,7 +6,7 @@ category: study
 title: Inglés: lectura, escucha, escritura y expresión oral
 summary: Consulta las exenciones y las instrucciones de tu departamento. En el EPE se resumen dos lecturas y una charla y se defiende una opinión con las tres fuentes.
 takeaway: La entrevista pasa de temas cotidianos a académicos. Para enseñar como TA, pregunta por la evaluación oral SPEC. El programa ESL ofrece ejercicios y criterios de evaluación.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:19-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Inglés: lectura, escucha, escritura y expresión oral, handbook

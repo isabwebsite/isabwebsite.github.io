@@ -6,7 +6,7 @@ category: move
 title: Transportation, driving and buying a car
 summary: Plan the airport ride and your first bus trip. If you already hold a foreign licence, check Iowa DOT’s student guidance before booking a knowledge or road test.
 takeaway: Before paying a dealer or private seller, check the vehicle title, ownership transfer, registration paperwork and insurance costs. Use the county treasurer instructions linked by Iowa DOT.
-edited: 2026-11-28
+edited: 2026-11-28T21:08:35-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Transportation, driving and buying a car, handbook

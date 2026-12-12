@@ -6,7 +6,7 @@ category: home
 title: Hội sinh viên và cố vấn đồng trang lứa
 summary: Tìm tên tiếng Anh của các hội dưới đây trong danh bạ của trường để xem liên hệ và buổi gặp sắp tới.
 takeaway: Sinh viên đại học tìm iPeer Connections; học viên sau đại học và chương trình chuyên nghiệp tìm GradLife Peer-to-Peer. ISAB tiếp nhận vấn đề chung của sinh viên quốc tế.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:35-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Hội sinh viên và cố vấn đồng trang lứa, handbook

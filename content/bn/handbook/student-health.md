@@ -6,7 +6,7 @@ category: care
 title: স্বাস্থ্য, টিকা ও বিমা
 summary: টিকার নথি ও যক্ষ্মা পরীক্ষা সম্পর্কে Student Health-এ যোগাযোগ করুন। প্রিমিয়াম, পরিবারের বিমা ও শুরুর তারিখ University Benefits-এ জেনে নিন।
 takeaway: অ্যাপয়েন্টমেন্ট নেওয়ার আগে ক্লিনিকটি বিমার নেটওয়ার্কে আছে কি না দেখুন। মানসিক সহায়তার জন্য University Counseling Service দেখুন।
-edited: 2026-11-28
+edited: 2026-11-28T21:30:28-06:00
 checked: 2026-11-28
 site: ISAB
 tags: স্বাস্থ্য, টিকা ও বিমা, handbook

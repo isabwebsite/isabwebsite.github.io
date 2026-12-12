@@ -6,7 +6,7 @@ category: home
 title: Utambulisho wa wanafunzi wa kimataifa wa UIowa na mikutano ya vikundi
 summary: Utambulisho wa muhula wa masika 2027 utafanyika tarehe 11 hadi 15 Januari kwa wanafunzi wa shahada ya kwanza, masomo ya juu na programu za kitaaluma. Kila kikundi kina ratiba yake.
 takeaway: Kamilisha orodha ya maandalizi kwenye iHawk. Hifadhi picha ya skrini yenye tarehe, saa na chumba cha kila mkutano.
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: Utambulisho · 11–15 Januari 2027

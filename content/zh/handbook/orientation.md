@@ -6,7 +6,7 @@ category: home
 title: 爱荷华大学国际新生迎新日程和小组活动
 summary: 2027 年春季国际生迎新（Orientation）在 1 月 11–15 日，本科生、研究生和专业学位学生同一周参加。你所在的 Small Group 哪天见、几点见、在哪栋楼，要看自己的日程。
 takeaway: 在 iHawk 完成 Pre-Arrival Checklist（行前清单），把每次小组活动的日期、时间和房间号截个图，没网也能查。
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: 2027 春季迎新 · 1 月 11–15 日

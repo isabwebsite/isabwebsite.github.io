@@ -6,7 +6,7 @@ category: home
 title: Relatos e créditos
 summary: O ISAB dá as boas-vindas aos estudantes. Quatro relatos assinados, no inglês original, contam como estudantes encontraram apoio e amizades.
 takeaway: O manual surgiu em 2023 do estágio de Stephen Ogunnubi no ISSS. Os créditos vêm após os depoimentos.
-edited: 2026-11-28
+edited: 2026-11-28T20:30:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Relatos e créditos, handbook

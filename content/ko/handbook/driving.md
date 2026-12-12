@@ -6,7 +6,7 @@ category: move
 title: 교통·운전면허·자동차 구입
 summary: 공항 교통편과 버스 노선을 확인하세요. 외국 면허가 있다면 시험을 예약하기 전에 Iowa DOT의 학생 안내를 읽어 보세요.
 takeaway: 차량 대금을 내기 전에 소유권 증서, 명의 이전, 등록 서류와 보험료를 확인하세요.
-edited: 2026-11-28
+edited: 2026-11-28T21:09:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 교통·운전면허·자동차 구입, handbook

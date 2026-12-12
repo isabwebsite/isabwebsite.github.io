@@ -6,7 +6,7 @@ category: move
 title: Transporte, habilitação e compra de carro
 summary: Confira o ônibus e, se tiver habilitação estrangeira, leia as orientações do Iowa DOT antes de marcar a prova.
 takeaway: Antes de pagar, verifique o título de propriedade, a transferência, o registro e o custo do seguro.
-edited: 2026-11-28
+edited: 2026-11-28T21:09:30-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Transporte, habilitação e compra de carro, handbook

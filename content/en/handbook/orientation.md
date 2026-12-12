@@ -6,7 +6,7 @@ category: home
 title: UIowa international student orientation and Small Groups
 summary: Spring 2027 orientation runs January 11–15 for undergraduate, graduate and professional students. Your Small Group meets at the time and place on your own schedule.
 takeaway: Finish your Pre-Arrival Checklist in iHawk, then save the date, time and room for each Small Group meeting. Keep a screenshot you can open without Wi-Fi.
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: Spring 2027 orientation · Jan 11–15

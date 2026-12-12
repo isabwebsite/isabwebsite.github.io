@@ -6,7 +6,7 @@ category: home
 title: Getting online in Iowa City
 summary: No U.S. data plan yet? You can set up campus Wi-Fi first. Downtown, the public library has computers, printers and a scanner.
 takeaway: For eduroam, type your HawkID followed by @uiowa.edu in the username field. Choose the instructions for your device before you start.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: handbook, phone, Wi-Fi, wifi, internet, SIM, eSIM, eduroam, HawkID, UI-Guest, Android, iPhone, printing, scanner, ICPL, campus apps

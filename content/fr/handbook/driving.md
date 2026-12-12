@@ -6,7 +6,7 @@ category: move
 title: Transports, permis et achat d’une voiture
 summary: Repérez les bus. Avec un permis étranger, consultez les consignes étudiantes de l’Iowa DOT avant de réserver un examen.
 takeaway: Avant de payer, vérifiez le titre de propriété, les formalités de cession et d’immatriculation ainsi que le prix de l’assurance.
-edited: 2026-11-28
+edited: 2026-11-28T21:09:12-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Transports, permis et achat d’une voiture, handbook

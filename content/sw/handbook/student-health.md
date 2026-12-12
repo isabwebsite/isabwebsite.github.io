@@ -6,7 +6,7 @@ category: care
 title: Afya, chanjo na bima
 summary: Wasiliana na Student Health kuhusu chanjo na uchunguzi wa kifua kikuu. Uliza University Benefits kuhusu malipo, wategemezi na tarehe ya kuanza kwa bima.
 takeaway: Kabla ya miadi, hakikisha kliniki imo katika mtandao wa bima yako. University Counseling Service hutoa usaidizi wa kisaikolojia.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:33-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Afya, chanjo na bima, handbook

@@ -6,7 +6,7 @@ category: home
 title: 학생들의 이야기와 제작진
 summary: ISAB가 신입생을 환영합니다. 네 학생이 아이오와에서 친구를 사귀고 도움을 받은 경험을 영어 원문으로 소개합니다.
 takeaway: 이 안내서는 2023년 Stephen Ogunnubi의 ISSS 실습에서 시작되었습니다. 학생 수기 다음에 제작진 명단이 있습니다.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 학생들의 이야기와 제작진, handbook

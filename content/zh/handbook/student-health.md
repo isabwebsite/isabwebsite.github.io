@@ -6,7 +6,7 @@ category: care
 title: 看病、疫苗与医疗保险
 summary: 疫苗记录和 TB 筛查找 Student Health；保险登记、保费、家属保障和生效日找 University Benefits。入学和入职时间不同时，尤其要核对首月保障。
 takeaway: 预约前查诊所是否在保险网络内。有心理咨询需求，可以直接查看 University Counseling Service 的服务入口。
-edited: 2026-11-28
+edited: 2026-11-28T21:27:43-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 看病、疫苗与医疗保险, handbook
