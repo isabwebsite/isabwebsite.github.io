@@ -6,14 +6,16 @@ category: home
 title: पहले सप्ताह की सूची
 summary: पता, चाबी लेने की जानकारी और हवाई अड्डे से रास्ता सहेजें। पहुँचने पर iHawk में अपने काम और परिचय कार्यक्रम का समय देखें।
 takeaway: eduroam से जुड़ें, टीकाकरण रिकॉर्ड और बीमा की शुरुआत की तारीख देखें। दुकान से वापसी की बस खोजें। नौकरी मिली है तो SSN के निर्देश देखें।
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: पहले सप्ताह की सूची, handbook
 related: handbook/fall-2026
 ---
 
-## पहुँचने के दिन सबसे पहले ये दो काम करें
+## आयोवा सिटी में पहले कुछ दिन
+
+[ओरिएंटेशन की तारीखें और समूह बैठकें](/hi/guides/handbook/orientation/)
 
 1. **MMR** — टीकाकरण का रिकॉर्ड देखें। यदि MMR की किसी आवश्यक खुराक का प्रमाण नहीं है, तो स्वयं Student Health को 319-335-8394 पर फ़ोन करें, ज़रूरी दस्तावेज़ पूछें और आवश्यकता होने पर टीके का समय तय करें। [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — अपने HawkID से MyUI में लॉग इन करके देखें। समस्या हो तो ITS से संपर्क करें। अपना भौतिक छात्र कार्ड Iowa One Card लेने के लिए MyUI के निर्देश देखें और कार्ड कार्यालय में मान्य सरकारी फ़ोटो पहचान पत्र ले जाएँ जिसे विश्वविद्यालय स्वीकार करता हो। [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)

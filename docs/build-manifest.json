@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "articles": 869,
-  "unique_articles": 79,
-  "routes": 1225,
+  "articles": 880,
+  "unique_articles": 80,
+  "routes": 1236,
   "languages": [
     "en",
     "zh",
@@ -95,7 +95,7 @@
       "lang": "ar",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/banking-tax.md",
@@ -152,6 +152,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ar/handbook/orientation.md",
+      "path": "/ar/guides/handbook/orientation/",
+      "lang": "ar",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/phone-internet.md",
@@ -727,7 +735,7 @@
       "lang": "bn",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/banking-tax.md",
@@ -784,6 +792,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/bn/handbook/orientation.md",
+      "path": "/bn/guides/handbook/orientation/",
+      "lang": "bn",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/phone-internet.md",
@@ -1418,6 +1434,14 @@
       "edited": "2026-12-12"
     },
     {
+      "file": "content/en/handbook/orientation.md",
+      "path": "/en/guides/handbook/orientation/",
+      "lang": "en",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/en/handbook/phone-internet.md",
       "path": "/en/guides/handbook/phone-internet/",
       "lang": "en",
@@ -1991,7 +2015,7 @@
       "lang": "es",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/banking-tax.md",
@@ -2048,6 +2072,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/es/handbook/orientation.md",
+      "path": "/es/guides/handbook/orientation/",
+      "lang": "es",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/phone-internet.md",
@@ -2623,7 +2655,7 @@
       "lang": "fr",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/banking-tax.md",
@@ -2680,6 +2712,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/fr/handbook/orientation.md",
+      "path": "/fr/guides/handbook/orientation/",
+      "lang": "fr",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/phone-internet.md",
@@ -3255,7 +3295,7 @@
       "lang": "hi",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/banking-tax.md",
@@ -3312,6 +3352,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/hi/handbook/orientation.md",
+      "path": "/hi/guides/handbook/orientation/",
+      "lang": "hi",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/phone-internet.md",
@@ -3887,7 +3935,7 @@
       "lang": "ko",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/banking-tax.md",
@@ -3944,6 +3992,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/ko/handbook/orientation.md",
+      "path": "/ko/guides/handbook/orientation/",
+      "lang": "ko",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/phone-internet.md",
@@ -4519,7 +4575,7 @@
       "lang": "pt",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/banking-tax.md",
@@ -4576,6 +4632,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/pt/handbook/orientation.md",
+      "path": "/pt/guides/handbook/orientation/",
+      "lang": "pt",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/phone-internet.md",
@@ -5151,7 +5215,7 @@
       "lang": "sw",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/banking-tax.md",
@@ -5208,6 +5272,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/sw/handbook/orientation.md",
+      "path": "/sw/guides/handbook/orientation/",
+      "lang": "sw",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/phone-internet.md",
@@ -5783,7 +5855,7 @@
       "lang": "vi",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/banking-tax.md",
@@ -5840,6 +5912,14 @@
       "key": "handbook/organizations",
       "checked": "2026-11-28",
       "edited": "2026-11-28"
+    },
+    {
+      "file": "content/vi/handbook/orientation.md",
+      "path": "/vi/guides/handbook/orientation/",
+      "lang": "vi",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/phone-internet.md",
@@ -6471,6 +6551,14 @@
       "lang": "zh",
       "key": "handbook/organizations",
       "checked": "2026-11-28",
+      "edited": "2026-12-12"
+    },
+    {
+      "file": "content/zh/handbook/orientation.md",
+      "path": "/zh/guides/handbook/orientation/",
+      "lang": "zh",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
       "edited": "2026-12-12"
     },
     {

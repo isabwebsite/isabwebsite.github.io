@@ -21,7 +21,7 @@ related: ride/cid-arrival, handbook/phone-internet, handbook/study-funding
 
 ## 到校头几天
 
-- **看自己的日程。** [登录 iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)，核对报到任务和迎新时间。登不进去可以先看 [HawkID 帮助](https://its.uiowa.edu/services/hawkid)。
+- **看自己的日程。** 先查[迎新周和小组安排](/zh/guides/handbook/orientation/)，再[登录 iHawk](https://ihawk.uiowa.edu/) 核对自己的日程。登不进去可以先看 [HawkID 帮助](https://its.uiowa.edu/services/hawkid)。
 - **领学生证 Iowa One Card。** 先看[哪种领卡方式适合自己](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)。带上获认可、在有效期内的政府签发带照片证件原件，手机里的照片不能用来领卡。
 - **尽早看疫苗记录。** 审核可能要几个工作日。缺少 MMR 记录，可以先看[材料提交说明](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)。要预约可以打 319-335-8394。记得另外[核对保险生效日期](/zh/guides/practical/health-records-and-coverage/)。
 - **找到第一堂课的教室。** 先[连校园网](/zh/guides/handbook/phone-internet/)，再[去 MyUI 看楼名和房间号](/zh/guides/handbook/study-funding/)。顺便看日程里有没有[英语评估](/zh/guides/handbook/english-assessments/)。

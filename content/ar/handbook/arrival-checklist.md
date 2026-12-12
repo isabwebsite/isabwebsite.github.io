@@ -6,14 +6,16 @@ category: home
 title: قائمة الأسبوع الأول
 summary: احفظ عنوان السكن وطريقة استلام المفاتيح والطريق من المطار. عند الوصول راجع مهامك وموعد اللقاء التعريفي في iHawk.
 takeaway: اتصل بشبكة eduroam وراجع سجل اللقاحات وتاريخ بدء التأمين وحافلة العودة من المتجر. إذا كان لديك عمل فراجع إرشادات SSN.
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: قائمة الأسبوع الأول, handbook
 related: handbook/fall-2026
 ---
 
-## خطوتان في يوم الوصول
+## أيامك الأولى في آيوا سيتي
+
+[مواعيد التهيئة ولقاءات المجموعات](/ar/guides/handbook/orientation/)
 
 1. **MMR** — راجع سجل التطعيم. إذا لم يكن لديك ما يثبت تلقي إحدى جرعات MMR المطلوبة، فاتصل بنفسك بمركز Student Health على الرقم 319-335-8394 واسأل عن الوثائق المطلوبة واحجز موعدًا للتطعيم عند الحاجة. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — جرّب تسجيل الدخول إلى MyUI باستخدام HawkID، وتواصل مع ITS إذا واجهت مشكلة. لاستلام بطاقتك الجامعية Iowa One Card، راجع تعليمات MyUI وأحضر إلى مكتب البطاقات وثيقة هوية حكومية سارية تحمل صورتك وتقبلها الجامعة. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)

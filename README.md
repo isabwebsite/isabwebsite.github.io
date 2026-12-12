@@ -9,7 +9,7 @@ Student editors from the International Student Advisory Board (ISAB) maintain th
 
 ## Find a handbook page
 
-[First week](https://isabwebsite.github.io/en/guides/handbook/arrival-checklist/) · [Wi-Fi and printing](https://isabwebsite.github.io/en/guides/handbook/phone-internet/) · [Classes and study rooms](https://isabwebsite.github.io/en/guides/handbook/study-funding/) · [Meet other students](https://isabwebsite.github.io/en/guides/handbook/organizations/)
+[Orientation and Small Groups](https://isabwebsite.github.io/en/guides/handbook/orientation/) · [First week](https://isabwebsite.github.io/en/guides/handbook/arrival-checklist/) · [Wi-Fi and printing](https://isabwebsite.github.io/en/guides/handbook/phone-internet/) · [Classes and study rooms](https://isabwebsite.github.io/en/guides/handbook/study-funding/) · [Meet other students](https://isabwebsite.github.io/en/guides/handbook/organizations/)
 
 For editors, [update the handbook with AI](docs/MAINTAINING.md#update-the-handbook) or open the [English](content/en/handbook/) and [Chinese](content/zh/handbook/) manuscripts.
 

@@ -6,14 +6,16 @@ category: home
 title: Danh sách việc cần làm tuần đầu
 summary: Lưu địa chỉ, cách nhận chìa khóa và đường đi từ sân bay. Khi đến nơi, kiểm tra nhiệm vụ và lịch định hướng trong iHawk.
 takeaway: Kết nối eduroam, kiểm tra hồ sơ tiêm chủng, ngày bảo hiểm bắt đầu và xe buýt về từ siêu thị. Nếu có việc làm, xem hướng dẫn SSN.
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: Danh sách việc cần làm tuần đầu, handbook
 related: handbook/fall-2026
 ---
 
-## Hai việc nên làm ngay ngày đến trường
+## Những ngày đầu ở Iowa City
+
+[Lịch định hướng và sinh hoạt nhóm](/vi/guides/handbook/orientation/)
 
 1. **MMR** — Kiểm tra hồ sơ tiêm chủng. Nếu thiếu giấy xác nhận một liều MMR bắt buộc, hãy tự gọi Student Health theo số 319-335-8394 để hỏi cần nộp gì và hẹn tiêm nếu cần. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — Đăng nhập MyUI để kiểm tra HawkID. Liên hệ ITS nếu gặp khó khăn. Để nhận thẻ sinh viên Iowa One Card, xem hướng dẫn trên MyUI và mang giấy tờ tùy thân có ảnh do chính phủ cấp, còn hiệu lực và được trường chấp nhận đến văn phòng cấp thẻ. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)

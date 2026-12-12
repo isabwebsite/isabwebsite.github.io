@@ -249,6 +249,18 @@ class Builder:
             body += figure
     return body
 
+ def handbook_feature(self, lang):
+    """Show a dated shortcut while keeping the article in the topic index."""
+    key = self.editorial.get('handbook_feature')
+    if not key:
+        return ''
+    until = date.fromisoformat(self.editorial['handbook_feature_until']).isoformat()
+    article = self.by_key.get((lang, key))
+    if self.today > until or not article or not article.get('spotlight'):
+        return ''
+    return (f'<a class="book-feature" href="{article["path"]}" data-show-until="{until}">'
+            f'{escape(article["spotlight"])} <span class="direction" aria-hidden="true">→</span></a>')
+
  def handbook_index(self, a, cover):
     """Lift the last Markdown section above the guide without renumbering shared links."""
     headings = [(anchor, title) for anchor, title, level in a['headings'] if level == 2]
@@ -269,12 +281,14 @@ class Builder:
         groups[i] = re.sub(r'(<li><a [^>]+>[^<]*</a>) · ', r'\1', groups[i])
     columns = ''.join(f'<section>{group}</section>' for group in groups[1:])
     toc = [*chapters, first]
+    shortcut = self.handbook_feature(a['lang']) or (
+        f'<a href="#{topics[0]}">{escape(topics[1])} <span aria-hidden="true">↓</span></a>')
     hero = (
         f'<header class="book-header"><div><p class="dash-place">{escape(a["site"])}</p>'
         f'<h1>{escape(a["title"]).replace("Iowa City", "Iowa City")}</h1><p class="book-summary">{escape(a["summary"])}</p>'
         f'<div class="book-actions"><a href="#{chapters[0][0]}">{escape(chapters[0][1])} '
         '<span class="direction" aria-hidden="true">→</span></a>'
-        f'<a href="#{topics[0]}">{escape(topics[1])} <span aria-hidden="true">↓</span></a></div>'
+        f'{shortcut}</div>'
         f'</div>{cover}</header>'
         f'<nav class="book-topics" aria-labelledby="{topics[0]}">{title}'
         f'<div class="book-groups">{columns}</div></nav>'

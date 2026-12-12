@@ -80,6 +80,9 @@
   }
   const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
   const today=`${dateParts.year}-${dateParts.month}-${dateParts.day}`;
+  for(const link of document.querySelectorAll('[data-show-until]')){
+    if(link.dataset.showUntil<today)link.remove();
+  }
   for(const element of document.querySelectorAll('[data-event-end]')){
     const past=element.dataset.eventState==='past'||Boolean(element.dataset.eventEnd&&element.dataset.eventEnd<today);
     if(element.hasAttribute('data-event-notice'))element.hidden=!past;

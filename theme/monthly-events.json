@@ -382,6 +382,19 @@
       "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B12:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
+      "title": "International Student Orientation",
+      "city": "Iowa City",
+      "venue": "University of Iowa",
+      "sessions": [
+        {
+          "date": "2027-01-11/2027-01-15"
+        }
+      ],
+      "time_notice": "orientation_schedule",
+      "time_url": "https://ihawk.uiowa.edu/",
+      "url": "https://international.uiowa.edu/ISSS/new-students/orientation-dates"
+    },
+    {
       "title": "Iowa Hawkeyes vs. Northwestern",
       "city": "Iowa City",
       "venue": "Carver-Hawkeye Arena",

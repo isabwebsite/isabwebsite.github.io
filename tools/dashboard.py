@@ -109,7 +109,7 @@ def home(builder,lang):
             '<p class="dash-place"><bdi lang="en">University of Iowa · Iowa City</bdi></p>'
             f'<h1>{heading}</h1><p class="dash-intro">{escape(t["intro"])}</p>'
             f'<a class="handbook-link" href="{handbook["path"]}">{escape(t["handbook"])}'
-            f'<span class="direction" aria-hidden="true">→</span></a></div>{art}</header>'
+            f'<span class="direction" aria-hidden="true">→</span></a>{builder.handbook_feature(lang)}</div>{art}</header>'
             f'<section class="dash-topics"><h2 id="topics-heading">{escape(t["topics_heading"])}</h2>'
             f'<nav class="dash-tiles" aria-labelledby="topics-heading">{"".join(tiles)}</nav></section>{breaks(lang)}</main>')
     page=builder.shell(t['home_title'],body,lang,'home',description=t['intro'])
@@ -162,7 +162,7 @@ def event_row(record, lang):
         schedule = ''.join(slots)
         if any(not session.get('times') for session in record['sessions']):
             notice = t[record.get('time_notice', 'event_check_time')]
-            schedule += '<small class="event-slot">' + link(notice, record['url']) + '</small>'
+            schedule += '<small class="event-slot">' + link(notice, record.get('time_url', record['url'])) + '</small>'
     kind = t['event_kinds'][record['kind']] if record.get('kind') else ''
     admission = t['event_admission'][record['admission']] if record.get('admission') else ''
     detail = ' · '.join(escape(label) for label in (kind, admission) if label)

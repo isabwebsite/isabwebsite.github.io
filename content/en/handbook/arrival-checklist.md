@@ -21,7 +21,7 @@ related: ride/cid-arrival, handbook/phone-internet, handbook/study-funding
 
 ## Your first few days on campus
 
-- **Check your deadlines.** [Sign in to iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival) for your checklist and orientation schedule. If you’re stuck at sign-in, start with [HawkID help](https://its.uiowa.edu/services/hawkid).
+- **Check your deadlines.** [Find your orientation dates and Small Group](/en/guides/handbook/orientation/), then check your personal schedule in [iHawk](https://ihawk.uiowa.edu/). If you’re stuck at sign-in, start with [HawkID help](https://its.uiowa.edu/services/hawkid).
 - **Pick up your Iowa One Card.** Check [which pickup instructions apply](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card). Bring an accepted, valid government photo ID in its original form. A photo on your phone won’t work.
 - **Check your health records early.** Allow a few business days for review. Missing an MMR record? [Check the submission instructions](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements). For an appointment, call 319-335-8394. [Check your insurance start date separately](/en/guides/practical/health-records-and-coverage/).
 - **Find your classroom.** [Set up campus Wi-Fi](/en/guides/handbook/phone-internet/), then [check the building and room in MyUI](/en/guides/handbook/study-funding/). Look for any [English assessment](/en/guides/handbook/english-assessments/) on your schedule.

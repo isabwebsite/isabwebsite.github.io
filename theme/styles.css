@@ -134,6 +134,13 @@ html[dir="rtl"] .card-meta > span:last-child { margin-left: 0; margin-inline-sta
 }
 .handbook-link:hover { color: #132b24; background: #ffe69f; }
 .handbook-link:focus-visible { outline-color: white; }
+.book-feature { text-decoration: underline; text-underline-offset: .25em; }
+.dash-lead .book-feature {
+  display: flex; align-items: center; gap: .55rem; width: fit-content; max-width: 100%;
+  margin-top: .45rem; min-height: 44px; color: var(--gold); font-weight: 620; line-height: 1.45;
+}
+.dash-lead .book-feature:hover { color: white; }
+.dash-lead .book-feature:focus-visible { outline-color: white; }
 .dash-image { position: relative; display: block; align-self: stretch; min-height: 15rem; }
 .dash-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
 .dash-image figcaption { position: absolute; inset-inline-end: .7rem; inset-block-end: .6rem; color: #fff; font-size: .72rem; }

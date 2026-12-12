@@ -61,6 +61,12 @@ Copy this request into your AI tool and replace the words in brackets.
 
 When the edition changes, ask the AI to check every return link, the homepage, the PDF date and the short handbook links. A web edit does not change the attached PDF.
 
+### Before each orientation
+
+Copy this request into your AI tool.
+
+> Check the [arrival dates](https://international.uiowa.edu/ISSS/new-students/orientation-dates) and [Small Group instructions](https://international.uiowa.edu/ISSS/new-students/orientation-overview). Update the [orientation article](../content/en/handbook/orientation.md) and its translations, including each `spotlight` line. Set `handbook_feature_until` in `theme/editorial.json` to the last day of orientation in Iowa City. Update the matching entry in `theme/monthly-events.json`. Keep each student's meeting time and room private. Direct readers to their personal iHawk schedules. Check each language on the homepage, in the handbook and on the calendar. Show the preview before publishing.
+
 ## What the files mean
 
 | Location | Purpose |

@@ -6,14 +6,16 @@ category: home
 title: Primeira semana
 summary: Guarde o endereço, as instruções para pegar as chaves e a rota do aeroporto. Confira as tarefas e a orientação no iHawk.
 takeaway: Conecte-se à eduroam, confira vacinas e seguro e planeje a volta do supermercado. Se tiver emprego, consulte as instruções sobre o SSN.
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: Primeira semana, handbook
 related: handbook/fall-2026
 ---
 
-## Duas providências no dia da chegada
+## Seus primeiros dias em Iowa City
+
+[Datas de orientação e grupos](/pt/guides/handbook/orientation/)
 
 1. **MMR** — Confira a carteira de vacinação. Se faltar comprovante de uma dose exigida da tríplice viral (MMR), ligue para Student Health no 319-335-8394 para saber o que enviar e agendar a vacinação, se necessário. [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
 2. **HawkID / Iowa One Card** — Teste seu HawkID entrando no MyUI. Em caso de dificuldade, fale com o ITS. Para retirar a Iowa One Card física, confira as instruções no MyUI e leve ao posto um documento oficial com foto, válido e aceito. [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
