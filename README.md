@@ -3,7 +3,7 @@
 Student editors from the International Student Advisory Board (ISAB) maintain this independent guide for University of Iowa students. Find food, shopping, student movie tickets, campus resources and monthly events in Iowa City, Coralville and North Liberty.
 
 - [UIowa international student life guide](https://isabwebsite.github.io/) · [爱荷华大学留学生生活指南](https://isabwebsite.github.io/zh/) · [All 11 languages](https://isabwebsite.github.io/directory/)
-- [UIowa international student handbook](https://isabwebsite.github.io/handbook/) · [中文新生手册](https://isabwebsite.github.io/zh/handbook/) — these links open the edition selected by the current committee.
+- [UIowa international student handbook](https://isabwebsite.github.io/handbook/) · [爱荷华大学国际新生手册](https://isabwebsite.github.io/zh/handbook/) — these links open the edition selected by the current committee.
 - **Latest project files:** [club repository](https://github.com/isabwebsite/isabwebsite.github.io)
 - **Check an update:** [automatic checks and publishing](https://github.com/isabwebsite/isabwebsite.github.io/actions)
 
@@ -13,7 +13,19 @@ Student editors from the International Student Advisory Board (ISAB) maintain th
 
 ### Read the handbook in your language
 
-[Guía para estudiantes internacionales de la Universidad de Iowa](https://isabwebsite.github.io/es/handbook/) · [دليل الطلاب الدوليين في جامعة آيوا (UIowa)](https://isabwebsite.github.io/ar/handbook/) · [आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्रों की मार्गदर्शिका](https://isabwebsite.github.io/hi/handbook/) · [아이오와 대학교 유학생 안내서 (UIowa)](https://isabwebsite.github.io/ko/handbook/) · [Cẩm nang du học sinh tại Đại học Iowa](https://isabwebsite.github.io/vi/handbook/) · [Guide des étudiants internationaux à l’Université de l’Iowa](https://isabwebsite.github.io/fr/handbook/) · [আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের নির্দেশিকা](https://isabwebsite.github.io/bn/handbook/) · [Guia para estudantes internacionais da Universidade de Iowa](https://isabwebsite.github.io/pt/handbook/) · [Mwongozo wa wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa](https://isabwebsite.github.io/sw/handbook/)
+| Language | Student handbook |
+| --- | --- |
+| English | [International student handbook for the University of Iowa](https://isabwebsite.github.io/handbook/) |
+| 简体中文 | [爱荷华大学国际新生手册](https://isabwebsite.github.io/zh/handbook/) |
+| Español | [Guía para estudiantes internacionales de la Universidad de Iowa](https://isabwebsite.github.io/es/handbook/) |
+| العربية | [دليل الطلاب الدوليين في جامعة آيوا (UIowa)](https://isabwebsite.github.io/ar/handbook/) |
+| हिन्दी | [आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्रों की मार्गदर्शिका](https://isabwebsite.github.io/hi/handbook/) |
+| 한국어 | [아이오와 대학교 유학생 안내서 (UIowa)](https://isabwebsite.github.io/ko/handbook/) |
+| Tiếng Việt | [Cẩm nang du học sinh tại Đại học Iowa](https://isabwebsite.github.io/vi/handbook/) |
+| Français | [Guide des étudiants internationaux à l’Université de l’Iowa](https://isabwebsite.github.io/fr/handbook/) |
+| বাংলা | [আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের নির্দেশিকা](https://isabwebsite.github.io/bn/handbook/) |
+| Português | [Guia para estudantes internacionais da Universidade de Iowa](https://isabwebsite.github.io/pt/handbook/) |
+| Kiswahili | [Mwongozo wa wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa](https://isabwebsite.github.io/sw/handbook/) |
 
 For editors, [update the handbook with AI](docs/MAINTAINING.md#update-the-handbook) or open the [English](content/en/handbook/) and [Chinese](content/zh/handbook/) manuscripts.
 

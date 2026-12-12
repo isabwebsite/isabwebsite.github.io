@@ -6,7 +6,7 @@ category: home
 title: Témoignages et crédits
 summary: ISAB souhaite la bienvenue aux nouveaux étudiants. Quatre récits signés, reproduits en anglais, racontent les rencontres et le soutien à l’arrivée.
 takeaway: Le guide est né en 2023 du stage de Stephen Ogunnubi à ISSS. Les crédits suivent les témoignages.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:48-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Témoignages et crédits, handbook

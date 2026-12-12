@@ -6,7 +6,7 @@ category: study
 title: Kiingereza: kusoma, kusikiliza, kuandika na kuzungumza
 summary: Angalia maelekezo ya idara na masharti ya msamaha. Katika EPE, unasoma matini mbili, kusikiliza mhadhara, kuandika muhtasari na kutetea maoni kwa kutumia vyanzo vyote vitatu.
 takeaway: Mahojiano huanzia mada za kawaida hadi masomo. Kwa kazi ya TA, uliza idara kuhusu mtihani wa mazungumzo darasani wa SPEC. Programu ya ESL ina mazoezi na vigezo vya tathmini.
-edited: 2026-11-28
+edited: 2026-11-28T20:32:00-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Kiingereza: kusoma, kusikiliza, kuandika na kuzungumza, handbook

@@ -6,7 +6,7 @@ category: study
 title: Inglês: leitura, escuta, escrita e fala
 summary: Confira as dispensas e as instruções do departamento. No EPE, leia dois textos, escute uma palestra, faça resumos e defenda uma opinião com base nas três fontes.
 takeaway: A entrevista passa de assuntos cotidianos a acadêmicos. Para atuar como TA, pergunte sobre a avaliação oral SPEC. O programa ESL oferece exercícios e critérios.
-edited: 2026-11-28
+edited: 2026-11-28T20:30:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Inglês: leitura, escuta, escrita e fala, handbook

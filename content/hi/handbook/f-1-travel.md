@@ -6,7 +6,7 @@ category: move
 title: F-1 पर यात्रा, पासपोर्ट का नवीनीकरण और अमेरिका वापसी
 summary: क्या इस सेमेस्टर आपका वीज़ा खत्म हो रहा है? आयोवा में रहकर पढ़ाई जारी रखने और छुट्टियों के बाद अमेरिका लौटने के लिए अलग-अलग बातें जाँचनी होंगी।
 takeaway: टिकट लेने से पहले वापसी की तारीख के हिसाब से पासपोर्ट, वीज़ा और I-20 पर यात्रा के हस्ताक्षर की वैधता देखें। संदेह हो तो ISSS से पूछें।
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

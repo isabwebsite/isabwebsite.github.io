@@ -6,7 +6,7 @@ category: home
 title: Điện thoại, Wi-Fi và ứng dụng trường
 summary: Trước khi mua SIM hay eSIM, kiểm tra khóa mạng, sóng tại nhà, dung lượng và tổng cước hằng tháng.
 takeaway: Làm theo hướng dẫn của ITS để kết nối eduroam. Ứng dụng trường có thời khóa biểu, bản đồ, lịch hẹn và sự kiện.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: Điện thoại, Wi-Fi và ứng dụng trường, handbook

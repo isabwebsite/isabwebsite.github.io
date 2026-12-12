@@ -6,7 +6,7 @@ category: home
 title: Your first week, one errand at a time
 summary: Start with the ride and the keys. Once you’re settled, check which appointments and documents you need.
 takeaway: Keep your address, key pickup point, contact number and ride confirmation in one note. Check that it opens in airplane mode.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: handbook, first week, arrival checklist, orientation, iHawk, HawkID, Iowa One Card, keys, flight, grocery, late arrival, MMR, SSN

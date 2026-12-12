@@ -6,7 +6,7 @@ category: home
 title: 휴대전화·와이파이·학교 앱
 summary: SIM이나 eSIM을 고르기 전에 통신사 잠금 해제 여부, 집에서의 수신 상태, 데이터와 월 총액을 확인하세요.
 takeaway: ITS의 안내에 따라 eduroam에 접속하세요. 학교 앱에서 시간표, 지도, 상담 예약과 행사를 찾을 수 있습니다.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: 휴대전화·와이파이·학교 앱, handbook

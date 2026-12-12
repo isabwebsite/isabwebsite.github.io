@@ -6,7 +6,7 @@ category: care
 title: Salud, vacunas y seguro
 summary: Student Health gestiona vacunas y pruebas de tuberculosis. University Benefits informa sobre primas, familiares y fechas de cobertura.
 takeaway: Antes de pedir cita, comprueba la red del seguro. University Counseling Service ofrece apoyo psicológico.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:18-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Salud, vacunas y seguro, handbook

@@ -6,7 +6,7 @@ category: home
 title: 은행·신용·SSN·세금
 summary: 은행이 인정하는 신분증과 주소 증빙을 확인하세요. 수수료, 이자율과 결제일을 비교하고 송금 전에는 수취인과 환율을 확인하세요.
 takeaway: 해당되는 일자리가 있다면 ISSS의 SSN 안내를 따르세요. 세금 신고 연도와 세법상 거주 구분에 맞는 VITA 지원을 확인하세요.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:12-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 은행·신용·SSN·세금, handbook

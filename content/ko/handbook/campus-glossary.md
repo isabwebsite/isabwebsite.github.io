@@ -6,7 +6,7 @@ category: study
 title: 캠퍼스 약어와 학생 대표 기구
 summary: HawkID는 로그인 계정, UID는 학교 식별번호, Iowa One Card는 사진이 있는 학생증입니다. 수강신청과 청구서는 MyUI, 수업 자료와 성적은 ICON에서 확인합니다.
 takeaway: 아래 영문 명칭으로 건물과 부서, 학생 대표 기구를 찾아보세요.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 캠퍼스 약어와 학생 대표 기구, handbook

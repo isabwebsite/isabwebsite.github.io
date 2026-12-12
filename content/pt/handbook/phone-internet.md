@@ -6,7 +6,7 @@ category: home
 title: Telefone, Wi-Fi e aplicativo da universidade
 summary: Antes de escolher SIM ou eSIM, verifique o desbloqueio do aparelho, a cobertura, os dados e o valor mensal.
 takeaway: O ITS explica como acessar a eduroam. O aplicativo da universidade reúne horários, mapas, agendamentos e eventos.
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: Telefone, Wi-Fi e aplicativo da universidade, handbook

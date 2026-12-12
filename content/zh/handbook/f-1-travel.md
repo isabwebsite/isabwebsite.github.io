@@ -6,7 +6,7 @@ category: move
 title: F-1 学生出行指南，护照换发、签证到期和返美
 summary: 签证在学期中到期，还能留在爱荷华上课吗？假期回国前要找谁签 I-20？按你的行程往下看。
 takeaway: 先把返美日期写下来，再对照护照、签证和 I-20 旅行签字。把所有转机地也列出来，拿不准就先问 ISSS，再买不能退的票。
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico, 护照更新, 旅行签字, 美签, 签证过期, 出境, 返美, 回国, 续签, 重新入境, 加拿大, 墨西哥, 波多黎各

@@ -6,7 +6,7 @@ category: care
 title: स्वास्थ्य, टीकाकरण और बीमा
 summary: टीकाकरण और टीबी की जाँच के लिए Student Health से संपर्क करें। बीमा शुल्क, आश्रितों और शुरुआत की तारीख के लिए University Benefits से पूछें।
 takeaway: मुलाकात तय करने से पहले बीमा का नेटवर्क देखें। मानसिक स्वास्थ्य सहायता के लिए University Counseling Service देखें।
-edited: 2026-11-28
+edited: 2026-11-28T21:30:44-06:00
 checked: 2026-11-28
 site: ISAB
 tags: स्वास्थ्य, टीकाकरण और बीमा, handbook

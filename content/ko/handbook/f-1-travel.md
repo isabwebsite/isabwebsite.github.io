@@ -6,7 +6,7 @@ category: move
 title: F-1 유학생의 여권 갱신과 미국 재입국
 summary: 학기 중에 비자가 만료되나요? 아이오와에 계속 머물 때와 방학에 출국했다가 돌아올 때 확인할 사항을 정리했습니다.
 takeaway: 예약하기 전에 미국에 돌아오는 날을 기준으로 여권, 비자, I-20 여행 서명의 유효기간을 확인하세요. 확실하지 않으면 ISSS에 문의하세요.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

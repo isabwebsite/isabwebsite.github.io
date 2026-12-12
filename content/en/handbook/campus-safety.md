@@ -6,7 +6,7 @@ category: care
 title: Safety, alerts and campus events
 summary: Check your Hawk Alert contact settings and your Nite Ride stop before going out. Follow campus emergency updates during severe weather or a disruption.
 takeaway: For demonstrations or large events, read the university’s event guidance. Organizers can contact Campus Safety in advance to discuss access and safety.
-edited: 2026-11-28
+edited: 2026-11-28T20:20:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Safety, alerts and campus events, handbook

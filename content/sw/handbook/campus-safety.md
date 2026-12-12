@@ -6,7 +6,7 @@ category: care
 title: Usalama, tahadhari na matukio
 summary: Hakiki mawasiliano ya Hawk Alert na kituo cha Nite Ride. Fuatilia matangazo ya chuo wakati wa dharura au hali mbaya ya hewa.
 takeaway: Soma mwongozo wa maandamano na mikusanyiko mikubwa. Waandaaji wanaweza kuzungumza na Campus Safety kuhusu njia za kuingia na usalama.
-edited: 2026-11-28
+edited: 2026-11-28T20:32:00-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Usalama, tahadhari na matukio, handbook

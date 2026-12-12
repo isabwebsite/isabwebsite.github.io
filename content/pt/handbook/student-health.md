@@ -6,7 +6,7 @@ category: care
 title: Saúde, vacinas e seguro
 summary: Student Health orienta sobre vacinas e triagem de tuberculose. University Benefits informa valores, cobertura de dependentes e data de início.
 takeaway: Confira a rede do seguro antes da consulta. University Counseling Service oferece apoio psicológico.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:56-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Saúde, vacinas e seguro, handbook

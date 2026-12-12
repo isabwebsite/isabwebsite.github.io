@@ -6,7 +6,7 @@ category: move
 title: F-1 ভিসায় ভ্রমণ, পাসপোর্ট নবায়ন ও যুক্তরাষ্ট্রে ফেরা
 summary: এই সেমিস্টারে ভিসার মেয়াদ শেষ হবে? আইওয়ায় থেকে পড়াশোনা চালানো আর ছুটি কাটিয়ে যুক্তরাষ্ট্রে ফেরার জন্য কী কী দেখতে হবে জেনে নিন।
 takeaway: টিকিট কাটার আগে ফেরার তারিখ ধরে পাসপোর্ট, ভিসা ও I-20-এর ভ্রমণ স্বাক্ষরের মেয়াদ মিলিয়ে নিন। সন্দেহ থাকলে ISSS-কে জিজ্ঞেস করুন।
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

@@ -6,7 +6,7 @@ category: home
 title: 학생 단체와 멘토
 summary: 아래 영문 단체명을 학교 단체 목록에서 검색하면 현재 연락처와 모임 정보를 찾을 수 있습니다.
 takeaway: 학부생은 iPeer Connections, 대학원생과 전문학위 학생은 GradLife Peer-to-Peer를 확인하세요. 유학생 공동의 문제는 ISAB에 전달할 수 있습니다.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: 학생 단체와 멘토, handbook

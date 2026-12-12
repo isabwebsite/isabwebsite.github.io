@@ -6,7 +6,7 @@ category: home
 title: 手机还没办卡，怎么先连上网？
 summary: 刚到学校可以先连校园网。家里还没装网、也没有打印机的话，市中心的公共图书馆有电脑、打印机和扫描仪。
 takeaway: 连 eduroam 时，用户名填自己的 HawkID，后面加上 @uiowa.edu。先看手机系统版本，再选对应的设置步骤。
-edited: 2026-12-12
+edited: 2026-12-12T15:23:25-06:00
 checked: 2026-12-12
 site: ISAB
 tags: 手机, 网络, Wi-Fi, wifi, 上网, SIM, eSIM, eduroam, HawkID, UI-Guest, Android, iPhone, 打印, 扫描, 图书馆, ICPL, 校园 App, handbook

@@ -6,7 +6,7 @@ category: move
 title: Gia hạn hộ chiếu và trở lại Mỹ với diện F-1
 summary: Thị thực hết hạn giữa học kỳ? Hãy xem cần kiểm tra gì khi tiếp tục học ở Iowa hoặc quay lại Mỹ sau kỳ nghỉ.
 takeaway: Trước khi đặt vé, đối chiếu ngày trở lại Mỹ với thời hạn của hộ chiếu, thị thực và chữ ký đi lại trên I-20. Nếu chưa chắc, hãy hỏi ISSS.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

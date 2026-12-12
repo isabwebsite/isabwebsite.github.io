@@ -6,7 +6,7 @@ category: study
 title: Siglas e representação estudantil
 summary: HawkID é o login, UID é o número de identificação e Iowa One Card é a carteira com foto. MyUI reúne matrículas e contas; ICON reúne aulas e notas.
 takeaway: Os nomes em inglês abaixo ajudam a identificar prédios, serviços e órgãos de representação.
-edited: 2026-11-28
+edited: 2026-11-28T20:30:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Siglas e representação estudantil, handbook

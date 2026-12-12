@@ -6,7 +6,7 @@ category: move
 title: F-1 travel, visas and passport renewal
 summary: Staying in Iowa with an expiring visa? Flying home over break? Here’s what to check before leaving the U.S. and after you return.
 takeaway: Start with the day you’ll be back in the U.S. Check your passport, visa and I-20 travel signature against that date, including any connections. If you’re unsure, ask ISSS before buying a nonrefundable ticket.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

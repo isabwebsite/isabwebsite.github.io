@@ -6,7 +6,7 @@ category: study
 title: Đánh giá tiếng Anh: đọc, nghe, viết và nói
 summary: Xem hướng dẫn của khoa và điều kiện miễn thi. Trong EPE, bạn đọc hai văn bản, nghe một bài giảng, tóm tắt và viết ý kiến dựa trên cả ba nguồn.
 takeaway: Phỏng vấn nói chuyển từ chuyện thường ngày sang chủ đề học thuật. Nếu làm TA, hỏi khoa về bài thi nói SPEC dành cho giảng dạy. Trang ESL có bài luyện và tiêu chí chấm.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:35-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Đánh giá tiếng Anh: đọc, nghe, viết và nói, handbook

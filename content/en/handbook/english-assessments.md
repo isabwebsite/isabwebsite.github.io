@@ -6,7 +6,7 @@ category: study
 title: English assessments: reading, listening, writing and speaking
 summary: Check your department’s instructions and the admissions exemptions. In the EPE, read two texts, identify their main ideas, listen to a lecture, write summaries and support an opinion using all three sources.
 takeaway: The oral interview moves from familiar topics to academic ones. For a teaching assignment, check the separate SPEC classroom-speaking assessment with your department. The ESL program links practice materials and rubrics.
-edited: 2026-11-28
+edited: 2026-11-28T20:20:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: English assessments: reading, listening, writing and speaking, handbook

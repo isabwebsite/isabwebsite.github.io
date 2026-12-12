@@ -6,7 +6,7 @@ category: care
 title: Health, vaccination and insurance
 summary: Send vaccination records and TB screening questions to Student Health. Check insurance enrollment, premiums, dependent coverage and the effective date with University Benefits.
 takeaway: Before making an appointment, check where your plan covers care. For mental health support, use University Counseling Service.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:01-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Health, vaccination and insurance, handbook

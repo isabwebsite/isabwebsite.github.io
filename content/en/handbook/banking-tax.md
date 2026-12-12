@@ -6,7 +6,7 @@ category: home
 title: Banking, credit, SSN and taxes
 summary: Ask the bank which ID and address documents it accepts, and compare account fees. Debit draws on your balance. For credit, check interest, payment dates and fees. Before sending money, confirm the recipient, exchange rate and total fees.
 takeaway: If you have eligible employment, use the ISSS SSN instructions for your status. For tax season, check the ISSS guide for the filing year and VITA support for your tax residency.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:01-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Banking, credit, SSN and taxes, handbook

@@ -6,7 +6,7 @@ category: home
 title: Simulizi za wanafunzi na wachangiaji
 summary: ISAB inawakaribisha wanafunzi wapya. Wanafunzi wanne wanaeleza jinsi walivyopata marafiki na msaada. Simulizi zao ziko hapa kwa Kiingereza cha asili.
 takeaway: Mwongozo ulianza mwaka 2023 wakati wa mafunzo ya Stephen Ogunnubi katika ISSS. Majina ya wachangiaji yanafuata simulizi.
-edited: 2026-11-28
+edited: 2026-11-28T20:32:00-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Simulizi za wanafunzi na wachangiaji, handbook

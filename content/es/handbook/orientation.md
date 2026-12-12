@@ -6,7 +6,7 @@ category: home
 title: Orientación para estudiantes internacionales de UIowa y reuniones en grupo
 summary: La orientación de primavera se celebra del 11 al 15 de enero de 2027 para estudiantes de grado, posgrado y programas profesionales. Cada grupo tiene su propio horario.
 takeaway: Completa la lista de tareas en iHawk y guarda una captura de pantalla con la fecha, la hora y el aula de cada reunión.
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: Orientación de primavera · 11–15 ene 2027

@@ -6,7 +6,7 @@ category: move
 title: Đi lại, bằng lái và mua xe
 summary: Tra tuyến xe buýt và phương tiện từ sân bay. Nếu có bằng lái nước ngoài, đọc hướng dẫn của Iowa DOT trước khi đặt lịch thi.
 takeaway: Trước khi trả tiền, kiểm tra giấy chủ quyền xe, thủ tục sang tên, đăng ký và phí bảo hiểm.
-edited: 2026-11-28
+edited: 2026-11-28T21:10:11-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Đi lại, bằng lái và mua xe, handbook

@@ -6,7 +6,7 @@ category: home
 title: Primeira semana
 summary: Guarde o endereço, as instruções para pegar as chaves e a rota do aeroporto. Confira as tarefas e a orientação no iHawk.
 takeaway: Conecte-se à eduroam, confira vacinas e seguro e planeje a volta do supermercado. Se tiver emprego, consulte as instruções sobre o SSN.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Primeira semana, handbook

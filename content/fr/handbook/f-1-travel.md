@@ -6,7 +6,7 @@ category: move
 title: Voyager avec un visa F-1 et renouveler son passeport
 summary: Ton visa expire ce semestre ? Voici les documents à vérifier pour rester dans l’Iowa ou rentrer aux États-Unis après les vacances.
 takeaway: Avant de réserver, vérifie ton passeport, ton visa et la signature de voyage de ton I-20 à la date de ton retour. En cas de doute, contacte ISSS.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-12-12
 site: ISAB
 tags: F-1, student visa, passport renewal, I-20, travel signature, I-94, OPT, reentry, automatic visa revalidation, CBP, ISSS, Canada, Mexico, Puerto Rico

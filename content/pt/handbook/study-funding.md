@@ -6,7 +6,7 @@ category: study
 title: Disciplinas, monitorias e financiamento
 summary: Confira no plano de ensino no ICON o peso e os prazos de trabalhos, testes e projetos. Tire dúvidas no horário de atendimento.
 takeaway: Combine as funções de TA ou RA com a supervisão. Procure bolsas no Pivot-RP e confirme a elegibilidade no edital.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:56-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Disciplinas, monitorias e financiamento, handbook

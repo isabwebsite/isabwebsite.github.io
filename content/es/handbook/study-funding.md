@@ -6,7 +6,7 @@ category: study
 title: Clases, ayudantías y financiación
 summary: En el programa de cada asignatura en ICON, consulta el peso de tareas, pruebas y proyectos. Pregunta al docente sobre citas y plazos.
 takeaway: Acuerda las tareas de TA o RA con tu supervisor. Busca financiación en Pivot-RP y verifica los requisitos de la convocatoria.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:18-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Clases, ayudantías y financiación, handbook

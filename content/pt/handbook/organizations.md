@@ -6,7 +6,7 @@ category: home
 title: Associações e mentoria
 summary: Use o nome em inglês das organizações do manual para encontrar contatos e reuniões no diretório da universidade.
 takeaway: iPeer Connections atende à graduação. GradLife Peer-to-Peer atende à pós-graduação e a cursos profissionais. ISAB recebe questões da comunidade internacional.
-edited: 2026-11-28
+edited: 2026-11-28T20:30:47-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Associações e mentoria, handbook

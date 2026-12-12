@@ -6,7 +6,7 @@ category: study
 title: Vifupisho na uwakilishi wa wanafunzi
 summary: HawkID ni jina la kuingia, UID ni nambari ya utambulisho, na Iowa One Card ni kadi yenye picha. MyUI ni kwa usajili na bili, ICON ni kwa masomo na alama.
 takeaway: Majina ya Kiingereza hapa chini yanasaidia kutambua majengo, ofisi na vyombo vya uwakilishi.
-edited: 2026-11-28
+edited: 2026-11-28T20:32:00-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Vifupisho na uwakilishi wa wanafunzi, handbook

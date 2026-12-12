@@ -6,7 +6,7 @@ category: home
 title: Danh sách việc cần làm tuần đầu
 summary: Lưu địa chỉ, cách nhận chìa khóa và đường đi từ sân bay. Khi đến nơi, kiểm tra nhiệm vụ và lịch định hướng trong iHawk.
 takeaway: Kết nối eduroam, kiểm tra hồ sơ tiêm chủng, ngày bảo hiểm bắt đầu và xe buýt về từ siêu thị. Nếu có việc làm, xem hướng dẫn SSN.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Danh sách việc cần làm tuần đầu, handbook

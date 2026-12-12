@@ -6,7 +6,7 @@ category: home
 title: Associations et mentorat
 summary: Recherchez les noms anglais du manuel dans l’annuaire universitaire pour trouver les contacts et les prochaines rencontres.
 takeaway: iPeer Connections s’adresse au premier cycle et GradLife Peer-to-Peer aux cycles supérieurs et professionnels. ISAB relaie les préoccupations des étudiants internationaux.
-edited: 2026-11-28
+edited: 2026-11-28T20:21:48-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Associations et mentorat, handbook

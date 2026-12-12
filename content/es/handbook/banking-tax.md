@@ -6,7 +6,7 @@ category: home
 title: Banco, crédito, SSN e impuestos
 summary: Pregunta qué documentos acepta el banco. Compara comisiones, intereses y vencimientos. Al enviar dinero, confirma el destinatario y el cambio.
 takeaway: Con empleo elegible, consulta el trámite del SSN en ISSS. Comprueba el año fiscal y si te corresponde la asistencia de VITA.
-edited: 2026-11-28
+edited: 2026-11-28T21:28:18-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Banco, crédito, SSN e impuestos, handbook

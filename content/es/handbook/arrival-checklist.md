@@ -6,7 +6,7 @@ category: home
 title: Primera semana
 summary: Guarda la dirección, el horario de entrega de llaves y la ruta desde el aeropuerto. Consulta tus tareas y la orientación en iHawk.
 takeaway: Conecta eduroam, revisa vacunas y seguro, y busca el autobús de vuelta del supermercado. Si tienes empleo, consulta los requisitos del SSN.
-edited: 2026-12-12
+edited: 2026-12-12T16:22:13-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Primera semana, handbook

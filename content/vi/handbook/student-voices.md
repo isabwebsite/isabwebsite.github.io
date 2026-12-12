@@ -6,7 +6,7 @@ category: home
 title: Chia sẻ của sinh viên và nhóm biên soạn
 summary: ISAB chào đón sinh viên mới. Bốn sinh viên kể về việc tìm bạn bè và sự hỗ trợ, qua bài viết gốc bằng tiếng Anh.
 takeaway: Sổ tay bắt đầu từ đợt thực tập năm 2023 của Stephen Ogunnubi tại ISSS. Danh sách người đóng góp nằm sau các bài chia sẻ.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:35-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Chia sẻ của sinh viên và nhóm biên soạn, handbook

@@ -6,7 +6,7 @@ category: home
 title: Benki, mikopo, SSN na kodi
 summary: Uliza benki kuhusu vitambulisho na uthibitisho wa anwani. Linganisha ada, riba na tarehe za malipo. Hakiki mpokeaji na kiwango cha kubadilisha fedha kabla ya kutuma.
 takeaway: Ukiwa na ajira inayokidhi masharti, soma maelekezo ya SSN ya ISSS. Angalia mwaka wa kodi na huduma ya VITA inayofaa hali yako ya ukaazi kwa kodi.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:33-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Benki, mikopo, SSN na kodi, handbook

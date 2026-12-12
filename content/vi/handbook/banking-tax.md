@@ -6,7 +6,7 @@ category: home
 title: Ngân hàng, tín dụng, SSN và thuế
 summary: Hỏi ngân hàng chấp nhận giấy tờ nào. So sánh phí, lãi và hạn thanh toán. Kiểm tra người nhận và tỷ giá trước khi chuyển tiền.
 takeaway: Nếu có việc làm đủ điều kiện, xem hướng dẫn SSN của ISSS. Kiểm tra năm khai thuế và hỗ trợ VITA theo tình trạng cư trú thuế.
-edited: 2026-11-28
+edited: 2026-11-28T21:29:51-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Ngân hàng, tín dụng, SSN và thuế, handbook

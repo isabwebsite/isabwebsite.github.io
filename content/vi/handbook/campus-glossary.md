@@ -6,7 +6,7 @@ category: study
 title: Chữ viết tắt và đại diện sinh viên
 summary: HawkID là tên đăng nhập, UID là mã số và Iowa One Card là thẻ có ảnh. MyUI quản lý đăng ký học và hóa đơn; ICON có tài liệu và điểm.
 takeaway: Dùng tên tiếng Anh dưới đây để tìm tòa nhà, văn phòng hay tổ chức đại diện.
-edited: 2026-11-28
+edited: 2026-11-28T20:31:35-06:00
 checked: 2026-11-28
 site: ISAB
 tags: Chữ viết tắt và đại diện sinh viên, handbook

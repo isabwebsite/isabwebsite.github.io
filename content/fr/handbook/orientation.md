@@ -6,7 +6,7 @@ category: home
 title: Accueil des étudiants internationaux à UIowa et réunions en petit groupe
 summary: La semaine d’accueil du printemps 2027 a lieu du 11 au 15 janvier pour tous les cycles, y compris les formations professionnelles. Chaque groupe a son propre horaire.
 takeaway: Terminez les démarches sur iHawk, puis faites une capture d’écran avec la date, l’heure et la salle de chaque réunion.
-edited: 2026-12-12
+edited: 2026-12-12T16:05:56-06:00
 checked: 2026-12-12
 site: iHawk
 spotlight: Accueil du 11 au 15 janvier 2027
