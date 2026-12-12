@@ -6,12 +6,18 @@ category: home
 title: 抵达后的第一周清单
 summary: 出发前把第一晚的地址、取钥匙方式和机场到住处的路线存到手机。落地后打开 iHawk，核对自己的报到任务和迎新时间。
 takeaway: 第一周连上 eduroam，查看疫苗记录和保险生效日，查好去超市的回程公交。有工作安排的同学，再看与自己身份对应的 SSN 办理说明。
-edited: 2026-11-28
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
 tags: 抵达后的第一周清单, handbook
 related: handbook/fall-2026
 ---
+
+## 落地前：先安排从下车点到家这段路
+
+周日或晚上到？订车前，先查从机场接驳车下车点怎么到住处。再看看住处附近当晚哪里还能买到晚饭或食材；不确定就随身带点吃的。学校的食品领取点周末不一定开。
+
+[机场接机和下车后怎么走](/zh/guides/ride/cid-arrival/) · [UIowa Food Pantry 开放时间](https://foodpantry.org.uiowa.edu/)
 
 ## 到校当天先办这两件事
 
