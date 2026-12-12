@@ -3,22 +3,33 @@ lang: en
 kind: handbook
 slug: study-funding
 category: study
-title: Courses, assistantships and research funding
-summary: Open the syllabus in ICON. Mark the weights and deadlines for quizzes, assignments, exams and projects. Ask about citation rules and use office hours before a deadline.
-takeaway: For a TA or RA appointment, review duties with your supervisor. For funding outside the appointment, use Pivot-RP to search by field, then check student eligibility on the sponsor’s page.
-edited: 2026-11-28
-checked: 2026-11-28
+title: Classes, study rooms and funding
+summary: Find tomorrow’s room, check what’s due and see where to ask for help. Studying with friends? The room booking steps are below.
+takeaway: Open MyUI in List View to see every enrolled course. Then check the course site in ICON for readings and assignments.
+edited: 2026-12-12
+checked: 2026-12-12
 site: ISAB
-tags: Courses, assistantships and research funding, handbook
-related: handbook/fall-2026
+tags: handbook, courses, syllabus, ICON, Canvas, MyUI, classroom, first assignment, office hours, study room, scholarships, Pivot-RP, TA, RA, research funding
+related: practical/library-resources, practical/study-spaces, resource/zotero-notes
 ---
+
+**Where’s my classroom?** Sign in to [MyUI](https://myui.uiowa.edu/), select the right term in Class Schedule and switch to **List View**. Under Time / Location, follow the building link for the address. Save the room number next to it. [The calendar can leave out asynchronous courses with no set meeting time](https://registrar.uiowa.edu/students/registration/myui-class-schedule).
+
+**What’s due first?** Open [ICON (Canvas)](https://its.uiowa.edu/services/icon) and find the syllabus. Write down the first reading, the exact deadline and where to submit the work. Check the grading weights and the course rules for citations and AI use.
+
+**Can’t see the course?** If you’re enrolled in MyUI, [the instructor may still be preparing the site](https://teach.its.uiowa.edu/icon/icon-missing-courses). Some classes use other tools. If class is close, use the instructor link in MyUI and include your section.
+
+> Hi Professor Lee, I’m in section 002 of your course. I can see it in MyUI but can’t find it in ICON. Is there anything I should read before we meet on Monday?
+
+Replace the name, section and day before sending. For office hours, bring one example of what you tried and mark the line where you got stuck.
 
 ## Starting an RA or TA appointment
 
-After accepting the offer, contact your department HR representative promptly to schedule I-9 verification. Confirm the first paid workday and ask which acceptable documents to bring. Complete Section 1 by your first day of work. The employer generally completes Section 2 within three business days after that. Find My HR Rep in Employee Self-Service.
+Ask your supervisor what to prepare for your first meeting and how teaching or lab hours fit around your classes.
 
-- [University HR · Form I-9](https://hr.uiowa.edu/i-9)
-- [An August start and the first insurance bill](/en/guides/handbook/student-health/)
+After accepting, ask your department’s HR contact to confirm the first paid workday and schedule [Form I-9 verification](https://hr.uiowa.edu/i-9). Ask which documents to bring. Follow HR’s instructions to complete Section 1 by your first workday. The employer generally completes Section 2 within three business days after that. [Check the timing with USCIS](https://www.uscis.gov/i-9-central/completing-form-i-9/completing-section-1-employee-information-and-attestation).
+
+Starting in August? [Check the first insurance bill](/en/guides/handbook/student-health/).
 
 ## Scholarships for undergraduates and graduate students
 
@@ -29,13 +40,21 @@ After accepting the offer, contact your department HR representative promptly to
 
 ## Booking a study room or classroom
 
-- [Student Space](https://studentspace.uiowa.edu/) — Studying alone or joining an online meeting? Use Student Space to choose an available personal study room.
-- [Main Library · Learning Commons](https://www.lib.uiowa.edu/commons/group-spaces/) — For a study group, sign in with your HawkID, create an Outlook Calendar event and invite your group. In Room Finder, search the Building field for “Library Learning Commons Study Space”, choose a room and send. Check that the room accepts by email. You can also book an available room on its door panel.
-- [Learning Commons · 2-2-2-2](https://www.lib.uiowa.edu/about/policies/group-spaces/) — Main Library group rooms require at least two students. Each student can book twice per week, for up to two hours per booking and up to two weeks ahead.
-- [Student Organization Events](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) — For a registered student organization, designate one student to submit the event request and wait for the approval email. For a course project, ask the instructor to request a classroom on your behalf. For an evening study session, check the current list of open study classrooms.
-- [Student Learning Spaces](https://classrooms.uiowa.edu/spaces/student-learning-spaces)
+**Studying solo or taking a video call?** Use [Student Space](https://studentspace.uiowa.edu/) to look for a personal room. If you just need a desk this evening, try the [open study rooms for this term](https://classrooms.uiowa.edu/spaces/student-learning-spaces).
 
-## Resources
+**Meeting a group at the Main Library?** For the Learning Commons, plan for at least two students. Each student can reserve twice a week, up to two hours at a time and up to two weeks ahead. [Check the room limits](https://www.lib.uiowa.edu/about/policies/group-spaces/).
+
+1. Open Outlook Calendar with your HawkID. Create a one-time event and invite the group.
+2. In Room Finder, type `Library Learning Commons Study Space` under Building. Choose an available room and send.
+3. **Read the room’s reply.** A declined request can still appear on your calendar. Share the room number once you have an acceptance.
+
+Already there? You can also book an available room from the door panel. [See the library’s illustrated instructions](https://www.lib.uiowa.edu/commons/group-spaces/).
+
+**Need a whole classroom?** For a course project, ask the instructor to request it. For a registered club, have one member [submit the event request](https://classrooms.uiowa.edu/reserve-university-classroom/student-organization-events) and wait for approval.
+
+## Looking for research funding
+
+In Pivot-RP, search for your field and a specific expense, such as conference travel. On the sponsor’s page, check whether students can apply directly. Ask your program about internal deadlines before drafting a proposal.
 
 - [Office of the Vice President for Research · Pivot-RP](https://research.uiowa.edu/research-development-office/researcher-toolkit/pivot)
 - [Research Development Office · Funding Opportunities](https://research.uiowa.edu/research-development-office/funding-opportunities)

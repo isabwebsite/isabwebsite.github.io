@@ -118,6 +118,36 @@ def main():
                     expected.append((chosen, target))
             if pages[page_path].language_links != expected:
                 errors.append(f'Language menu loses its destination: /{code}/{section}')
+    # A shared address should open the current edition, with the same topic
+    # destinations in each available language, even after the articles are edited.
+    def topic_links(article):
+        html = (dist / article['path'].strip('/') / 'index.html').read_text(encoding='utf-8')
+        intro = html.partition('<article class="prose">')[0]
+        topic_nav = intro.partition('<nav class="book-topics"')[2].partition('</nav>')[0]
+        if not topic_nav:
+            errors.append('Handbook topics must precede the article: ' + article['path'])
+        return [ref.removeprefix('/' + article['lang']) for ref in Page('<nav' + topic_nav).refs]
+
+    reference = topic_links(b.get('en', handbook))
+    for code in LANGS:
+        edition = b.get(code, handbook)
+        if edition['path'] not in pages[dist / code / 'handbook/index.html'].refs:
+            errors.append('Handbook shortcut misses current edition: ' + code)
+        destinations = topic_links(edition)
+        for target in reference:
+            route = target.partition('#')[0]
+            if not route.startswith('/guides/handbook/'):
+                continue
+            article = b.by_key.get((code, route.removeprefix('/guides/').strip('/')))
+            if not article:
+                continue  # Partial translations can use the existing fallback.
+            if target not in destinations:
+                errors.append('Missing handbook destination: ' + code + target)
+            path = dist / article['path'].strip('/') / 'index.html'
+            if path in pages and edition['path'] + '#section-7' not in pages[path].refs:
+                errors.append('Missing link back to handbook topics: ' + article['path'])
+    if b.get('en', handbook)['path'] not in pages[dist / 'handbook/index.html'].refs:
+        errors.append('The shared handbook address should open the English edition')
     adjacent = inline('[超市](/zh/explore/groceries/)，再查[公交](/zh/explore/transit/)。')
     if adjacent.count('<a href=') != 2 or 'href="/zh/explore/groceries/"' not in adjacent:
         errors.append('Adjacent links in prose must keep their separate destinations')

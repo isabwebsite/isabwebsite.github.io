@@ -7,6 +7,12 @@ Student editors from the International Student Advisory Board (ISAB) maintain th
 - **Latest project files:** [club repository](https://github.com/isabwebsite/isabwebsite.github.io)
 - **Check an update:** [automatic checks and publishing](https://github.com/isabwebsite/isabwebsite.github.io/actions)
 
+## Find a handbook page
+
+[First week](https://isabwebsite.github.io/en/guides/handbook/arrival-checklist/) · [Wi-Fi and printing](https://isabwebsite.github.io/en/guides/handbook/phone-internet/) · [Classes and study rooms](https://isabwebsite.github.io/en/guides/handbook/study-funding/) · [Meet other students](https://isabwebsite.github.io/en/guides/handbook/organizations/)
+
+For editors, [update the handbook with AI](docs/MAINTAINING.md#update-the-handbook) or open the [English](content/en/handbook/) and [Chinese](content/zh/handbook/) manuscripts.
+
 ## Start here — no coding needed
 
 Committee editors can [make a change in the browser](docs/MAINTAINING.md#edit-in-your-browser) with their own GitHub accounts. The same club website address stays with the next committee.

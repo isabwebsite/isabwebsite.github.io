@@ -3,15 +3,23 @@ lang: zh
 kind: handbook
 slug: organizations
 category: home
-title: 国际学生社团与同伴导师
-summary: 想找同乡、兴趣社团或研究生组织，可以复制下面的英文全名，到学校社团目录查本学期的联系人和活动。名单来自 Fall 2026 手册。
-takeaway: 本科生可找 iPeer Connections，研究生和专业学位学生可看 GradLife Peer-to-Peer。想反映国际生群体遇到的问题，可以联系 ISAB。
-edited: 2026-11-28
+title: 第一次去社团活动，一个人去可以吗？
+summary: 先挑一个感兴趣的社团，问问第一次参加要做什么。去看看，再决定要不要加入。
+takeaway: 下面的英文名来自 2026 年秋季手册。去 Engage 搜一下，确认近期活动的日期、房间号和报名方式。
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
-tags: 国际学生社团与同伴导师, handbook
-related: handbook/fall-2026
+tags: 社团, 第一次活动, 同伴导师, Engage, iPeer, GradLife, handbook
+related: handbook/student-voices, handbook/campus-glossary, practical/classes-and-peer-mentors
 ---
+
+打开 [Engage 社团目录](https://uiowa.campuslabs.com/engage/organizations)，复制下面的英文名搜索，也可以按兴趣筛选。看到想去的活动，先看具体地点。如果担心一个人去不合适，可以这样问。
+
+> Hi! I’m new to Iowa City and interested in your group. Can I come to the next meeting on my own? Is there a sign-up form or anything I should bring?
+
+更想先跟一个熟悉这里的同学聊聊？本科国际新生可以看 [iPeer Connections](https://international.uiowa.edu/about/outreach/opportunities-ui-students/ipeer-connections)，研究生可以看 [GradLife Peer-to-Peer](https://grad.uiowa.edu/grad-success/graduate-peer-mentoring)。
+
+**可以复制到 Engage 搜索的英文名**
 
 - African Student Association
 - Association of Latinos Moving Ahead

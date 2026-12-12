@@ -49,6 +49,18 @@ Keep the names readers will actually see on a sign, ticket, or campus form. Expl
 
 Use [the English article template](ARTICLE_TEMPLATE.md) for a new note. Ask the AI to replace every placeholder, including the dates and links. Keep `kind` and `slug` stable after publication so shared links continue to work.
 
+## Update the handbook
+
+Share [the handbook link](https://isabwebsite.github.io/handbook/) with students. Keep that address on posters and in messages so the next committee can select a new edition without reprinting them.
+
+Open the [English handbook folder](../content/en/handbook/) or [Chinese handbook folder](../content/zh/handbook/). For a change to one topic, edit its own file. For example, printing instructions live in `phone-internet.md`. The edition file contains the introduction and links. Its last section appears at the top of the webpage. Each `###` heading there starts a topic group. Each bullet starts with a main link, followed by optional shortcuts separated by ` · `.
+
+Copy this request into your AI tool and replace the words in brackets.
+
+> Update [topic] using [source link] in the current handbook selected by theme/editorial.json. Write the first useful action in plain English and Chinese. Check the dated source and any costs, eligibility or login. Preserve the edition PDF, credits, existing links and section numbers. Keep the topic index at #section-7 and check the corresponding sections in every available language. Tell me which translations still need review. Show me the local preview on mobile and desktop before publishing.
+
+When the edition changes, ask the AI to check every return link, the homepage, the PDF date and the short handbook links. A web edit does not change the attached PDF.
+
 ## What the files mean
 
 | Location | Purpose |

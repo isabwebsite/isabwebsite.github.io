@@ -3,40 +3,31 @@ lang: zh
 kind: handbook
 slug: arrival-checklist
 category: home
-title: 抵达后的第一周清单
-summary: 出发前把第一晚的地址、取钥匙方式和机场到住处的路线存到手机。落地后打开 iHawk，核对自己的报到任务和迎新时间。
-takeaway: 第一周连上 eduroam，查看疫苗记录和保险生效日，查好去超市的回程公交。有工作安排的同学，再看与自己身份对应的 SSN 办理说明。
-edited: 2026-11-28
+title: 初到第一周，照着清单一件件办
+summary: 先解决怎么到住处、到哪儿拿钥匙。安顿下来，再看看第一周有哪些预约和材料跟自己有关。
+takeaway: 把住处地址、取钥匙的地点、联系人电话和接车确认信息放进同一条备忘录。登机前试试断网能不能打开。
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
-tags: 抵达后的第一周清单, handbook
-related: handbook/fall-2026
+tags: handbook, 第一周, 清单, 迎新, 到校, iHawk, HawkID, Iowa One Card, 学生证, 钥匙, 超市, MMR, SSN, 护照, F-1, 旅行
+related: ride/cid-arrival, handbook/phone-internet, handbook/study-funding
 ---
 
-## 到校当天先办这两件事
+## 从订机票到进家门
 
-1. **MMR** — 核对疫苗记录。如果缺少学校要求的 MMR 接种记录，请自行致电 Student Health（319-335-8394），确认需提交的材料；如需补种，安排接种时间。 [Student Health](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)
-2. **HawkID / Iowa One Card** — 确认 HawkID 可以登录 MyUI，遇到问题联系 ITS。办理实体学生证 Iowa One Card，请查看 MyUI 的领卡提示；到办卡点时带上学校认可的有效政府签发带照片证件。 [HawkID · ITS](https://its.uiowa.edu/services/hawkid) · [Iowa One Card](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)
+1. **对一下落地和入住日期。** 如果比租约开始的时间早到，先安排好中间几晚的住处。[核对租约](/zh/guides/practical/housing-before-signing/)，再[查 CID 或 ORD 到住处的交通](/zh/guides/ride/cid-arrival/)。
+2. **问清楚到哪儿拿钥匙。** 取钥匙的地方和住处是同一个地址吗？从哪个门进去？航班晚点找谁？可以[照这段英文问](/zh/guides/handbook/fall-2026/#section-3)。
+3. **想好晚饭和明早吃什么。** 需要买菜的话，出发前先[挑一家超市](/zh/explore/groceries/)，再[查好回程公交](/zh/guides/ride/first-city-bus/)。
 
-- [RA／TA 入职：接受聘书后就约 HR](/zh/guides/handbook/study-funding/)
-- [八月底开学，八月保险怎么算？](/zh/guides/handbook/student-health/)
+## 到校头几天
 
-- [交通、驾照与买车](/zh/guides/handbook/driving/)
-- [手机、网络与校园 App](/zh/guides/handbook/phone-internet/)
-- [看病、疫苗与医疗保险](/zh/guides/handbook/student-health/)
-- [银行、信用记录、SSN 与报税](/zh/guides/handbook/banking-tax/)
-- [国际生英语考试：口语、听力、阅读与写作](/zh/guides/handbook/english-assessments/)
-- [国际学生社团与同伴导师](/zh/guides/handbook/organizations/)
+- **看自己的日程。** [登录 iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)，核对报到任务和迎新时间。登不进去可以先看 [HawkID 帮助](https://its.uiowa.edu/services/hawkid)。
+- **领学生证 Iowa One Card。** 先看[哪种领卡方式适合自己](https://idcard.uiowa.edu/iowa-one-card/get-iowa-one-card)。带上获认可、在有效期内的政府签发带照片证件原件，手机里的照片不能用来领卡。
+- **尽早看疫苗记录。** 审核可能要几个工作日。缺少 MMR 记录，可以先看[材料提交说明](https://studenthealth.uiowa.edu/student-requirements/immunization-requirements)。要预约可以打 319-335-8394。记得另外[核对保险生效日期](/zh/guides/practical/health-records-and-coverage/)。
+- **找到第一堂课的教室。** 先[连校园网](/zh/guides/handbook/phone-internet/)，再[去 MyUI 看楼名和房间号](/zh/guides/handbook/study-funding/)。顺便看日程里有没有[英语评估](/zh/guides/handbook/english-assessments/)。
+- **有带薪岗位。** 跟院系确认 [TA 或 RA 的入职安排](/zh/guides/handbook/study-funding/#section-1)，再查[银行开户和 SSN 说明](/zh/guides/handbook/banking-tax/)。
 
-## 办理入口与延伸阅读
-
-- [ISSS · iHawk](https://international.uiowa.edu/ISSS/new-students/pre-arrival)
-- [在 Iowa City 签租约前，先核对什么？](/zh/guides/practical/housing-before-signing/)
-- [从 Cedar Rapids 或芝加哥 O’Hare 机场到 Iowa City](/zh/guides/ride/cid-arrival/)
-- [开学前要交哪些健康记录？](/zh/guides/practical/health-records-and-coverage/)
-- [手机、网络与校园 App](/zh/guides/handbook/phone-internet/)
-- [银行、信用记录、SSN 与报税](/zh/guides/handbook/banking-tax/)
-- [生活卡住的时候，去哪里找帮助？](/zh/guides/practical/student-support/)
+买菜、住宿遇到困难，或想找人聊聊，可以先看[生活支持资源](/zh/guides/practical/student-support/)。想认识新朋友，也可以[找同伴导师或学生社团](/zh/guides/handbook/organizations/)。
 
 ## 护照换发、F-1 签证到期和旅行
 

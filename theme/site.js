@@ -31,7 +31,8 @@
         }
         const sameArticle = current.pathname.includes('/guides/') &&
           current.pathname.split('/').slice(2).join('/') === target.pathname.split('/').slice(2).join('/');
-        if (sameArticle && /^#section-\d+$/.test(current.hash)) {
+        const section = /^#section-(\d+)$/.exec(current.hash);
+        if (sameArticle && section && Number(section[1]) <= Number(link.dataset.sections)) {
           target.hash = current.hash;
         } else if (/\/explore\/(events|broadway|sports|winter)\/$/.test(target.pathname) && (/^#m\d{4}-\d{2}$/.test(current.hash) || (target.pathname.endsWith('/sports/') && ['#football','#basketball'].includes(current.hash)))) {
           target.hash = current.hash;
@@ -66,7 +67,8 @@
       const words=normalize(input.value.trim()).split(/\s+/).filter(Boolean);let count=0;
       for(const item of items){const match=(topic==='all'||item.dataset.category===topic)&&words.every(w=>normalize(item.dataset.search).includes(w));item.hidden=!match;if(match)count++;}
       for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.topic===topic));
-      document.getElementById('results-count').textContent=count+(zh?' 篇笔记':' '+document.body.dataset.notes);
+      const unit = lang === 'en' && count === 1 ? 'note' : document.body.dataset.notes;
+      document.getElementById('results-count').textContent = count + (zh ? ' 篇笔记' : ' ' + unit);
       document.getElementById('empty-state').hidden=count>0;
       const url=new URL(location.href);url.searchParams.delete('topic');url.searchParams.delete('q');
       if(topic!=='all')url.searchParams.set('topic',topic);
@@ -86,7 +88,7 @@
   document.querySelector('[data-print]')?.addEventListener('click',()=>window.print());
   document.querySelector('[data-copy-url]')?.addEventListener('click',async()=>{
     const status=document.getElementById('copy-status');
-    try{await navigator.clipboard.writeText(location.href.split('#')[0]);status.textContent=zh?'链接已复制。':document.body.dataset.copied;}
+    try{await navigator.clipboard.writeText(location.href);status.textContent=zh?'链接已复制。':document.body.dataset.copied;}
     catch{status.textContent=zh?'暂时无法复制，可复制浏览器中的网址。':document.body.dataset.copyError;}
   });
 })();

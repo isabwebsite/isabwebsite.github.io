@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-12",
   "articles": 869,
   "unique_articles": 79,
   "routes": 1225,
@@ -143,7 +143,7 @@
       "lang": "ar",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/organizations.md",
@@ -158,8 +158,8 @@
       "path": "/ar/guides/handbook/phone-internet/",
       "lang": "ar",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/student-health.md",
@@ -775,7 +775,7 @@
       "lang": "bn",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/organizations.md",
@@ -790,8 +790,8 @@
       "path": "/bn/guides/handbook/phone-internet/",
       "lang": "bn",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/student-health.md",
@@ -1359,7 +1359,7 @@
       "lang": "en",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/banking-tax.md",
@@ -1375,7 +1375,7 @@
       "lang": "en",
       "key": "handbook/campus-glossary",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/campus-safety.md",
@@ -1407,7 +1407,7 @@
       "lang": "en",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/organizations.md",
@@ -1415,15 +1415,15 @@
       "lang": "en",
       "key": "handbook/organizations",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/phone-internet.md",
       "path": "/en/guides/handbook/phone-internet/",
       "lang": "en",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/student-health.md",
@@ -1446,8 +1446,8 @@
       "path": "/en/guides/handbook/study-funding/",
       "lang": "en",
       "key": "handbook/study-funding",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/journal/apartments-search.md",
@@ -2039,7 +2039,7 @@
       "lang": "es",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/organizations.md",
@@ -2054,8 +2054,8 @@
       "path": "/es/guides/handbook/phone-internet/",
       "lang": "es",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/student-health.md",
@@ -2671,7 +2671,7 @@
       "lang": "fr",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/organizations.md",
@@ -2686,8 +2686,8 @@
       "path": "/fr/guides/handbook/phone-internet/",
       "lang": "fr",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/student-health.md",
@@ -3303,7 +3303,7 @@
       "lang": "hi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/organizations.md",
@@ -3318,8 +3318,8 @@
       "path": "/hi/guides/handbook/phone-internet/",
       "lang": "hi",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/student-health.md",
@@ -3935,7 +3935,7 @@
       "lang": "ko",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/organizations.md",
@@ -3950,8 +3950,8 @@
       "path": "/ko/guides/handbook/phone-internet/",
       "lang": "ko",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/student-health.md",
@@ -4567,7 +4567,7 @@
       "lang": "pt",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/organizations.md",
@@ -4582,8 +4582,8 @@
       "path": "/pt/guides/handbook/phone-internet/",
       "lang": "pt",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/student-health.md",
@@ -5199,7 +5199,7 @@
       "lang": "sw",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/organizations.md",
@@ -5214,8 +5214,8 @@
       "path": "/sw/guides/handbook/phone-internet/",
       "lang": "sw",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/student-health.md",
@@ -5831,7 +5831,7 @@
       "lang": "vi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/organizations.md",
@@ -5846,8 +5846,8 @@
       "path": "/vi/guides/handbook/phone-internet/",
       "lang": "vi",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/student-health.md",
@@ -6415,7 +6415,7 @@
       "lang": "zh",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/banking-tax.md",
@@ -6431,7 +6431,7 @@
       "lang": "zh",
       "key": "handbook/campus-glossary",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/campus-safety.md",
@@ -6463,7 +6463,7 @@
       "lang": "zh",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/organizations.md",
@@ -6471,15 +6471,15 @@
       "lang": "zh",
       "key": "handbook/organizations",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/phone-internet.md",
       "path": "/zh/guides/handbook/phone-internet/",
       "lang": "zh",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/student-health.md",
@@ -6502,8 +6502,8 @@
       "path": "/zh/guides/handbook/study-funding/",
       "lang": "zh",
       "key": "handbook/study-funding",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/journal/apartments-search.md",
