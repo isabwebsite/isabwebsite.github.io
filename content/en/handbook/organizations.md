@@ -3,15 +3,23 @@ lang: en
 kind: handbook
 slug: organizations
 category: home
-title: Student organizations and peer mentors
-summary: Search the university directory using an organization’s English name to find its current contacts and next meeting. The groups below are listed in the Fall 2026 handbook.
-takeaway: Undergraduates can look up iPeer Connections. Graduate and professional students can find a mentor through GradLife Peer-to-Peer. ISAB takes up issues affecting international students.
-edited: 2026-11-28
+title: How to go to your first club meeting
+summary: Pick one group you’d like to meet. You can ask what a first visit is like before deciding whether to join.
+takeaway: Search for the group in Engage and confirm the meeting date, room and any sign-up steps. The names below come from the Fall 2026 handbook.
+edited: 2026-12-12
 checked: 2026-11-28
 site: ISAB
-tags: Student organizations and peer mentors, handbook
-related: handbook/fall-2026
+tags: student organizations, clubs, first meeting, peer mentors, Engage, iPeer, GradLife, handbook
+related: handbook/student-voices, handbook/campus-glossary, practical/classes-and-peer-mentors
 ---
+
+Open [Engage’s student group directory](https://uiowa.campuslabs.com/engage/organizations). Search by name or browse by interest. Pick an upcoming event and check the location. If you’re unsure whether new members can come, try a note like this.
+
+> Hi! I’m new to Iowa City and interested in your group. Can I come to the next meeting on my own? Is there a sign-up form or anything I should bring?
+
+Would you prefer a one-on-one conversation? New international undergraduates can try [iPeer Connections](https://international.uiowa.edu/about/outreach/opportunities-ui-students/ipeer-connections). Graduate students can check [GradLife Peer-to-Peer](https://grad.uiowa.edu/grad-success/graduate-peer-mentoring) for mentoring opportunities.
+
+**Names to try in Engage**
 
 - African Student Association
 - Association of Latinos Moving Ahead

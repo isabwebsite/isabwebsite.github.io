@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
-  "articles": 869,
-  "unique_articles": 79,
-  "routes": 1225,
+  "date": "2026-12-12",
+  "articles": 891,
+  "unique_articles": 81,
+  "routes": 1247,
   "languages": [
     "en",
     "zh",
@@ -95,7 +95,7 @@
       "lang": "ar",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/banking-tax.md",
@@ -138,12 +138,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/ar/handbook/f-1-travel.md",
+      "path": "/ar/guides/handbook/f-1-travel/",
+      "lang": "ar",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/ar/handbook/fall-2026.md",
       "path": "/ar/guides/handbook/fall-2026/",
       "lang": "ar",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/organizations.md",
@@ -154,12 +162,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/ar/handbook/orientation.md",
+      "path": "/ar/guides/handbook/orientation/",
+      "lang": "ar",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/ar/handbook/phone-internet.md",
       "path": "/ar/guides/handbook/phone-internet/",
       "lang": "ar",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ar/handbook/student-health.md",
@@ -727,7 +743,7 @@
       "lang": "bn",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/banking-tax.md",
@@ -770,12 +786,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/bn/handbook/f-1-travel.md",
+      "path": "/bn/guides/handbook/f-1-travel/",
+      "lang": "bn",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/bn/handbook/fall-2026.md",
       "path": "/bn/guides/handbook/fall-2026/",
       "lang": "bn",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/organizations.md",
@@ -786,12 +810,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/bn/handbook/orientation.md",
+      "path": "/bn/guides/handbook/orientation/",
+      "lang": "bn",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/bn/handbook/phone-internet.md",
       "path": "/bn/guides/handbook/phone-internet/",
       "lang": "bn",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/bn/handbook/student-health.md",
@@ -1359,7 +1391,7 @@
       "lang": "en",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/banking-tax.md",
@@ -1375,7 +1407,7 @@
       "lang": "en",
       "key": "handbook/campus-glossary",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/campus-safety.md",
@@ -1402,12 +1434,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/en/handbook/f-1-travel.md",
+      "path": "/en/guides/handbook/f-1-travel/",
+      "lang": "en",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/en/handbook/fall-2026.md",
       "path": "/en/guides/handbook/fall-2026/",
       "lang": "en",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/organizations.md",
@@ -1415,15 +1455,23 @@
       "lang": "en",
       "key": "handbook/organizations",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
+    },
+    {
+      "file": "content/en/handbook/orientation.md",
+      "path": "/en/guides/handbook/orientation/",
+      "lang": "en",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/phone-internet.md",
       "path": "/en/guides/handbook/phone-internet/",
       "lang": "en",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/handbook/student-health.md",
@@ -1446,8 +1494,8 @@
       "path": "/en/guides/handbook/study-funding/",
       "lang": "en",
       "key": "handbook/study-funding",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/en/journal/apartments-search.md",
@@ -1991,7 +2039,7 @@
       "lang": "es",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/banking-tax.md",
@@ -2034,12 +2082,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/es/handbook/f-1-travel.md",
+      "path": "/es/guides/handbook/f-1-travel/",
+      "lang": "es",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/es/handbook/fall-2026.md",
       "path": "/es/guides/handbook/fall-2026/",
       "lang": "es",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/organizations.md",
@@ -2050,12 +2106,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/es/handbook/orientation.md",
+      "path": "/es/guides/handbook/orientation/",
+      "lang": "es",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/es/handbook/phone-internet.md",
       "path": "/es/guides/handbook/phone-internet/",
       "lang": "es",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/es/handbook/student-health.md",
@@ -2623,7 +2687,7 @@
       "lang": "fr",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/banking-tax.md",
@@ -2666,12 +2730,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/fr/handbook/f-1-travel.md",
+      "path": "/fr/guides/handbook/f-1-travel/",
+      "lang": "fr",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/fr/handbook/fall-2026.md",
       "path": "/fr/guides/handbook/fall-2026/",
       "lang": "fr",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/organizations.md",
@@ -2682,12 +2754,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/fr/handbook/orientation.md",
+      "path": "/fr/guides/handbook/orientation/",
+      "lang": "fr",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/fr/handbook/phone-internet.md",
       "path": "/fr/guides/handbook/phone-internet/",
       "lang": "fr",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/fr/handbook/student-health.md",
@@ -3255,7 +3335,7 @@
       "lang": "hi",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/banking-tax.md",
@@ -3298,12 +3378,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/hi/handbook/f-1-travel.md",
+      "path": "/hi/guides/handbook/f-1-travel/",
+      "lang": "hi",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/hi/handbook/fall-2026.md",
       "path": "/hi/guides/handbook/fall-2026/",
       "lang": "hi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/organizations.md",
@@ -3314,12 +3402,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/hi/handbook/orientation.md",
+      "path": "/hi/guides/handbook/orientation/",
+      "lang": "hi",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/hi/handbook/phone-internet.md",
       "path": "/hi/guides/handbook/phone-internet/",
       "lang": "hi",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/hi/handbook/student-health.md",
@@ -3887,7 +3983,7 @@
       "lang": "ko",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/banking-tax.md",
@@ -3930,12 +4026,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/ko/handbook/f-1-travel.md",
+      "path": "/ko/guides/handbook/f-1-travel/",
+      "lang": "ko",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/ko/handbook/fall-2026.md",
       "path": "/ko/guides/handbook/fall-2026/",
       "lang": "ko",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/organizations.md",
@@ -3946,12 +4050,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/ko/handbook/orientation.md",
+      "path": "/ko/guides/handbook/orientation/",
+      "lang": "ko",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/ko/handbook/phone-internet.md",
       "path": "/ko/guides/handbook/phone-internet/",
       "lang": "ko",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/ko/handbook/student-health.md",
@@ -4519,7 +4631,7 @@
       "lang": "pt",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/banking-tax.md",
@@ -4562,12 +4674,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/pt/handbook/f-1-travel.md",
+      "path": "/pt/guides/handbook/f-1-travel/",
+      "lang": "pt",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/pt/handbook/fall-2026.md",
       "path": "/pt/guides/handbook/fall-2026/",
       "lang": "pt",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/organizations.md",
@@ -4578,12 +4698,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/pt/handbook/orientation.md",
+      "path": "/pt/guides/handbook/orientation/",
+      "lang": "pt",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/pt/handbook/phone-internet.md",
       "path": "/pt/guides/handbook/phone-internet/",
       "lang": "pt",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/pt/handbook/student-health.md",
@@ -5151,7 +5279,7 @@
       "lang": "sw",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/banking-tax.md",
@@ -5194,12 +5322,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/sw/handbook/f-1-travel.md",
+      "path": "/sw/guides/handbook/f-1-travel/",
+      "lang": "sw",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/sw/handbook/fall-2026.md",
       "path": "/sw/guides/handbook/fall-2026/",
       "lang": "sw",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/organizations.md",
@@ -5210,12 +5346,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/sw/handbook/orientation.md",
+      "path": "/sw/guides/handbook/orientation/",
+      "lang": "sw",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/sw/handbook/phone-internet.md",
       "path": "/sw/guides/handbook/phone-internet/",
       "lang": "sw",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/sw/handbook/student-health.md",
@@ -5783,7 +5927,7 @@
       "lang": "vi",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/banking-tax.md",
@@ -5826,12 +5970,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/vi/handbook/f-1-travel.md",
+      "path": "/vi/guides/handbook/f-1-travel/",
+      "lang": "vi",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/vi/handbook/fall-2026.md",
       "path": "/vi/guides/handbook/fall-2026/",
       "lang": "vi",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/organizations.md",
@@ -5842,12 +5994,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/vi/handbook/orientation.md",
+      "path": "/vi/guides/handbook/orientation/",
+      "lang": "vi",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/vi/handbook/phone-internet.md",
       "path": "/vi/guides/handbook/phone-internet/",
       "lang": "vi",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/vi/handbook/student-health.md",
@@ -6415,7 +6575,7 @@
       "lang": "zh",
       "key": "handbook/arrival-checklist",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/banking-tax.md",
@@ -6431,7 +6591,7 @@
       "lang": "zh",
       "key": "handbook/campus-glossary",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/campus-safety.md",
@@ -6458,12 +6618,20 @@
       "edited": "2026-11-28"
     },
     {
+      "file": "content/zh/handbook/f-1-travel.md",
+      "path": "/zh/guides/handbook/f-1-travel/",
+      "lang": "zh",
+      "key": "handbook/f-1-travel",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
+    },
+    {
       "file": "content/zh/handbook/fall-2026.md",
       "path": "/zh/guides/handbook/fall-2026/",
       "lang": "zh",
       "key": "handbook/fall-2026",
       "checked": "2026-11-28",
-      "edited": "2026-11-29"
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/organizations.md",
@@ -6471,15 +6639,23 @@
       "lang": "zh",
       "key": "handbook/organizations",
       "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "edited": "2026-12-12"
+    },
+    {
+      "file": "content/zh/handbook/orientation.md",
+      "path": "/zh/guides/handbook/orientation/",
+      "lang": "zh",
+      "key": "handbook/orientation",
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/phone-internet.md",
       "path": "/zh/guides/handbook/phone-internet/",
       "lang": "zh",
       "key": "handbook/phone-internet",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/handbook/student-health.md",
@@ -6502,8 +6678,8 @@
       "path": "/zh/guides/handbook/study-funding/",
       "lang": "zh",
       "key": "handbook/study-funding",
-      "checked": "2026-11-28",
-      "edited": "2026-11-28"
+      "checked": "2026-12-12",
+      "edited": "2026-12-12"
     },
     {
       "file": "content/zh/journal/apartments-search.md",

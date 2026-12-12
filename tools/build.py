@@ -133,6 +133,24 @@ class Builder:
     self.article_order = {(a['lang'], a['key']): i for i, a in enumerate(self.articles)}
     if len(self.by_key)!=len(self.articles):raise ValueError('Duplicate language/article route')
     self.aliases=json.loads((ROOT/'theme/aliases.json').read_text());self.editorial=json.loads((ROOT/'theme/editorial.json').read_text());self.routes=set();self.redirects=set();self.out=None
+    # Keep old edition links readable, even with a shared #section fragment.
+    self.book_paths = {}
+    self.articles_at = {a['path']: a for a in self.articles}
+    for code in LANGS:
+        edition = self.by_key.get((code, self.editorial['handbook_note']))
+        if edition:
+            path = '/handbook/' if code == DEFAULT_LANG else f'/{code}/handbook/'
+            self.book_paths[edition['path']] = path
+            self.articles_at[path] = edition
+    if '/handbook/' not in self.articles_at:
+        raise ValueError('The current handbook needs an English edition')
+
+ def canonical_path(self, path):
+    if path == '/en/':
+        return '/'
+    if path == '/en/handbook/':
+        return '/handbook/'
+    return self.book_paths.get(path, path)
  def records(self,lang):
     keys=sorted({a['key'] for a in self.articles})
     return [self.get(lang,key) for key in keys]
@@ -145,6 +163,8 @@ class Builder:
     label=tr('past' if self.past(a) else ('current' if a.get('event_end') else 'future'),lang)
     return f'<span class="status-tag" data-event-end="{a.get("event_end","")}" data-event-state="{a.get("event_status","")}">{label}</span>'
  def translations(self, path):
+    if self.canonical_path(path) in self.book_paths.values():
+        return {self.articles_at[url]['lang']: url for url in self.book_paths.values()}
     lang, _, section = path.strip('/').partition('/')
     if section.startswith('guides/'):
         key = section[len('guides/'):]
@@ -163,7 +183,11 @@ class Builder:
         direction = 'rtl' if code == 'ar' else 'ltr'
         fallback = f' <small><bdi lang="{target_lang}">{LANGS[target_lang]}</bdi></small>' if code != target_lang else ''
         target = targets.get(target_lang, dashboard.home_path(target_lang))
-        links.append(f'<a href="{target}" hreflang="{target_lang}"{selected}>'
+        chapter_count = ''
+        if target in self.articles_at:
+            record = self.articles_at[target]
+            chapter_count = f' data-sections="{len(record["headings"])}"'
+        links.append(f'<a href="{target}" hreflang="{target_lang}"{chapter_count}{selected}>'
                      f'<bdi lang="{code}" dir="{direction}">{escape(name)}</bdi>{fallback}</a>')
     return ('<details class="language-menu"><summary><span class="globe" aria-hidden="true"></span>'
             f'<span class="language-label">{escape(label)}</span> <bdi lang="{lang}">{LANGS[lang]}</bdi>'
@@ -172,11 +196,11 @@ class Builder:
  def search_metadata(self, path):
     if not self.public_url or path == '/404.html':
         return '<meta name="robots" content="noindex,nofollow">'
-    canonical = '/' if path == '/en/' else path
+    canonical = self.canonical_path(path)
     url = self.public_url + canonical
     tags = [f'<link rel="canonical" href="{escape(url, quote=True)}">']
     lang = path.lstrip('/').partition('/')[0]
-    if path != '/' and lang not in LANGS:
+    if path not in ('/', '/handbook/') and lang not in LANGS:
         return ''.join(tags)
     alternatives = self.translations(path)
     if DEFAULT_LANG in alternatives:
@@ -187,6 +211,14 @@ class Builder:
         website = {'@context': 'https://schema.org', '@type': 'WebSite', 'url': url,
                    'name': 'ISAB Everyday Journal', 'alternateName': ['UIowa International Student Life Guide', 'ISAB Iowa City Student Guide', 'ISAB']}
         tags.append('<script type="application/ld+json">' + json.dumps(website).replace('<', r'\u003c') + '</script>')
+    article = self.articles_at.get(canonical)
+    if article and article['kind'] == 'handbook':
+        data = {'@context': 'https://schema.org', '@type': 'Article',
+                'mainEntityOfPage': url, 'headline': article['title'], 'inLanguage': article['lang'],
+                'description': article['summary'], 'dateModified': article['edited'],
+                'author': {'@type': 'Organization', 'name': 'International Student Advisory Board',
+                           'url': self.public_url + '/' + article['lang'] + '/about/'}}
+        tags.append('<script type="application/ld+json">' + json.dumps(data).replace('<', r'\u003c') + '</script>')
     return ''.join(tags)
  def write(self,path,html):
     dest=self.out/path.strip('/')
@@ -197,6 +229,9 @@ class Builder:
     if path not in self.redirects:
         html = html.replace('<!-- language menu -->', self.language_menu(language if language in LANGS else DEFAULT_LANG, path), 1)
         html = html.replace('<!-- search metadata -->', self.search_metadata(path), 1)
+        # Editors can leave edition-specific links in the original Markdown.
+        for old, stable in self.book_paths.items():
+            html = html.replace('href="' + old, 'href="' + stable)
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html,encoding='utf-8');self.routes.add(path)
  def shell(self,title,body,lang=DEFAULT_LANG,active='',description=''):
     zh=lang=='zh';home=dashboard.home_path(lang)
@@ -245,8 +280,54 @@ class Builder:
             body += figure
     return body
 
+ def handbook_feature(self, lang):
+    """Show a dated shortcut while keeping the article in the topic index."""
+    key = self.editorial.get('handbook_feature')
+    if not key:
+        return ''
+    until = date.fromisoformat(self.editorial['handbook_feature_until']).isoformat()
+    article = self.by_key.get((lang, key))
+    if self.today > until or not article or not article.get('spotlight'):
+        return ''
+    return (f'<a class="book-feature" href="{article["path"]}" data-show-until="{until}">'
+            f'{escape(article["spotlight"])} <span class="direction" aria-hidden="true">→</span></a>')
+
+ def handbook_index(self, a, cover):
+    """Lift the last Markdown section above the guide without renumbering shared links."""
+    headings = [(anchor, title) for anchor, title, level in a['headings'] if level == 2]
+    if len(headings) < 3:
+        raise ValueError(f'{a["file"]}: missing handbook chapters')
+    first, chapters, topics = headings[0], headings[1:-1], headings[-1]
+    if topics != ('section-7', a['modules']):
+        raise ValueError(f'{a["file"]}: keep the topic index at #section-7')
+    # Keep the historical introduction and credits after the practical steps.
+    about, start, body = a['html'].partition(f'<h2 id="{chapters[0][0]}">')
+    body, marker, index = (start + body).partition(f'<h2 id="{topics[0]}">')
+    groups = re.split(r'(?=<h3 id="section-\d+">)', index)
+    if not marker or len(groups) < 2:
+        raise ValueError(f'{a["file"]}: group topic links under ### headings')
+    title = marker + groups[0]
+    # Move the first shortcut to a new line without its separator.
+    for i in range(1, len(groups)):
+        groups[i] = re.sub(r'(<li><a [^>]+>[^<]*</a>) · ', r'\1', groups[i])
+    columns = ''.join(f'<section>{group}</section>' for group in groups[1:])
+    toc = [*chapters, first]
+    shortcut = self.handbook_feature(a['lang']) or (
+        f'<a href="#{topics[0]}">{escape(topics[1])} <span aria-hidden="true">↓</span></a>')
+    hero = (
+        f'<header class="book-header"><div><p class="dash-place">{escape(a["site"])}</p>'
+        f'<h1>{escape(a["title"]).replace("Iowa City", "Iowa City")}</h1><p class="book-summary">{escape(a["summary"])}</p>'
+        f'<div class="book-actions"><a href="#{chapters[0][0]}">{escape(chapters[0][1])} '
+        '<span class="direction" aria-hidden="true">→</span></a>'
+        f'{shortcut}</div>'
+        f'</div>{cover}</header>'
+        f'<nav class="book-topics" aria-labelledby="{topics[0]}">{title}'
+        f'<div class="book-groups">{columns}</div></nav>'
+    )
+    return hero, toc, body + about
+
  def article(self,a):
-    lang=a['lang'];zh=lang=='zh';key=a['key'];toc=''.join(f'<a href="#{ident}">{escape(label)}</a>' for ident,label,level in a['headings'] if level==2)
+    lang=a['lang'];zh=lang=='zh';key=a['key']
     facts=''.join(f'<div><dt>{tr(k,lang)}</dt><dd>{escape(a[k])}</dd></div>' for k in ['login','cost'] if a.get(k))
     resource=f'<a class="button primary resource-button" href="{escape(a["url"])}" target="_blank" rel="noopener noreferrer">{tr("source",lang)} · {escape(a.get("site",""))} ↗</a>' if a.get('url') else ''
     event=f'<aside class="event-notice" data-event-notice data-event-end="{a.get("event_end","")}" data-event-state="{a.get("event_status","")}"'+('' if self.past(a) else ' hidden')+f'>{tr("pastNote",lang)}</aside>' if a['kind']=='event' else ''
@@ -267,10 +348,60 @@ class Builder:
     related+=[r for r in self.records(lang) if r['category']==a['category'] and r['key']!=key and r not in related]
     related=related[:3]
     handbook_page = key == self.editorial['handbook_note']
+    in_handbook = a['kind'] == 'handbook'
     page_title = dashboard.UI[lang]['handbook_title'] if handbook_page else a['title']
-    kicker = escape(page_title) if handbook_page else cat(a['category'],lang)
-    body=f'''<main id="main" class="article-page"><div class="article-breadcrumb"><a href="/{lang}/notes/">{tr('all',lang)}</a><span>/</span><a href="/{lang}/notes/?topic={a['category']}">{cat(a['category'],lang)}</a></div><header class="article-header"><p class="eyebrow">{kicker} {self.event_badge(a,lang)}</p><h1>{escape(a['title'])}</h1><p class="article-deck">{escape(a['summary'])}</p><div class="article-meta"><span>{tr('author',lang)}</span><span>{a['minutes']} {'分钟阅读' if zh else 'min read'}</span><span>{tr('edited',lang)} {a['edited']}</span></div></header><div class="article-layout"><aside class="article-sidebar"><p>{tr('contents',lang)}</p><nav aria-label="{tr('contents',lang)}">{toc}</nav><a class="back-link" href="/{lang}/notes/">← {tr('back',lang)}</a></aside><article class="prose"><section class="quick-take"><p class="eyebrow">{tr('quick',lang)}</p><p class="takeaway">{escape(a['takeaway'])}</p>{'<dl class="resource-facts">'+facts+'</dl>' if facts else ''}{resource}{cover if download else ''}<p class="checked-date">{tr('checked',lang)} <time datetime="{a['checked']}">{a['checked']}</time></p></section>{event}<details class="mobile-toc"><summary>{tr('contents',lang)}</summary><nav>{toc}</nav></details>{'' if download else cover}{self.illustrated_sections(a)}<div class="article-end"><p>{'这篇笔记依据公开资料整理。需要预约、申请或购买时，请在资源提供方的网站确认当前条件。' if zh else 'Compiled from published sources. Check current terms with the provider before booking, applying or buying.'}</p><p>{tr('checked',lang)} {a['checked']} · {tr('edited',lang)} {a['edited']}</p><div class="article-actions"><button type="button" data-copy-url>{tr('share',lang)}</button><button type="button" data-print>{tr('print',lang)}</button></div><p id="copy-status" role="status"></p></div></article></div><section class="section related"><div class="section-head"><h2>{tr('more',lang)}</h2><a href="/{lang}/notes/">{tr('all',lang)} ↗</a></div><div class="cards-three">{''.join(self.card(r,lang) for r in related)}</div></section></main>'''
-    self.write(a['path'],self.shell(page_title,body,lang,'handbook' if handbook_page else 'notes',a['summary']))
+    headings = [(ident, label) for ident, label, level in a['headings'] if level == 2]
+    prose = self.illustrated_sections(a)
+    back_url, back_label = f'/{lang}/notes/', tr('back',lang)
+    crumb = f'<a href="/{lang}/notes/?topic={a["category"]}">{cat(a["category"],lang)}</a>'
+    if in_handbook:
+        edition = self.get(lang, self.editorial['handbook_note'])
+        back_url = ('' if handbook_page else edition['path']) + '#section-7'
+        back_label = escape(edition['modules'])
+        crumb = f'<a href="{back_url}">{back_label}</a>'
+    if handbook_page:
+        header, headings, prose = self.handbook_index(a, cover)
+        cover = ''
+    else:
+        header = (
+            f'<div class="article-breadcrumb"><a href="/{lang}/notes/">{tr("all",lang)}</a>'
+            f'<span>/</span>{crumb}</div>'
+            f'<header class="article-header"><p class="eyebrow">{cat(a["category"],lang)} {self.event_badge(a,lang)}</p>'
+            f'<h1>{escape(a["title"])}</h1><p class="article-deck">{escape(a["summary"])}</p>'
+            f'<div class="article-meta"><span>{tr("author",lang)}</span>'
+            f'<span>{a["minutes"]} {"分钟阅读" if zh else "min read"}</span>'
+            f'<span>{tr("edited",lang)} {a["edited"]}</span></div></header>'
+        )
+    toc = ''.join(f'<a href="#{ident}">{escape(label)}</a>' for ident, label in headings)
+    contents = tr('contents',lang)
+    navigation = f'<nav aria-label="{contents}">{toc}</nav>'
+    sidebar = f'<p>{contents}</p>{navigation}' if toc else ''
+    mobile = f'<details class="mobile-toc"><summary>{contents}</summary>{navigation}</details>' if toc else ''
+    details = f'<dl class="resource-facts">{facts}</dl>' if facts else ''
+    note = ('这篇笔记依据公开资料整理。需要预约、申请或购买时，请在资源提供方的网站确认当前条件。'
+            if zh else 'Compiled from published sources. Check current terms with the provider before booking, applying or buying.')
+    classes = 'article-page handbook' if in_handbook else 'article-page'
+    body = (
+        f'<main id="main" class="{classes}">{header}'
+        f'<div class="article-layout"><aside class="article-sidebar">{sidebar}'
+        f'<a class="back-link" href="{back_url}"><span class="direction" aria-hidden="true">←</span> {back_label}</a></aside>'
+        f'<article class="prose"><section class="quick-take"><p class="eyebrow">{tr("quick",lang)}</p>'
+        f'<p class="takeaway">{escape(a["takeaway"])}</p>{details}{resource}{cover if download else ""}'
+        f'<p class="checked-date">{tr("checked",lang)} <time datetime="{a["checked"]}">{a["checked"]}</time></p></section>'
+        f'{event}{mobile}{"" if download else cover}{prose}'
+        f'<div class="article-end"><p>{note}</p><p>{tr("checked",lang)} {a["checked"]} · {tr("edited",lang)} {a["edited"]}</p>'
+        f'<div class="article-actions"><button type="button" data-copy-url>{tr("share",lang)}</button>'
+        f'<button type="button" data-print>{tr("print",lang)}</button></div><p id="copy-status" role="status"></p></div>'
+        f'</article></div><section class="section related"><div class="section-head"><h2>{tr("more",lang)}</h2>'
+        f'<a href="/{lang}/notes/">{tr("all",lang)} ↗</a></div>'
+        f'<div class="cards-three">{"".join(self.card(r,lang) for r in related)}</div></section></main>'
+    )
+    page = self.shell(page_title, body, lang, 'handbook' if in_handbook else 'notes', a['summary'])
+    self.write(a['path'], page)
+    if handbook_page:
+        self.write(self.book_paths[a['path']], page)
+        if lang == DEFAULT_LANG:
+            self.write('/en/handbook/', page)
  def catalog(self,lang,category='',kind='',path=None):
     zh=lang=='zh';records=[a for a in self.records(lang) if (not category or a['category']==category) and (not kind or a['kind']==kind)]
     records.sort(key=lambda a:(self.past(a),-date.fromisoformat(a['edited']).toordinal(),a['title']))
@@ -294,9 +425,9 @@ class Builder:
       self.out=Path(temp);shutil.copytree(ROOT/'assets',self.out/'assets')
       for src,name in [('theme/styles.css','theme.css'),('theme/site.js','journal.js')]:shutil.copyfile(ROOT/src,self.out/name)
       for a in self.articles:self.article(a)
-      self.redirect('/handbook/',self.get(DEFAULT_LANG,self.editorial['handbook_note'])['path'],DEFAULT_LANG)
       for lang in LANGS:
-        self.redirect(f'/{lang}/handbook/',self.get(lang,self.editorial['handbook_note'])['path'],lang)
+        if (lang, self.editorial['handbook_note']) not in self.by_key:
+            self.redirect(f'/{lang}/handbook/', '/handbook/', lang)
         self.home(lang);self.catalog(lang);self.about(lang);dashboard.explore(self,lang)
         for category in CATS:self.catalog(lang,category=category,path=f'/{lang}/topics/{category}/')
         for old,kind in [('journal','journal'),('practical','practical'),('transport','ride'),('life','note')]:self.catalog(lang,kind=kind,path=f'/{lang}/topics/{old}/')
@@ -306,14 +437,31 @@ class Builder:
         for old,new in self.aliases.items():
           a=self.get(lang,new)
           if a:self.redirect(f'/{lang}/guides/{old}/',a['path'],lang)
-      language_list=''.join(f'<li><a hreflang="{code}" lang="{code}" href="{dashboard.home_path(code)}">{name}</a></li>' for code,name in LANGS.items())
-      self.write('/directory/',self.shell('Languages',f'<main id="main" class="about-page"><h1>Choose your language</h1><ul class="language-directory">{language_list}</ul></main>','en'))
+      books = self.translations('/handbook/')
+      language_list = []
+      for code, name in LANGS.items():
+        book = (f'<a href="{books[code]}" hreflang="{code}">{escape(dashboard.UI[code]["handbook_title"])}</a>'
+                if code in books else '')
+        language_list.append(f'<li lang="{code}" dir="auto"><a hreflang="{code}" '
+                             f'href="{dashboard.home_path(code)}">{name}</a>{book}</li>')
+      directory = ('<main id="main" class="about-page"><h1>Choose your language</h1>'
+                   '<p>Choose a language for the Iowa City student guide or go straight to the international student handbook.</p>'
+                   f'<ul class="language-directory">{"".join(language_list)}</ul></main>')
+      self.write('/directory/',self.shell('International student handbooks by language',directory,'en',
+                 description='Find student-written guides to studying and living in Iowa City in your language.'))
       self.write('/404.html',self.shell('Page not found','<main id="main" class="about-page"><h1>This page may have moved.</h1><p>Find the note you need in the journal.</p><a class="button primary" href="/en/notes/">Browse all notes ↗</a></main>'))
       (self.out/'legacy-routes.json').write_text(json.dumps(self.aliases,ensure_ascii=False))
       # URL metadata is generated only for an explicitly chosen public address.
       if self.public_url:
-        public_paths = sorted(p for p in self.routes - self.redirects if p.endswith('/') and p != '/en/')
-        xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(self.public_url+p)+'</loc></url>' for p in public_paths)+'</urlset>'
+        entries = []
+        for path in sorted(self.routes - self.redirects):
+            if not path.endswith('/') or path != self.canonical_path(path):
+                continue
+            note = self.articles_at.get(path)
+            modified = f'<lastmod>{note["edited"]}</lastmod>' if note else ''
+            entries.append(f'<url><loc>{escape(self.public_url + path)}</loc>{modified}</url>')
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + '\n'.join(entries) + '\n</urlset>\n')
         (self.out/'sitemap.xml').write_text(xml);(self.out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+self.public_url+'/sitemap.xml\n')
       else:(self.out/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
       (self.out/'build-info.json').write_text(json.dumps({'built_for':'public' if self.public_url else 'local-preview','date':self.today,'articles':len(self.articles),'routes':len(self.routes)},indent=2))
