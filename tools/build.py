@@ -206,6 +206,8 @@ class Builder:
     canonical = self.canonical_path(path)
     url = self.public_url + canonical
     tags = [f'<link rel="canonical" href="{escape(url, quote=True)}">']
+    if path == '/' and self.public_url == 'https://isabwebsite.github.io':
+        tags.append('<meta name="google-site-verification" content="3jwc3NSAZX7DXhmmxSBP1uStSmd54ewcX1SRnw1BQgc" />')
     lang = path.lstrip('/').partition('/')[0]
     if path not in ('/', '/handbook/') and lang not in LANGS:
         return ''.join(tags)
