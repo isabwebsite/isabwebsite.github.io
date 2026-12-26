@@ -6,8 +6,8 @@ category: care
 title: Por dónde empezar cuando la vida cotidiana se vuelve difícil
 summary: Encuentre una ruta para dificultades inesperadas, apoyo alimentario y alimentario, redacción, presentaciones y preguntas legales.
 takeaway: Encuentre una ruta para dificultades inesperadas, apoyo alimentario y alimentario, redacción, presentaciones y preguntas legales.
-edited: 2026-11-29
-checked: 2026-10-18
+edited: 2026-12-26
+checked: 2026-12-26
 site: ISAB · Rutas de apoyo al estudiante
 url: https://dos.uiowa.edu/assistance
 tags: apoyo, atención estudiantil, necesidades básicas, despensa de alimentos, comidas compartidas, centro de escritura, centro de habla, legal, ayuda, 咨询, 生活困难, 食物, 写作, 演讲, 口语, 法律咨询, 紧急补助, 帮助
@@ -19,11 +19,11 @@ related:
 
 El manual enumera varios servicios de apoyo, pero una lista de nombres puede dejarte con la duda de a qué servicio corresponde tu problema. La escasez de alimentos, un problema inesperado de vivienda y una presentación difícil requieren distintos tipos de ayuda. Puedes describir la situación con palabras sencillas y dejar que el servicio correspondiente te explique las opciones. Esta guía convierte esos nombres en un plan de acción: a quién acudir, qué preparar y qué hacer a continuación.
 
-## Un problema inesperado que afecta a varios aspectos de la vida: Atención y Asistencia Estudiantil
+## Si una enfermedad o un problema de vivienda afecta tus estudios
 
-La Atención y Asistencia Estudiantil coordina la ayuda cuando una enfermedad, el fallecimiento de un familiar, un problema de vivienda fuera del campus u otro evento inesperado afecta a tus estudios. Ofrece apoyo a estudiantes de pregrado, posgrado, profesionales y posdoctorales mediante reuniones presenciales, virtuales o telefónicas. Utiliza el enlace público para solicitar una cita o llama al 319-335-1162 para explicar la situación y preguntar por dónde empezar.
+Student Care and Assistance ayuda a estudiantes y a quienes realizan un posdoctorado. Selecciona **Make an appointment** para pedir una cita presencial, virtual o telefónica, o llama al **319-335-3940**.
 
-Por ejemplo, si una visita al hospital te ha dejado con dudas sobre cómo comunicarte con los profesores y gestionar tus necesidades prácticas, puedes mencionarlo claramente. Lleva un breve cronograma, las clases o fechas límite afectadas y lo que requiere atención prioritaria. El equipo puede ayudarte a contactar con las oficinas pertinentes; la página del servicio menciona actualmente una oficina temporal en Calvin Hall, así que confirma la ubicación de la reunión antes de desplazarte.
+La oficina está en **W100, IMU Student Health and Well-Being Center**. Cuenta qué pasó, qué clases o fechas de entrega se ven afectadas y qué necesitas resolver primero.
 
 - [Atención y asistencia estudiantil · Cita y contacto](https://dos.uiowa.edu/assistance)
 
@@ -35,24 +35,22 @@ Antes de la reunión, anota la fecha límite inmediata, lo que ya has intentado 
 
 - [Necesidades básicas · Reservas con el asesor y recursos](https://dos.uiowa.edu/basic-needs)
 
-## Despensa de alimentos: traiga su tarjeta y una bolsa a la oficina G200 del IMU
+## Alimentos gratuitos en Food Pantry, sala G200 del IMU
 
-La despensa de alimentos ofrece comestibles y artículos básicos gratuitos a los usuarios elegibles del campus, sin requisitos de ingresos específicos. Se encuentra en la oficina G200 de la planta baja del IMU. Traiga su tarjeta Iowa One Card y bolsas reutilizables, regístrese en la entrada y respete los límites de artículos. Al momento de la salida, los voluntarios registran la visita y pesan los comestibles; no se genera ninguna factura. La disponibilidad de alimentos y artículos de higiene personal varía.
+Si te cuesta pagar la compra, puedes acudir sin tener que cumplir un requisito de ingresos. Escanea tu Iowa One Card al entrar. Si la olvidaste y vas por tu propia cuenta, puedes usar tu HawkID o tu número de estudiante. Lleva una bolsa si puedes, respeta los límites por producto y pasa por la caja para que pesen el carrito. No tienes que pagar.
 
-Las normas actuales permiten una visita por semana escolar, renovándose el lunes. El horario de otoño de 2026 es: lunes de 15:00 a 18:00, martes de 13:00 a 19:00, miércoles de 11:00 a 19:00, jueves de 11:00 a 18:00 y viernes de 11:00 a 14:00; los fines de semana permanece cerrado. Consulte la página web en tiempo real durante los periodos de descanso. Si tiene alguna necesidad dietética o algún ingrediente que desconozca, pregunte a un voluntario en lugar de confiar en la lista de productos disponibles.
+Puedes ir una vez por semana con tu tarjeta. La semana empieza el lunes. Consulta **Food Pantry Hours** y los avisos de cierre antes de ir, sobre todo en vacaciones.
 
-
-
-![Página web pública del Banco de Alimentos, capturada el 18 de octubre de 2026. Incluye el horario de otoño de 2026, la ubicación en G200 y las normas de visita vigentes.](/assets/journal/food-pantry.jpg)
+![Captura de la página de Food Pantry del 18 de octubre de 2026. Consulta el horario de hoy en la web.](/assets/journal/food-pantry.jpg)
 
 - [Banco de Alimentos · Horario, ubicación y normas actuales](https://foodpantry.org.uiowa.edu/)
 - [Preguntas frecuentes sobre el Banco de Alimentos · Requisitos de elegibilidad e ingresos](https://foodpantry.org.uiowa.edu/frequently-asked-questions)
 
-## ¿Necesitas comidas preparadas? Hawkeye Meal Share ofrece un sistema de solicitud.
+## Cómo solicitar comidas con Hawkeye Meal Share
 
-Hawkeye Meal Share proporciona apoyo alimentario temporal a estudiantes elegibles que enfrentan inseguridad alimentaria, sujeto a la disponibilidad de comidas donadas. Abre la solicitud de comidas en la página oficial y completa la solicitud del proveedor. Actualmente se asignan siete comidas, con un límite de dos solicitudes por semestre. El Departamento de Atención y Asistencia Estudiantil se encarga de dar seguimiento a la elegibilidad y la obtención de comidas.
+Si te falta comida, selecciona **Request meals** en la página del programa. Cada solicitud aprobada da acceso a siete comidas en los comedores del campus. Las comidas donadas se asignan por orden de solicitud hasta agotar las existencias. Puedes presentar hasta dos solicitudes por semestre.
 
-El aviso actual de alta demanda en la página indica que las solicitudes se revisan en un plazo de cuatro días hábiles, mientras que un párrafo anterior menciona veinticuatro horas. Planifique teniendo en cuenta el aviso de alta demanda y comuníquese directamente al 319-335-1162 si necesita ayuda inmediata. Mientras espera, incluya en su plan la posibilidad de hablar con un asesor o un miembro del personal de la despensa de alimentos, en lugar de asumir que el envío de un formulario significa que las comidas ya están disponibles.
+En vacaciones puede haber demoras. Si necesitas comida hoy, consulta el horario de Food Pantry o llama a Student Care and Assistance al **319-335-3940** para conocer las opciones disponibles.
 
 - [Hawkeye Meal Share · Aviso actual y enlace para solicitar ayuda](https://dos.uiowa.edu/assistance/hawkeye-meal-share)
 
@@ -60,7 +58,7 @@ El aviso actual de alta demanda en la página indica que las solicitudes se revi
 
 El Fondo de Emergencia para la Vida Estudiantil está destinado a estudiantes matriculados de pregrado, posgrado y programas profesionales que enfrentan una emergencia financiera imprevista que podría interrumpir sus estudios. Algunos ejemplos que aparecen en la página oficial incluyen accidentes graves, necesidades urgentes de seguridad y viajes tras el fallecimiento de un familiar directo. No está destinado a gastos rutinarios y recurrentes, y los fondos no pueden cubrir la matrícula ni las cuotas universitarias.
 
-La página informa que se otorgan becas con un promedio de $500, como máximo una vez por año académico; esta cantidad no está garantizada. Lea las preguntas sobre los requisitos de elegibilidad y utilice el proceso de solicitud oficial si corresponde. Una breve explicación de lo sucedido, cuándo se necesita el pago y los recursos ya considerados facilitará la conversación con el asesor. Si tiene dudas sobre las circunstancias o la documentación requerida, consulte en la oficina.
+La ayuda media es de 500 dólares y solo se concede una vez por año académico. El importe varía. Explica qué ocurrió, en qué usarías el dinero y por qué otras opciones no cubren el gasto a tiempo.
 
 - [Fondo de Emergencia para la Vida Estudiantil · Requisitos y solicitud](https://dos.uiowa.edu/assistance/student-life-emergency-fund)
 
@@ -88,7 +86,7 @@ Al finalizar una cita, anote la siguiente acción acordada, quién se encargará
 
 Utilice los canales de citas, carga de documentos y contacto de cada proveedor para sus registros personales. El sitio web de ISAB le ayuda a encontrar el servicio; el proveedor evalúa la elegibilidad, gestiona los documentos y programa la cita. Si la primera opción no le sirve, describa lo que aún necesita y solicite una derivación en lugar de considerar que una cita no disponible es el final de la búsqueda.
 
-> Editado de forma independiente por ISAB · Fuentes verificadas el 18 de octubre de 2026. La elegibilidad para el servicio, los términos de privacidad, las citas y las solicitudes son gestionadas directamente por los proveedores vinculados.
+> ISAB edita esta guía de forma independiente. Cada oficina gestiona las solicitudes y las citas y determina quién cumple los requisitos.
 
 ## Fuentes y enlaces útiles
 

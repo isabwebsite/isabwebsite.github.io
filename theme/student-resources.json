@@ -1,0 +1,620 @@
+{
+  "checked": "2026-12-26",
+  "groups": {
+    "status": {
+      "isss": {
+        "name": "ISSS Advising",
+        "url": "https://international.uiowa.edu/ISSS/contact-isss",
+        "topic": "care",
+        "keywords": "visa iHawk I-20 SEVIS international students scholars travel signature 签证 身份 旅行签字 留学生",
+        "guide": "handbook/f-1-travel"
+      },
+      "f1": {
+        "name": "F-1 · Employment Options",
+        "url": "https://international.uiowa.edu/isss/current-students/f-1-students/employment-options",
+        "topic": "study",
+        "keywords": "F1 CPT OPT STEM campus job unpaid internship authorization work permit work authorization curricular practical training optional practical training 实习 工签 打工 工作许可 校外 兼职 ISSS"
+      },
+      "j1": {
+        "name": "J-1 · Employment Options",
+        "url": "https://international.uiowa.edu/isss/current-students/exchange/employment-options-j-1-students",
+        "topic": "study",
+        "keywords": "J1 work authorization academic training RA TA assistantship DS-2019 campus job 实习 助研 助教 工作许可 ISSS"
+      },
+      "ssn": {
+        "name": "SSN & ITIN · ISSS",
+        "url": "https://international.uiowa.edu/isss/current-students/SSN-and-ITIN",
+        "topic": "home",
+        "keywords": "social security number tax ID payroll hiring SSN ITIN 社安号 税号 入职 工资"
+      },
+      "tax": {
+        "name": "Tax Information · ISSS",
+        "url": "https://international.uiowa.edu/isss/current-students/tax-information",
+        "topic": "home",
+        "keywords": "VITA taxes tax filing nonresident tax return 8843 W-2 1042-S 纳税 退税 报税"
+      }
+    },
+    "careers": {
+      "handshake": {
+        "name": "Handshake",
+        "url": "https://careers.uiowa.edu/handshake",
+        "topic": "study",
+        "keywords": "student jobs campus work on-campus internships employer career fair recruiting 校内工作 找工作 校内工 招聘 校招 实习 兼职 招聘会"
+      },
+      "pom": {
+        "name": "Pomerantz Career Center",
+        "url": "https://careers.uiowa.edu/coaching",
+        "topic": "study",
+        "keywords": "career coach undergraduate resume CV cover letter interview 求职 找工作 职业规划 面试 简历 本科生 résumé résumés"
+      },
+      "grad": {
+        "name": "Grad Success Center",
+        "url": "https://grad.uiowa.edu/grad-success/grad-success-appointments",
+        "topic": "study",
+        "keywords": "graduate school career coaching fellowship job search postdoc PhD CV 简历 研究生 博士 硕士 找工作 求职"
+      },
+      "consulting": {
+        "name": "Tippie Consulting Club",
+        "url": "https://students.tippie.uiowa.edu/undergraduates/get-involved/student-organizations/tippie-consulting-club",
+        "topic": "study",
+        "keywords": "career case interview TCC 咨询行业 商赛 案例 面试 社团"
+      }
+    },
+    "study": {
+      "writing": {
+        "name": "Writing Center",
+        "url": "https://writingcenter.uiowa.edu/",
+        "topic": "study",
+        "keywords": "paper thesis essay feedback speaking center presentation 写作中心 演讲 口语 英语 作文 论文 润色",
+        "guide": "practical/student-support#section-6"
+      },
+      "access": {
+        "name": "Student Disability Services",
+        "url": "https://sds.provost.uiowa.edu/accommodations/apply",
+        "topic": "study",
+        "keywords": "SDS exam accommodations accessibility disability 无障碍 考试 延时 特殊安排"
+      },
+      "fund": {
+        "name": "International Student Scholarships",
+        "url": "https://international.uiowa.edu/students/international-student-scholarships",
+        "topic": "study",
+        "keywords": "financial aid tuition grants fellowship funding scholarship 学费 助学金 资助 奖学金",
+        "guide": "handbook/study-funding#section-2"
+      }
+    },
+    "living": {
+      "pantry": {
+        "name": "Food Pantry at Iowa",
+        "url": "https://foodpantry.org.uiowa.edu/",
+        "topic": "food",
+        "keywords": "IMU G200 free groceries food pantry 免费食物 买菜 食品 食物救济",
+        "guide": "practical/student-support#section-3"
+      },
+      "meal": {
+        "name": "Hawkeye Meal Share",
+        "url": "https://dos.uiowa.edu/assistance/hawkeye-meal-share",
+        "topic": "food",
+        "keywords": "food swipe dining hall meal plan cafeteria 食堂 餐卡 饭卡 餐券 吃饭",
+        "guide": "practical/student-support#section-4"
+      },
+      "emergency": {
+        "name": "Student Life Emergency Fund",
+        "url": "https://dos.uiowa.edu/assistance/student-life-emergency-fund",
+        "topic": "care",
+        "keywords": "unexpected expenses emergency grant financial assistance 经济困难 紧急援助 生活费 应急补助",
+        "guide": "practical/student-support#section-5"
+      },
+      "legal": {
+        "name": "Student Legal Services",
+        "url": "https://studentlegal.uiowa.edu/schedule",
+        "topic": "home",
+        "keywords": "SLS lawyer legal aid housing apartment rent lease tenant deposit landlord roommate mediation 租房 看合同 租约 押金 房东 室友 纠纷 律师 法律援助",
+        "guide": "practical/student-support#section-7"
+      }
+    },
+    "care": {
+      "health": {
+        "name": "Student Health",
+        "url": "https://studenthealth.uiowa.edu/appointments",
+        "topic": "care",
+        "keywords": "IMU W300 nurse doctor checkup vaccine health clinic appointment immunization 看病 体检 疫苗 医疗 校医院 预约",
+        "guide": "handbook/student-health#section-2"
+      },
+      "counsel": {
+        "name": "University Counseling Service",
+        "url": "https://counseling.uiowa.edu/appointments-and-consultations",
+        "topic": "care",
+        "keywords": "UCS mental health counseling counselling therapy psychologist stress 心理咨询 心理健康 压力 焦虑",
+        "guide": "handbook/student-health#section-4"
+      },
+      "studentcare": {
+        "name": "Student Care and Assistance",
+        "url": "https://dos.uiowa.edu/assistance",
+        "topic": "care",
+        "keywords": "IMU W100 basic needs absences crisis emergency dean of students 缺课 请假 家庭 紧急情况 求助",
+        "guide": "practical/student-support#section-1"
+      },
+      "ombuds": {
+        "name": "Office of the Ombudsperson",
+        "url": "https://ombudsperson.org.uiowa.edu/",
+        "topic": "care",
+        "keywords": "conflict faculty advisor supervisor dispute mediation 导师 矛盾 冲突 投诉 调解"
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "intro": "What do you need help with? Search by task or campus office, then open the university page to get started.",
+      "label": "Search student resources",
+      "placeholder": "Try CPT, Handshake, rent or food",
+      "reset": "Clear search",
+      "none": "No matches. Try an office name or clear the search to browse all resources.",
+      "guide": "ISAB guide",
+      "results": "Matching resources",
+      "groups": {
+        "status": "Immigration and work",
+        "careers": "Jobs and internships",
+        "study": "Classes and funding",
+        "living": "Food, rent and money",
+        "care": "Health and personal support"
+      },
+      "tasks": {
+        "isss": "Check advising hours and join the Zoom queue with your HawkID, or visit in person.",
+        "f1": "Compare on-campus work, CPT and OPT. Ask ISSS before starting even an unpaid internship.",
+        "j1": "Get written permission from your DS-2019 sponsor before starting a campus job, including an RA or TA position.",
+        "ssn": "Starting a paid job? Check which letters you need for an SSN and when an ITIN applies.",
+        "tax": "Check the tax year and tax residency rules before choosing a VITA clinic.",
+        "handshake": "Use your HawkID to activate your account. Under Jobs, choose On-Campus for campus positions.",
+        "pom": "Undergraduate students can choose a career community and book a coach in MyUI.",
+        "grad": "Graduate students and postdocs can book help with job searches or fellowship applications.",
+        "consulting": "Students in any major can ask about case interview workshops and competitions.",
+        "writing": "Book feedback on a paper or practice a presentation. Bring the assignment instructions.",
+        "access": "Need classroom or exam accommodations? Review the documentation requirements and apply online.",
+        "fund": "Look up scholarships for international students and check the eligibility and deadline for each award.",
+        "pantry": "Check this week’s hours and what to bring before picking up free groceries.",
+        "meal": "Short on meals? Check the service dates and request dining hall meals.",
+        "emergency": "Facing an unexpected expense? Check which costs qualify and what documents you need.",
+        "legal": "Book a free lease review before you sign. Send the lease to the office in advance.",
+        "health": "Find the right appointment for a checkup, an illness or a vaccination.",
+        "counsel": "Choose Quick Access for a single session or Initial Consultation to discuss ongoing support.",
+        "studentcare": "If a personal crisis is affecting your classes, contact the team for help coordinating next steps.",
+        "ombuds": "Talk through a conflict with an instructor or supervisor informally. A formal complaint is a separate step."
+      },
+      "aliases": {
+        "legal": "rent housing lease",
+        "pantry": "groceries pantry free food",
+        "meal": "meals food"
+      }
+    },
+    "zh": {
+      "intro": "想办什么事？输入关键词或学校部门的英文名，点开对应的学校官网就能查看具体步骤。",
+      "label": "查找校园资源",
+      "placeholder": "试试 CPT、Handshake、租约、买菜",
+      "reset": "清空搜索",
+      "none": "没找到匹配的资源。可以换个词、试试部门英文名，或清空搜索查看全部。",
+      "guide": "看 ISAB 指南",
+      "results": "匹配的资源",
+      "groups": {
+        "status": "身份与工作许可",
+        "careers": "求职与实习",
+        "study": "学习与奖学金",
+        "living": "吃饭、租房与应急资助",
+        "care": "健康与个人支持"
+      },
+      "tasks": {
+        "isss": "有签证或身份问题？先看咨询时间。可以到现场，也可以用 HawkID 登录，排队等候 Zoom 咨询。",
+        "f1": "先看校内工作、CPT 实习和 OPT 实习分别需要什么许可。实习即使不发工资，开始前也要向 ISSS 确认。",
+        "j1": "J-1 学生在校内工作，包括做助研或助教，须先取得签发 DS-2019 的项目主办方的书面许可。",
+        "ssn": "刚拿到带薪岗位？查申请社会安全号码（SSN）需要哪些证明信，以及什么情况下适用个人纳税识别号（ITIN）。",
+        "tax": "第一次在美国报税？先核对报税年度和税务居民身份，再选适合自己的 VITA 免费报税服务。",
+        "handshake": "用 HawkID 激活账户。找校内兼职，在 Jobs 里选 On-Campus。也可以查实习和招聘会。",
+        "pom": "本科生可以按职业方向选 Career Community，再到 MyUI 预约求职辅导，改简历、练面试。",
+        "grad": "研究生和博士后可以预约一对一咨询，讨论求职计划或请顾问帮忙看 fellowship 申请材料。",
+        "consulting": "不限专业。想练习案例面试或参加咨询比赛，可以联系社团了解下一次活动。",
+        "writing": "预约论文修改建议或练习课堂演讲。带上老师的作业要求，方便一起讨论。",
+        "access": "上课或考试需要无障碍安排？查看需要哪些证明材料，再在线提交申请。",
+        "fund": "查国际生可以申请的奖学金，逐项核对资格和截止日期。",
+        "pantry": "需要免费食材？出门前查本周开放时间，带上 Iowa One Card 和购物袋。",
+        "meal": "餐费紧张时可以申请食堂用餐次数。寒暑假先看暂停服务和恢复回复的日期。",
+        "emergency": "遇到突发开销？先查紧急补助能支付哪些费用，以及申请需要什么证明。",
+        "legal": "签租约前，可以把合同发给 Student Legal Services，预约免费咨询，请律师帮你看条款。",
+        "health": "看病、体检或打疫苗，先查是否需要预约。Student Health 在 Iowa Memorial Union 的 W300。",
+        "counsel": "想单次聊一聊，选 Quick Access。想讨论后续心理咨询安排，选 Initial Consultation。",
+        "studentcare": "如果突发变故让你没法上课或按时交作业，可请工作人员帮忙联系老师和相关部门。",
+        "ombuds": "跟导师、上司或任课老师有分歧，可以先找中立顾问讨论解决办法。如要正式投诉，需另行提交。"
+      },
+      "aliases": {
+        "legal": "租房 租约 房租 租赁",
+        "pantry": "免费食材 买菜 领菜",
+        "meal": "餐费 吃饭"
+      }
+    },
+    "es": {
+      "intro": "¿En qué necesitas ayuda? Busca lo que quieres hacer o escribe el nombre de una oficina. Abre la página de la universidad para ver los pasos a seguir.",
+      "label": "Buscar recursos para estudiantes",
+      "placeholder": "Prueba con CPT, Handshake, alquiler o comida",
+      "reset": "Borrar búsqueda",
+      "none": "No hay resultados. Prueba con el nombre de una oficina o borra la búsqueda para ver todos los recursos.",
+      "guide": "Guía de ISAB",
+      "results": "Recursos encontrados",
+      "groups": {
+        "status": "Inmigración y trabajo",
+        "careers": "Empleo y prácticas",
+        "study": "Clases y becas",
+        "living": "Alimentación, alquiler y dinero",
+        "care": "Salud y apoyo personal"
+      },
+      "tasks": {
+        "isss": "Consulta el horario de asesoría. Puedes ponerte en la fila virtual de Zoom con tu HawkID o ir en persona.",
+        "f1": "Compara el trabajo en el campus con las opciones de CPT y OPT. Consulta con ISSS antes de empezar unas prácticas, aunque sean sin remuneración.",
+        "j1": "Antes de trabajar en el campus, incluso como RA o TA, pide autorización por escrito a la entidad patrocinadora que figura en tu DS-2019.",
+        "ssn": "¿Vas a empezar un trabajo remunerado? Averigua qué cartas necesitas para solicitar el SSN y en qué casos corresponde un ITIN.",
+        "tax": "Antes de elegir un centro de ayuda fiscal de VITA, comprueba el año fiscal y las reglas de residencia fiscal.",
+        "handshake": "Activa tu cuenta con tu HawkID. Para buscar empleo en el campus, entra en «Jobs» y selecciona «On-Campus».",
+        "pom": "Si cursas estudios de grado, puedes elegir un área profesional y pedir cita en MyUI con un especialista en orientación laboral.",
+        "grad": "Si cursas un posgrado o haces un posdoctorado, puedes pedir una cita para preparar solicitudes de becas o buscar empleo.",
+        "consulting": "Estudies lo que estudies, puedes preguntar por los talleres de preparación para entrevistas de casos y por las competiciones.",
+        "writing": "Pide cita para recibir comentarios sobre un trabajo escrito o ensayar una presentación. Lleva las instrucciones de la tarea.",
+        "access": "¿Necesitas adaptaciones en clase o en los exámenes? Revisa qué documentación debes presentar y envía la solicitud en línea.",
+        "fund": "Busca becas para estudiantes internacionales y comprueba los requisitos y el plazo de cada una.",
+        "pantry": "Antes de recoger alimentos gratuitos, consulta el horario de esta semana y qué debes llevar.",
+        "meal": "¿Te cuesta cubrir todas tus comidas? Consulta las fechas del programa y solicita comidas en los comedores universitarios.",
+        "emergency": "¿Te ha surgido un gasto imprevisto? Consulta qué gastos cubre la ayuda y qué documentos necesitas.",
+        "legal": "Antes de firmar, pide una cita gratuita para que revisen tu contrato de alquiler. Envía el contrato a la oficina con antelación.",
+        "health": "Elige el tipo de cita que necesitas para una revisión médica, una consulta por enfermedad o una vacuna.",
+        "counsel": "Elige «Quick Access» para una sola sesión o «Initial Consultation» para hablar sobre la posibilidad de recibir apoyo continuado.",
+        "studentcare": "Si una crisis personal afecta a tus estudios, ponte en contacto con el equipo para que te ayude a coordinar los siguientes pasos.",
+        "ombuds": "Puedes hablar de manera informal sobre un conflicto con un docente o supervisor. Si quieres presentar una queja formal, debes hacerlo por separado."
+      },
+      "aliases": {
+        "legal": "alquiler vivienda renta",
+        "pantry": "comida alimentos víveres",
+        "meal": "comedor comida"
+      }
+    },
+    "ar": {
+      "intro": "فيمَ تحتاج إلى مساعدة؟ ابحث عمّا تريد إنجازه أو باسم الجهة الجامعية، ثم افتح صفحتها لتعرف من أين تبدأ.",
+      "label": "البحث في موارد الطلاب",
+      "placeholder": "جرّب CPT أو Handshake أو الإيجار أو الطعام",
+      "reset": "مسح البحث",
+      "none": "لا توجد نتائج. جرّب اسم جهة جامعية أو امسح البحث لتصفّح كل الموارد.",
+      "guide": "دليل ISAB",
+      "results": "الموارد المطابقة",
+      "groups": {
+        "status": "الهجرة والعمل",
+        "careers": "الوظائف وفرص التدريب",
+        "study": "الدراسة والتمويل",
+        "living": "الطعام والإيجار والشؤون المالية",
+        "care": "الصحة والدعم الشخصي"
+      },
+      "tasks": {
+        "isss": "تحقّق من ساعات الاستشارة، ثم سجّل دورك على Zoom باستخدام HawkID أو توجّه إلى المكتب شخصيًا.",
+        "f1": "قارن بين العمل داخل الحرم الجامعي وبرنامجَي CPT وOPT. استشر ISSS قبل بدء أي تدريب، حتى لو كان بلا أجر.",
+        "j1": "قبل بدء أي عمل داخل الحرم الجامعي، بما فيه العمل مساعدَ باحث (RA) أو مساعدَ تدريس (TA)، احصل على إذن خطي من الجهة الراعية التي أصدرت نموذج DS-2019.",
+        "ssn": "هل ستبدأ عملًا بأجر؟ تعرّف على الخطابات المطلوبة للحصول على رقم الضمان الاجتماعي (SSN) ومتى ينطبق عليك استخدام الرقم الضريبي الفردي (ITIN).",
+        "tax": "تحقّق من السنة الضريبية وقواعد الإقامة الضريبية قبل اختيار مركز للمساعدة في إعداد الإقرار ضمن برنامج VITA.",
+        "handshake": "فعّل حسابك باستخدام HawkID. للعثور على وظائف داخل الحرم الجامعي، افتح Jobs واختر On-Campus.",
+        "pom": "يمكن لطلاب البكالوريوس اختيار المجال المهني المناسب لهم ضمن Career Community وحجز موعد مع مستشار مهني عبر MyUI.",
+        "grad": "يمكن لطلاب الدراسات العليا وباحثي ما بعد الدكتوراه حجز موعد للمساعدة في البحث عن عمل أو التقدّم للزمالات.",
+        "consulting": "يمكن للطلاب من جميع التخصصات الاستفسار عن ورش التدريب على مقابلات دراسة الحالة والمسابقات.",
+        "writing": "احجز موعدًا للحصول على ملاحظات على بحثك أو للتدرّب على عرض شفهي. أحضر تعليمات التكليف معك.",
+        "access": "هل تحتاج إلى تسهيلات في المحاضرات أو الامتحانات؟ راجع متطلبات التوثيق وقدّم طلبك عبر الإنترنت.",
+        "fund": "ابحث عن منح دراسية للطلاب الدوليين وتحقّق من شروط كل منحة وآخر موعد للتقديم.",
+        "pantry": "قبل الذهاب لاستلام مواد غذائية مجانًا، تحقّق من مواعيد هذا الأسبوع وما عليك إحضاره.",
+        "meal": "هل تحتاج إلى وجبات إضافية؟ تحقّق من مواعيد إتاحة الخدمة واطلب وجبات في مطاعم الجامعة.",
+        "emergency": "هل واجهت مصروفًا طارئًا؟ تعرّف على النفقات التي يمكن تغطيتها والمستندات المطلوبة.",
+        "legal": "احجز موعدًا مجانيًا لمراجعة عقد الإيجار قبل توقيعه. أرسل نسخة من العقد إلى المكتب مسبقًا.",
+        "health": "اختر نوع الموعد المناسب للفحص الدوري أو لمراجعة الطبيب عند المرض أو لتلقّي لقاح.",
+        "counsel": "اختر Quick Access لجلسة واحدة، أو Initial Consultation لمناقشة خيارات الدعم المستمر.",
+        "studentcare": "إذا أثّرت أزمة شخصية في دراستك، تواصل مع الفريق لمساعدتك في تنسيق الخطوات التالية.",
+        "ombuds": "ناقش خلافًا مع أستاذ أو مشرف بصورة غير رسمية. تقديم شكوى رسمية إجراء منفصل."
+      },
+      "aliases": {
+        "legal": "الإيجار إيجار سكن",
+        "pantry": "طعام الطعام مواد غذائية",
+        "meal": "الطعام وجبات"
+      }
+    },
+    "hi": {
+      "intro": "आपको किस काम में मदद चाहिए? काम या विश्वविद्यालय के किसी कार्यालय का नाम खोजें। फिर आगे की जानकारी के लिए विश्वविद्यालय का पेज खोलें।",
+      "label": "छात्रों के लिए संसाधन खोजें",
+      "placeholder": "CPT, Handshake, किराया या राशन खोजें",
+      "reset": "खोज साफ़ करें",
+      "none": "कोई नतीजा नहीं मिला। किसी कार्यालय का नाम खोजें या सभी संसाधन देखने के लिए खोज साफ़ करें।",
+      "guide": "ISAB की गाइड",
+      "results": "खोज से मेल खाने वाले संसाधन",
+      "groups": {
+        "status": "आव्रजन और काम की अनुमति",
+        "careers": "नौकरी और इंटर्नशिप",
+        "study": "पढ़ाई और वित्तीय सहायता",
+        "living": "खाना, किराया और पैसे से जुड़ी मदद",
+        "care": "स्वास्थ्य और व्यक्तिगत सहायता"
+      },
+      "tasks": {
+        "isss": "सलाह लेने का समय देखें। अपने HawkID से Zoom की कतार में जुड़ें या सीधे कार्यालय जाएँ।",
+        "f1": "कैंपस में काम करने, CPT और OPT के नियमों की तुलना करें। बिना वेतन वाली इंटर्नशिप भी शुरू करने से पहले ISSS से पूछें।",
+        "j1": "कैंपस में कोई भी नौकरी शुरू करने से पहले अपना DS-2019 जारी करने वाले प्रायोजक से लिखित अनुमति लें। यह नियम RA और TA पर भी लागू है।",
+        "ssn": "वेतन वाली नौकरी शुरू कर रहे हैं? देखें कि SSN के लिए कौन से पत्र चाहिए और किन मामलों में ITIN काम आता है।",
+        "tax": "VITA से टैक्स रिटर्न भरने में मदद लेने से पहले संबंधित कर वर्ष और कर निवास के नियम जाँचें।",
+        "handshake": "अपने HawkID से खाता सक्रिय करें। कैंपस की नौकरियाँ देखने के लिए Jobs में On-Campus चुनें।",
+        "pom": "स्नातक स्तर के छात्र अपनी रुचि के अनुसार Career Community चुनकर MyUI में करियर कोच से मिलने का समय ले सकते हैं।",
+        "grad": "मास्टर्स और पीएचडी के छात्र और पोस्टडॉक शोधकर्ता नौकरी की तलाश या फ़ेलोशिप के आवेदन पर सलाह के लिए समय ले सकते हैं।",
+        "consulting": "किसी भी विषय के छात्र केस इंटरव्यू की तैयारी के लिए कार्यशालाओं और प्रतियोगिताओं के बारे में पूछ सकते हैं।",
+        "writing": "अपने पेपर पर सुझाव लेने या प्रेज़ेंटेशन का अभ्यास करने के लिए समय बुक करें। असाइनमेंट के निर्देश साथ लाएँ।",
+        "access": "कक्षा या परीक्षा में विशेष सुविधाएँ चाहिए? ज़रूरी दस्तावेज़ों की सूची देखें और ऑनलाइन आवेदन करें।",
+        "fund": "अंतरराष्ट्रीय छात्रों के लिए छात्रवृत्तियाँ खोजें। हर छात्रवृत्ति की पात्रता और आवेदन की अंतिम तारीख़ देखें।",
+        "pantry": "मुफ़्त राशन लेने जाने से पहले देखें कि इस हफ़्ते पैंट्री कब खुलेगी और आपको क्या साथ लाना है।",
+        "meal": "खाने के लिए मदद चाहिए? सेवा की तारीख़ें देखें और डाइनिंग हॉल में भोजन के लिए अनुरोध करें।",
+        "emergency": "अचानक कोई ख़र्च आ गया है? देखें कि किन ख़र्चों के लिए सहायता मिल सकती है और कौन से दस्तावेज़ चाहिए।",
+        "legal": "किरायानामे पर हस्ताक्षर करने से पहले उसकी मुफ़्त समीक्षा के लिए समय लें। दस्तावेज़ की प्रति कार्यालय को पहले ही भेज दें।",
+        "health": "नियमित जाँच, बीमारी या टीकाकरण के लिए सही तरह का अपॉइंटमेंट चुनें।",
+        "counsel": "एक सत्र के लिए Quick Access चुनें। आगे भी मदद लेने के विकल्पों पर बात करने के लिए Initial Consultation चुनें।",
+        "studentcare": "अगर किसी निजी संकट की वजह से पढ़ाई पर असर पड़ रहा है, तो आगे के कदम तय करने और ज़रूरी लोगों से तालमेल बिठाने में टीम की मदद लें।",
+        "ombuds": "किसी शिक्षक या सुपरवाइज़र से मतभेद पर अनौपचारिक रूप से बात करें। औपचारिक शिकायत दर्ज करने की प्रक्रिया अलग है।"
+      },
+      "aliases": {
+        "legal": "किराया मकान कमरा",
+        "pantry": "राशन खाना",
+        "meal": "खाना भोजन"
+      }
+    },
+    "ko": {
+      "intro": "어떤 도움이 필요한가요? 필요한 일이나 학교 부서 이름으로 검색한 뒤 해당 기관의 안내 페이지에서 절차를 확인하세요.",
+      "label": "교내 지원 서비스 검색",
+      "placeholder": "예: CPT, Handshake, 임대차, 식료품",
+      "reset": "검색어 지우기",
+      "none": "검색 결과가 없습니다. 부서 이름으로 다시 검색하거나 검색어를 지워 전체 목록을 확인하세요.",
+      "guide": "ISAB 안내 보기",
+      "results": "관련 서비스",
+      "groups": {
+        "status": "체류 자격과 취업 허가",
+        "careers": "취업과 인턴십",
+        "study": "수업과 장학금",
+        "living": "식비·주거·긴급 지원",
+        "care": "건강과 생활 상담"
+      },
+      "tasks": {
+        "isss": "상담 시간을 확인한 뒤 직접 방문하거나 HawkID로 로그인해 Zoom 상담 대기 명단에 등록하세요.",
+        "f1": "교내 근로, CPT, OPT의 차이를 확인하세요. 무급 인턴십도 시작하기 전에 ISSS에 문의하세요.",
+        "j1": "교내 근로를 시작하기 전에 DS-2019 발급 기관의 서면 허가를 받으세요. 연구·수업 조교도 해당됩니다.",
+        "ssn": "급여를 받는 일을 시작하나요? 사회보장번호(SSN) 신청에 필요한 확인서와 개인납세자번호(ITIN)가 필요한 경우를 확인하세요.",
+        "tax": "세금 신고 대상 연도와 세법상 거주자 여부를 확인한 뒤 본인에게 맞는 VITA 세금 신고 지원을 선택하세요.",
+        "handshake": "HawkID로 계정을 활성화하세요. 교내 일자리는 Jobs에서 On-Campus를 선택하면 찾을 수 있습니다.",
+        "pom": "학부생은 관심 분야별로 Career Community를 고른 뒤 MyUI에서 진로 상담을 예약할 수 있습니다.",
+        "grad": "대학원생과 박사후연구원은 구직이나 펠로십 지원에 관한 일대일 상담을 예약할 수 있습니다.",
+        "consulting": "전공에 관계없이 케이스 면접 워크숍이나 컨설팅 대회 일정을 동아리에 문의하세요.",
+        "writing": "과제 글에 대한 피드백을 받거나 발표를 연습하려면 상담을 예약하고 과제 안내문을 가져가세요.",
+        "access": "수업이나 시험에서 장애 관련 편의 지원이 필요하다면 증빙 서류를 확인하고 온라인으로 신청하세요.",
+        "fund": "유학생을 위한 장학금을 찾아보고 각각의 신청 자격과 마감일을 확인하세요.",
+        "pantry": "무료 식료품을 받으러 가기 전에 이번 주 운영 시간과 준비물을 확인하세요.",
+        "meal": "식비가 부족하다면 신청 가능 일정을 확인하고 교내 식당 이용권을 신청하세요.",
+        "emergency": "갑자기 큰돈이 필요한가요? 긴급 지원 대상 비용과 구비 서류를 확인하세요.",
+        "legal": "임대차 계약서에 서명하기 전에 무료 상담을 예약하세요. 검토할 계약서는 미리 보내세요.",
+        "health": "건강검진, 일반 진료, 예방접종을 받으려면 어떻게 예약하는지 확인하세요.",
+        "counsel": "한 번만 상담하려면 Quick Access를, 지속적인 지원을 논의하려면 Initial Consultation을 선택하세요.",
+        "studentcare": "갑작스러운 개인 사정으로 수업에 지장이 생겼다면 담당자에게 연락해 대처 방안을 함께 정하세요.",
+        "ombuds": "교수나 상사와의 갈등을 비공식적으로 상담할 수 있습니다. 공식적인 문제 제기는 별도 절차가 필요합니다."
+      },
+      "aliases": {
+        "legal": "임대차 월세 집세",
+        "pantry": "식료품 장보기",
+        "meal": "식사 식비"
+      }
+    },
+    "vi": {
+      "intro": "Bạn cần hỗ trợ gì? Tìm theo nhu cầu hoặc tên văn phòng rồi mở trang của trường để xem hướng dẫn.",
+      "label": "Tìm dịch vụ hỗ trợ sinh viên",
+      "placeholder": "Thử CPT, Handshake, thuê nhà hoặc thực phẩm",
+      "reset": "Xóa tìm kiếm",
+      "none": "Không tìm thấy kết quả. Hãy thử tên văn phòng hoặc xóa từ khóa để xem tất cả dịch vụ.",
+      "guide": "Hướng dẫn của ISAB",
+      "results": "Dịch vụ phù hợp",
+      "groups": {
+        "status": "Tình trạng cư trú và quyền làm việc",
+        "careers": "Việc làm và thực tập",
+        "study": "Học tập và học bổng",
+        "living": "Ăn ở và hỗ trợ tài chính",
+        "care": "Sức khỏe và tư vấn cá nhân"
+      },
+      "tasks": {
+        "isss": "Xem giờ tư vấn rồi đến trực tiếp hoặc dùng HawkID để đăng ký vào hàng chờ tư vấn qua Zoom.",
+        "f1": "Tìm hiểu sự khác nhau giữa làm việc trong trường, CPT và OPT. Hỏi ISSS trước khi bắt đầu thực tập, kể cả khi không hưởng lương.",
+        "j1": "Trước khi làm việc trong trường, kể cả làm trợ lý nghiên cứu hay trợ giảng, bạn cần có văn bản cho phép của đơn vị cấp DS-2019.",
+        "ssn": "Sắp bắt đầu công việc có lương? Xem cần những thư xác nhận nào để xin số an sinh xã hội (SSN) và khi nào cần mã số thuế cá nhân (ITIN).",
+        "tax": "Kiểm tra năm tính thuế và tình trạng cư trú theo luật thuế trước khi chọn buổi hỗ trợ khai thuế VITA.",
+        "handshake": "Dùng HawkID để kích hoạt tài khoản. Để tìm việc trong trường, vào Jobs rồi chọn On-Campus.",
+        "pom": "Sinh viên đại học có thể chọn Career Community theo lĩnh vực quan tâm rồi đặt lịch tư vấn nghề nghiệp trên MyUI.",
+        "grad": "Học viên cao học, nghiên cứu sinh và nhà nghiên cứu sau tiến sĩ có thể đặt lịch tư vấn tìm việc hoặc chuẩn bị hồ sơ xin học bổng nghiên cứu.",
+        "consulting": "Sinh viên mọi ngành đều có thể hỏi câu lạc bộ về các buổi luyện phỏng vấn tình huống và các cuộc thi tư vấn.",
+        "writing": "Đặt lịch để được góp ý về bài viết hoặc tập thuyết trình. Nhớ mang theo yêu cầu của giảng viên.",
+        "access": "Cần điều chỉnh cách học hoặc thi vì lý do khuyết tật? Xem yêu cầu về giấy tờ chứng minh và nộp đơn trực tuyến.",
+        "fund": "Tìm học bổng dành cho sinh viên quốc tế và xem điều kiện cùng hạn nộp của từng chương trình.",
+        "pantry": "Trước khi đến nhận thực phẩm miễn phí, hãy xem giờ mở cửa tuần này và những thứ cần mang theo.",
+        "meal": "Bạn đang thiếu tiền ăn? Xem lịch tiếp nhận yêu cầu và đăng ký nhận suất ăn tại nhà ăn của trường.",
+        "emergency": "Có khoản chi bất ngờ? Xem quỹ có thể hỗ trợ những khoản nào và cần giấy tờ gì.",
+        "legal": "Đặt lịch tư vấn miễn phí trước khi ký hợp đồng thuê nhà. Gửi trước bản hợp đồng để luật sư xem xét.",
+        "health": "Xem cách đặt lịch khám sức khỏe định kỳ, khám bệnh hoặc tiêm chủng.",
+        "counsel": "Chọn Quick Access nếu bạn cần một buổi tư vấn tâm lý hoặc Initial Consultation để trao đổi về hỗ trợ lâu dài.",
+        "studentcare": "Nếu biến cố cá nhân ảnh hưởng đến việc học, hãy liên hệ để được hỗ trợ làm việc với các bên liên quan.",
+        "ombuds": "Bạn có thể trao đổi không chính thức về mâu thuẫn với giảng viên hoặc người hướng dẫn. Nếu muốn khiếu nại chính thức, bạn cần làm thủ tục riêng."
+      },
+      "aliases": {
+        "legal": "thuê nhà tiền nhà",
+        "pantry": "thực phẩm đồ ăn",
+        "meal": "ăn uống suất ăn"
+      }
+    },
+    "fr": {
+      "intro": "De quoi avez-vous besoin ? Saisissez une démarche ou le nom d’un service, puis ouvrez la page de l’université pour savoir comment procéder.",
+      "label": "Rechercher des ressources étudiantes",
+      "placeholder": "Essayez CPT, Handshake, loyer ou repas",
+      "reset": "Effacer la recherche",
+      "none": "Aucun résultat. Essayez le nom d’un service ou effacez la recherche pour voir toutes les ressources.",
+      "guide": "Guide de l’ISAB",
+      "results": "Ressources trouvées",
+      "groups": {
+        "status": "Immigration et travail",
+        "careers": "Emplois et stages",
+        "study": "Cours et financement",
+        "living": "Alimentation, loyer et budget",
+        "care": "Santé et accompagnement personnel"
+      },
+      "tasks": {
+        "isss": "Consultez les horaires des permanences. Utilisez votre HawkID pour rejoindre la file d’attente sur Zoom ou rendez-vous sur place.",
+        "f1": "Comparez les conditions de travail sur le campus et celles du CPT et de l’OPT. Consultez l’ISSS avant de commencer un stage, même non rémunéré.",
+        "j1": "Avant de commencer un emploi sur le campus, y compris comme RA ou TA, obtenez l’autorisation écrite de l’organisme indiqué comme « sponsor » sur votre DS-2019.",
+        "ssn": "Vous allez commencer un emploi rémunéré ? Vérifiez quelles attestations fournir pour demander un SSN et dans quels cas un ITIN s’applique.",
+        "tax": "Avant de choisir un centre d’aide fiscale VITA, vérifiez l’année d’imposition et les règles de résidence fiscale.",
+        "handshake": "Activez votre compte avec votre HawkID. Pour trouver un emploi sur le campus, sélectionnez « On-Campus » dans « Jobs ».",
+        "pom": "Si vous étudiez en premier cycle, vous pouvez choisir un domaine professionnel et prendre rendez-vous avec un conseiller d’orientation dans MyUI.",
+        "grad": "En master, en doctorat ou en postdoctorat, vous pouvez prendre rendez-vous pour préparer votre recherche d’emploi ou une demande de bourse.",
+        "consulting": "Quelle que soit votre filière, renseignez-vous sur les ateliers de préparation aux entretiens avec étude de cas et sur les concours.",
+        "writing": "Prenez rendez-vous pour avoir un avis sur un travail écrit ou répéter un exposé. Apportez les consignes du devoir.",
+        "access": "Besoin d’aménagements pour les cours ou les examens ? Vérifiez les justificatifs à fournir et faites votre demande en ligne.",
+        "fund": "Repérez les bourses ouvertes aux étudiants internationaux. Vérifiez les conditions et la date limite de candidature pour chacune.",
+        "pantry": "Avant de venir chercher des produits alimentaires gratuits, vérifiez les horaires de la semaine et ce qu’il faut apporter.",
+        "meal": "Vous avez du mal à payer vos repas ? Consultez les dates du programme et demandez des repas au restaurant universitaire.",
+        "emergency": "Une dépense imprévue ? Vérifiez quels frais peuvent être pris en charge et quels justificatifs fournir.",
+        "legal": "Avant de signer votre bail, prenez rendez-vous pour le faire examiner gratuitement. Envoyez le contrat au service à l’avance.",
+        "health": "Choisissez le rendez-vous adapté à vos besoins pour un bilan de santé, une maladie ou une vaccination.",
+        "counsel": "Choisissez « Quick Access » pour une séance ponctuelle ou « Initial Consultation » pour discuter d’un accompagnement dans la durée.",
+        "studentcare": "Si une crise personnelle perturbe vos études, contactez l’équipe pour organiser la suite de vos démarches.",
+        "ombuds": "Vous pouvez évoquer de manière informelle un conflit avec un enseignant ou un responsable. Le dépôt d’une plainte officielle se fait séparément."
+      },
+      "aliases": {
+        "legal": "loyer bail logement",
+        "pantry": "alimentation nourriture courses",
+        "meal": "repas alimentation"
+      }
+    },
+    "bn": {
+      "intro": "কী নিয়ে সাহায্য দরকার? কাজ বা বিশ্ববিদ্যালয়ের দপ্তরের নাম লিখে খুঁজুন। কীভাবে শুরু করবেন জানতে বিশ্ববিদ্যালয়ের সংশ্লিষ্ট পাতা খুলুন।",
+      "label": "শিক্ষার্থীদের জন্য তথ্য ও সহায়তা খুঁজুন",
+      "placeholder": "CPT, Handshake, বাসাভাড়া বা খাবার লিখে খুঁজুন",
+      "reset": "অনুসন্ধান মুছুন",
+      "none": "কিছু পাওয়া যায়নি। কোনো দপ্তরের নাম লিখে খুঁজুন অথবা পুরো তালিকা দেখতে অনুসন্ধান মুছুন।",
+      "guide": "ISAB নির্দেশিকা",
+      "results": "অনুসন্ধানের ফলাফল",
+      "groups": {
+        "status": "অভিবাসন ও কাজের অনুমতি",
+        "careers": "চাকরি ও ইন্টার্নশিপ",
+        "study": "পড়াশোনা ও অর্থায়ন",
+        "living": "খাবার, বাসাভাড়া ও আর্থিক সহায়তা",
+        "care": "স্বাস্থ্য ও ব্যক্তিগত সহায়তা"
+      },
+      "tasks": {
+        "isss": "পরামর্শের সময়সূচি দেখে HawkID দিয়ে Zoom-এর অপেক্ষার তালিকায় নাম দিন অথবা সরাসরি দপ্তরে যান।",
+        "f1": "ক্যাম্পাসে কাজ, CPT ও OPT-এর নিয়মগুলো মিলিয়ে দেখুন। এমনকি বিনা বেতনের ইন্টার্নশিপ শুরু করার আগেও ISSS-এর পরামর্শ নিন।",
+        "j1": "ক্যাম্পাসে RA বা TA পদসহ যেকোনো চাকরি শুরুর আগে যে স্পনসর আপনার DS-2019 দিয়েছে, তাদের লিখিত অনুমতি নিন।",
+        "ssn": "বেতনের চাকরি শুরু করছেন? SSN-এর জন্য কী কী চিঠি লাগবে আর কোন ক্ষেত্রে ITIN প্রযোজ্য তা দেখে নিন।",
+        "tax": "কর রিটার্নে সহায়তার জন্য VITA কেন্দ্র বাছার আগে করবর্ষ ও করের ক্ষেত্রে আবাসিক মর্যাদা নির্ধারণের নিয়ম দেখে নিন।",
+        "handshake": "HawkID দিয়ে অ্যাকাউন্ট সক্রিয় করুন। ক্যাম্পাসের চাকরি খুঁজতে Jobs থেকে On-Campus বেছে নিন।",
+        "pom": "স্নাতক পর্যায়ের শিক্ষার্থীরা আগ্রহ অনুযায়ী Career Community বেছে নিয়ে MyUI-তে ক্যারিয়ার কোচের সঙ্গে দেখা করার সময় নিতে পারেন।",
+        "grad": "মাস্টার্স ও পিএইচডি শিক্ষার্থী এবং পোস্টডক গবেষকেরা চাকরি খোঁজা বা ফেলোশিপের আবেদনে সাহায্য পেতে অ্যাপয়েন্টমেন্ট নিতে পারেন।",
+        "consulting": "যেকোনো বিষয়ের শিক্ষার্থীরা কেস ইন্টারভিউয়ের প্রস্তুতির কর্মশালা ও প্রতিযোগিতার খোঁজ নিতে পারেন।",
+        "writing": "আপনার লেখার ওপর মতামত নিতে বা উপস্থাপনা অনুশীলন করতে সময় বুক করুন। অ্যাসাইনমেন্টের নির্দেশনা সঙ্গে আনুন।",
+        "access": "ক্লাস বা পরীক্ষায় বিশেষ সুবিধা দরকার? কী কী নথি লাগবে দেখে অনলাইনে আবেদন করুন।",
+        "fund": "আন্তর্জাতিক শিক্ষার্থীদের জন্য বৃত্তি খুঁজুন। প্রতিটি বৃত্তির যোগ্যতার শর্ত ও আবেদনের শেষ তারিখ দেখে নিন।",
+        "pantry": "বিনামূল্যে খাবার ও নিত্যপণ্য নিতে যাওয়ার আগে এ সপ্তাহের সময়সূচি আর কী সঙ্গে নিতে হবে দেখে নিন।",
+        "meal": "খাবারের ব্যবস্থা করতে অসুবিধা হচ্ছে? কোন দিনগুলোতে সেবা পাওয়া যায় দেখে ডাইনিং হলে খাবারের জন্য আবেদন করুন।",
+        "emergency": "হঠাৎ কোনো খরচ পড়েছে? কোন খরচের জন্য সহায়তা পেতে পারেন আর কী কী নথি লাগবে দেখে নিন।",
+        "legal": "সই করার আগে বিনামূল্যে ভাড়ার চুক্তি পর্যালোচনার জন্য সময় নিন। চুক্তির কপি দপ্তরে আগেই পাঠিয়ে দিন।",
+        "health": "নিয়মিত স্বাস্থ্য পরীক্ষা, অসুস্থতা বা টিকা নেওয়ার জন্য উপযুক্ত অ্যাপয়েন্টমেন্ট বেছে নিন।",
+        "counsel": "একটি সেশনের জন্য Quick Access বেছে নিন। নিয়মিত সহায়তার বিকল্প নিয়ে কথা বলতে Initial Consultation বেছে নিন।",
+        "studentcare": "ব্যক্তিগত সংকটে পড়াশোনায় ব্যাঘাত ঘটলে পরবর্তী পদক্ষেপের সমন্বয়ে সাহায্য পেতে এই দলের সঙ্গে যোগাযোগ করুন।",
+        "ombuds": "শিক্ষক বা সুপারভাইজারের সঙ্গে কোনো বিরোধ হলে তা নিয়ে অনানুষ্ঠানিকভাবে কথা বলতে পারেন। আনুষ্ঠানিক অভিযোগ জানাতে আলাদা প্রক্রিয়া আছে।"
+      },
+      "aliases": {
+        "legal": "বাসাভাড়া বাড়িভাড়া ভাড়া",
+        "pantry": "খাবার বাজার",
+        "meal": "খাবার খাওয়া"
+      }
+    },
+    "pt": {
+      "intro": "Como podemos ajudar? Busque o que você quer fazer ou digite o nome de um setor. Abra a página da universidade para ver como começar.",
+      "label": "Buscar recursos para estudantes",
+      "placeholder": "Tente CPT, Handshake, aluguel ou alimentação",
+      "reset": "Limpar busca",
+      "none": "Nenhum resultado. Tente o nome de um setor ou limpe a busca para ver todos os recursos.",
+      "guide": "Guia do ISAB",
+      "results": "Recursos encontrados",
+      "groups": {
+        "status": "Imigração e trabalho",
+        "careers": "Empregos e estágios",
+        "study": "Aulas e bolsas de estudo",
+        "living": "Alimentação, aluguel e finanças",
+        "care": "Saúde e apoio pessoal"
+      },
+      "tasks": {
+        "isss": "Confira os horários de atendimento. Use seu HawkID para entrar na fila virtual pelo Zoom ou vá pessoalmente.",
+        "f1": "Compare as regras para trabalhar no campus com as do CPT e do OPT. Consulte o ISSS antes de começar um estágio, mesmo que não seja remunerado.",
+        "j1": "Antes de começar a trabalhar no campus, inclusive como RA ou TA, obtenha autorização por escrito da instituição patrocinadora indicada no seu DS-2019.",
+        "ssn": "Vai começar um trabalho remunerado? Veja quais cartas você precisa apresentar para solicitar o SSN e em que casos se usa o ITIN.",
+        "tax": "Antes de escolher um posto de atendimento do VITA, confirme o ano fiscal e confira as regras de residência fiscal.",
+        "handshake": "Ative a conta com seu HawkID. Para encontrar vagas no campus, entre em “Jobs” e selecione “On-Campus”.",
+        "pom": "Se você está na graduação, pode escolher uma área de interesse profissional e agendar uma orientação de carreira pelo MyUI.",
+        "grad": "Quem faz pós-graduação ou pós-doutorado pode agendar uma orientação para procurar emprego ou se candidatar a bolsas.",
+        "consulting": "Estudantes de qualquer curso podem se informar sobre competições e oficinas de preparação para entrevistas com estudos de caso.",
+        "writing": "Agende um horário para receber comentários sobre um trabalho escrito ou ensaiar uma apresentação. Leve as instruções da atividade.",
+        "access": "Precisa de adaptações nas aulas ou provas? Confira os documentos necessários e faça a solicitação online.",
+        "fund": "Procure bolsas para estudantes internacionais e confira os requisitos e o prazo de inscrição de cada uma.",
+        "pantry": "Antes de buscar alimentos gratuitos, confira os horários desta semana e veja o que levar.",
+        "meal": "Está difícil pagar pelas refeições? Confira as datas do programa e solicite refeições nos restaurantes universitários.",
+        "emergency": "Surgiu uma despesa inesperada? Veja quais gastos podem ser cobertos e quais documentos são necessários.",
+        "legal": "Antes de assinar o contrato de aluguel, agende uma análise gratuita. Envie o contrato ao setor com antecedência.",
+        "health": "Escolha o tipo de consulta para um exame de rotina, atendimento em caso de doença ou vacinação.",
+        "counsel": "Escolha “Quick Access” para uma sessão avulsa ou “Initial Consultation” para conversar sobre a possibilidade de acompanhamento contínuo.",
+        "studentcare": "Se uma crise pessoal está afetando seus estudos, entre em contato com a equipe para organizar os próximos passos.",
+        "ombuds": "Converse de maneira informal sobre um conflito com um professor ou supervisor. Para registrar uma reclamação formal, é preciso seguir um procedimento separado."
+      },
+      "aliases": {
+        "legal": "aluguel moradia",
+        "pantry": "alimentação comida",
+        "meal": "refeição alimentação"
+      }
+    },
+    "sw": {
+      "intro": "Unahitaji msaada gani? Tafuta kwa kuandika unachotaka kufanya au jina la ofisi. Fungua ukurasa wa chuo ili uone jinsi ya kuanza.",
+      "label": "Tafuta huduma za wanafunzi",
+      "placeholder": "Jaribu CPT, Handshake, kodi ya nyumba au chakula",
+      "reset": "Futa utafutaji",
+      "none": "Hakuna matokeo. Jaribu jina la ofisi au futa ulichotafuta ili uone huduma zote.",
+      "guide": "Mwongozo wa ISAB",
+      "results": "Huduma zilizopatikana",
+      "groups": {
+        "status": "Uhamiaji na vibali vya kazi",
+        "careers": "Ajira na mafunzo ya kazi",
+        "study": "Masomo na ufadhili",
+        "living": "Chakula, kodi ya nyumba na fedha",
+        "care": "Afya na usaidizi wa kibinafsi"
+      },
+      "tasks": {
+        "isss": "Angalia saa za kupata ushauri. Tumia HawkID yako kujiunga na foleni ya Zoom au nenda ofisini.",
+        "f1": "Linganisha masharti ya kufanya kazi chuoni na yale ya CPT na OPT. Wasiliana na ISSS kabla ya kuanza mafunzo ya kazi, hata kama hutalipwa.",
+        "j1": "Kabla ya kuanza kazi chuoni, hata kama ni nafasi ya RA au TA, pata ruhusa ya maandishi kutoka kwa mfadhili aliyetajwa kwenye fomu yako ya DS-2019.",
+        "ssn": "Unaanza kazi yenye malipo? Angalia barua zinazohitajika kuomba SSN na hali ambazo ITIN inatumika.",
+        "tax": "Kabla ya kuchagua kituo cha usaidizi cha VITA, hakikisha unajua mwaka wa kodi na kanuni za ukaazi kwa madhumuni ya kodi.",
+        "handshake": "Tumia HawkID yako kuanzisha akaunti. Ili kutafuta kazi chuoni, fungua “Jobs” kisha uchague “On-Campus”.",
+        "pom": "Ikiwa unasomea shahada ya kwanza, unaweza kuchagua nyanja ya kazi inayokuvutia na kupanga miadi na mshauri wa taaluma kupitia MyUI.",
+        "grad": "Wanafunzi wa uzamili na uzamivu pamoja na watafiti wa baada ya uzamivu wanaweza kupanga miadi ya kupata ushauri kuhusu kutafuta kazi au kuomba ufadhili.",
+        "consulting": "Bila kujali unachosoma, unaweza kuuliza kuhusu mashindano na warsha za kujiandaa kwa usaili unaohusisha kutatua matatizo ya biashara.",
+        "writing": "Panga miadi ili upate maoni kuhusu kazi uliyoandika au ufanye mazoezi ya kuwasilisha mada. Njoo na maelekezo ya kazi hiyo.",
+        "access": "Unahitaji marekebisho maalumu darasani au wakati wa mitihani? Angalia hati zinazohitajika kisha utume ombi mtandaoni.",
+        "fund": "Tafuta ufadhili wa masomo kwa wanafunzi wa kimataifa. Angalia masharti na tarehe ya mwisho ya kutuma ombi kwa kila aina ya ufadhili.",
+        "pantry": "Kabla ya kwenda kuchukua vyakula vya bure, angalia saa za kufungua wiki hii na vitu unavyopaswa kuleta.",
+        "meal": "Unakosa baadhi ya milo? Angalia tarehe za huduma hii na uombe kupata milo katika kumbi za chakula za chuo.",
+        "emergency": "Umekumbwa na gharama za ghafla? Angalia gharama zinazoweza kulipiwa na hati unazohitaji.",
+        "legal": "Panga miadi ili mkataba wako wa kupanga nyumba ukaguliwe bila malipo kabla ya kuutia saini. Tuma mkataba huo ofisini mapema.",
+        "health": "Chagua aina ya miadi kulingana na mahitaji yako ya kupimwa afya, kutibiwa ukiugua au kupata chanjo.",
+        "counsel": "Chagua “Quick Access” kwa kikao kimoja au “Initial Consultation” ili kuzungumzia uwezekano wa kupata usaidizi wa muda mrefu.",
+        "studentcare": "Ikiwa tatizo kubwa la kibinafsi linaathiri masomo yako, wasiliana na timu hii ili ikusaidie kupanga hatua zinazofuata.",
+        "ombuds": "Unaweza kujadili mgogoro kati yako na mwalimu au msimamizi kwa njia isiyo rasmi. Kuwasilisha malalamiko rasmi ni hatua tofauti."
+      },
+      "aliases": {
+        "legal": "kodi ya nyumba mkataba",
+        "pantry": "chakula mboga",
+        "meal": "chakula milo"
+      }
+    }
+  }
+}

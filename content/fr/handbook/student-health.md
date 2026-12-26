@@ -6,7 +6,7 @@ category: care
 title: Santé, vaccins et assurance
 summary: Student Health s’occupe des vaccins et du dépistage de la tuberculose. University Benefits renseigne sur les cotisations, les proches et la date de couverture.
 takeaway: Avant un rendez-vous, vérifiez le réseau de soins. University Counseling Service propose un soutien psychologique.
-edited: 2026-11-28T21:28:39-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: Santé, vaccins et assurance, handbook
@@ -22,10 +22,14 @@ Pour un étudiant international inscrit au SHIP dont les cours commencent en ao�
 
 ## Consultations sur rendez-vous ou sans rendez-vous
 
-Les étudiants inscrits peuvent appeler le 319-335-8394 pour prendre rendez-vous à Westlawn. Précisez vos symptômes et leur date de début. En cas de doute, appelez le service infirmier au 319-335-9704. Nurse Care (IMU W300) reçoit sans rendez-vous pour les vaccins, les tests cutanés de tuberculose et les formulaires des filières de santé. Pour une maladie ou une blessure légère si vous ne trouvez pas de rendez-vous à temps, vérifiez l’attente à UI Health Care Quick Care, puis présentez-vous ou réservez une place. En cas d’urgence vitale, appelez le 911.
+Student Health se trouve désormais dans le bâtiment **Iowa Memorial Union (IMU), salle W300**. Pour prendre rendez-vous, appelez le **319-335-8394**. Précisez vos symptômes et quand ils ont commencé. En cas de doute, appelez le service infirmier au 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+Au même endroit, [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) vous reçoit sans rendez-vous pour les vaccins, les tests cutanés de dépistage de la tuberculose et les formulaires des filières de santé.
+
+Pour une maladie ou une blessure légère si vous ne trouvez pas de rendez-vous à temps, vérifiez l’attente à UI Health Care Quick Care, puis présentez-vous ou réservez une place. En cas d’urgence vitale, appelez le 911.
+
+- [Student Health · Rendez-vous](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · Horaires et accès](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## Bilan annuel et santé gynécologique

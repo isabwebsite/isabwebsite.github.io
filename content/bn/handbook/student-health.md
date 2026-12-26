@@ -6,7 +6,7 @@ category: care
 title: স্বাস্থ্য, টিকা ও বিমা
 summary: টিকার নথি ও যক্ষ্মা পরীক্ষা সম্পর্কে Student Health-এ যোগাযোগ করুন। প্রিমিয়াম, পরিবারের বিমা ও শুরুর তারিখ University Benefits-এ জেনে নিন।
 takeaway: অ্যাপয়েন্টমেন্ট নেওয়ার আগে ক্লিনিকটি বিমার নেটওয়ার্কে আছে কি না দেখুন। মানসিক সহায়তার জন্য University Counseling Service দেখুন।
-edited: 2026-11-28T21:30:28-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: স্বাস্থ্য, টিকা ও বিমা, handbook
@@ -22,10 +22,14 @@ SHIP-এ নথিভুক্ত আন্তর্জাতিক শিক্
 
 ## অ্যাপয়েন্টমেন্ট ও সরাসরি চিকিৎসা
 
-নিবন্ধিত শিক্ষার্থীরা Westlawn-এ অ্যাপয়েন্টমেন্ট নিতে 319-335-8394 নম্বরে ফোন করুন। উপসর্গ কী এবং কখন শুরু হয়েছে জানান। কোথায় যাবেন বুঝতে না পারলে নার্সলাইনে 319-335-9704 নম্বরে ফোন করুন। টিকা, যক্ষ্মার স্কিন টেস্ট এবং স্বাস্থ্যবিজ্ঞান বিভাগের ফর্মে সহায়তার জন্য সরাসরি IMU W300-এর Nurse Care-এ যান। হালকা অসুস্থতা বা আঘাতের জন্য সময়মতো অ্যাপয়েন্টমেন্ট না পেলে UI Health Care Quick Care-এর অপেক্ষার সময় দেখে সরাসরি যান বা জায়গা রাখুন। প্রাণসংশয় হলে 911-এ ফোন করুন।
+Student Health এখন **Iowa Memorial Union (IMU) ভবনের W300 কক্ষে**। অ্যাপয়েন্টমেন্ট নিতে **319-335-8394** নম্বরে ফোন করুন। উপসর্গ কী এবং কখন শুরু হয়েছে জানান। কোথায় যাবেন বুঝতে না পারলে নার্সলাইনে 319-335-9704 নম্বরে ফোন করুন।
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+টিকা, যক্ষ্মার স্কিন টেস্ট বা স্বাস্থ্যবিজ্ঞান বিভাগের ফর্ম পূরণে সহায়তার জন্য একই কক্ষে [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union)-এ সরাসরি যেতে পারেন। আগে থেকে অ্যাপয়েন্টমেন্ট নিতে হবে না।
+
+হালকা অসুস্থতা বা আঘাতের জন্য সময়মতো অ্যাপয়েন্টমেন্ট না পেলে UI Health Care Quick Care-এর অপেক্ষার সময় দেখে সরাসরি যান বা জায়গা রাখুন। প্রাণসংশয় হলে 911-এ ফোন করুন।
+
+- [Student Health · অ্যাপয়েন্টমেন্ট](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · খোলার সময় ও ঠিকানা](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## বার্ষিক চেকআপ ও নারীস্বাস্থ্য

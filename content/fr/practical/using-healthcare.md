@@ -6,14 +6,14 @@ category: care
 title: Votre premier rendez-vous : de la réservation à la facture
 summary: Trouvez le point de départ de votre rendez-vous, puis familiarisez-vous avec les avis d'assurance et les factures qui pourraient suivre.
 takeaway: Par où commencer, ce que couvrent les frais de santé des étudiants, comment vérifier un prestataire externe et quel est le rapport entre l'EOB et une facture.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Santé des étudiants · Rendez-vous et utilisation de l'assurance
 url: https://studenthealth.uiowa.edu/appointments
 tags: soins de santé, Santé des étudiants, médecin, clinique, rendez-vous, assurance, MyChart, quote-part, franchise, EOB, référence, en réseau, médical, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Santé des étudiants · Page d'information publique sur les rendez-vous et l'utilisation de l'assurance
-cover_caption: Page Web du service public capturée le 18 octobre 2026. Les liens ci-dessous ouvrent les informations actuelles sur le fournisseur.
+cover_alt: Capture de la page de réservation de Student Health du 18 octobre 2026. L’adresse indiquée sur l’image est obsolète. La clinique se trouve désormais à l’IMU, salle W300.
+cover_caption: Capture de la page de réservation de Student Health du 18 octobre 2026. L’adresse indiquée sur l’image est obsolète. La clinique se trouve désormais à l’IMU, salle W300.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ Le service de santé étudiante est un point de départ utile pour les problème
 
 ## Appelez pour prendre rendez-vous et décrivez clairement le motif de votre consultation.
 
-Le service de santé étudiante demande actuellement aux étudiants d'appeler le 319-335-8394 pour prendre rendez-vous. Sa page d'accueil indique que la prise de rendez-vous en ligne via MyChart est temporairement désactivée. Précisez depuis combien de temps vous souffrez de ce problème, le type d'aide dont vous avez besoin et s'il s'agit d'une consultation de suivi ou d'une révision d'ordonnance. La clinique principale se situe à Westlawn, sur Newton Road. La confirmation de rendez-vous précise les détails de votre visite. Veuillez arriver 15 minutes à l'avance et prévoir une marge confortable avant votre prochain cours, car la durée des consultations est variable. En cas de changement de programme, veuillez appeler pour annuler.
+Student Health se trouve désormais dans le bâtiment **Iowa Memorial Union (IMU), salle W300**. Pour prendre rendez-vous, appelez le **319-335-8394**. Indiquez depuis quand vous avez des symptômes et si vous souhaitez faire le point sur une ordonnance ou prévoir un suivi. Vérifiez la confirmation du rendez-vous, arrivez 15 minutes à l’avance et prévoyez une marge avant votre prochain cours. En cas d’empêchement, appelez pour annuler.
 
+Au même endroit, [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) vous reçoit sans rendez-vous pour les vaccins, les tests cutanés de dépistage de la tuberculose et les formulaires des filières de santé.
 
-
-![La page de prise de rendez-vous du service de santé étudiante indique le numéro de téléphone, le lieu de la consultation et les instructions pour vous y rendre.](/assets/journal/student-health-visit.jpg)
+![Capture de la page de réservation de Student Health du 18 octobre 2026. L’adresse indiquée sur l’image est obsolète. La clinique se trouve désormais à l’IMU, salle W300.](/assets/journal/student-health-visit.jpg)
 
 - [Santé étudiante · Instructions pour la prise de rendez-vous](https://studenthealth.uiowa.edu/appointments)
 - [Santé étudiante · Horaires et adresses actuels](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

@@ -6,7 +6,7 @@ category: care
 title: الصحة واللقاحات والتأمين
 summary: تواصل مع Student Health بشأن اللقاحات وفحص السل، ومع University Benefits بشأن الأقساط وتغطية أفراد الأسرة وتاريخ البدء.
 takeaway: تحقق من شبكة التأمين قبل حجز الموعد. يقدم University Counseling Service الدعم النفسي.
-edited: 2026-11-28T21:30:07-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: الصحة واللقاحات والتأمين, handbook
@@ -22,10 +22,14 @@ related: handbook/fall-2026
 
 ## حجز موعد والرعاية دون موعد
 
-يمكن للطلاب المسجلين الاتصال بالرقم 319-335-8394 لحجز موعد في Westlawn. اذكر الأعراض ومتى بدأت. إذا لم تعرف أين تذهب، فاتصل بخط التمريض 319-335-9704. تستقبل عيادة Nurse Care في IMU W300 الطلاب دون موعد للتطعيمات وفحوص السل الجلدية والمساعدة في استمارات التخصصات الصحية. للمرض أو الإصابة البسيطة عند تعذر الحصول على موعد قريب، راجع مدة الانتظار في UI Health Care Quick Care ثم توجّه مباشرة أو احجز دوراً. اتصل بالرقم 911 في حالات الطوارئ المهددة للحياة.
+انتقلت عيادة Student Health إلى **الغرفة W300 في مبنى Iowa Memorial Union (IMU)**. اتصل بالرقم **319-335-8394** لحجز موعد. اذكر الأعراض ومتى بدأت. إذا لم تعرف أين تذهب، فاتصل بخط التمريض 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+في الغرفة نفسها، تستقبلك [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) دون موعد للتطعيمات واختبارات السل الجلدية والمساعدة في تعبئة استمارات التخصصات الصحية.
+
+للمرض أو الإصابة البسيطة عند تعذر الحصول على موعد قريب، راجع مدة الانتظار في UI Health Care Quick Care ثم توجّه مباشرة أو احجز دوراً. اتصل بالرقم 911 في حالات الطوارئ المهددة للحياة.
+
+- [Student Health · حجز موعد](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · ساعات العمل وكيفية الوصول](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## الفحص السنوي وصحة المرأة

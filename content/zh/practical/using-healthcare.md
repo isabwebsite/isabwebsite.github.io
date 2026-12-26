@@ -6,14 +6,14 @@ category: care
 title: 第一次看病，预约和账单怎么走？
 summary: 不舒服时先找对预约入口，看完诊后再把保险说明和账单分清。这里把常遇到的几步放在一起。
 takeaway: 从 Student Health 和护理咨询出发，讲到健康费、网络内就医、转介、MyChart，以及 EOB 与账单怎样对照。
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Student Health · Appointments and using insurance
 url: https://studenthealth.uiowa.edu/appointments
 tags: healthcare, Student Health, doctor, clinic, appointment, insurance, MyChart, copay, deductible, EOB, referral, in-network, medical, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Student Health · Appointments and using insurance 的公开服务说明网页
-cover_caption: 服务方公开网页，截图于 2026 年 10 月 18 日。下方链接可查看当前服务说明。
+cover_alt: 这是 2026 年 10 月 18 日的 Student Health 预约页截图。图中地址已过时，现请前往 IMU W300。
+cover_caption: 这是 2026 年 10 月 18 日的 Student Health 预约页截图。图中地址已过时，现请前往 IMU W300。
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ Student Health 可以处理学生常见医疗问题、慢性病管理及预防�
 
 ## 电话预约时，把这次想解决的事情说清楚
 
-Student Health 目前要求拨 319-335-8394 预约，主页也注明 MyChart 自助预约暂时停用。电话里可以说明不舒服持续多久、这次主要希望解决什么，以及是否涉及续药或复诊。主诊所在 Newton Road 的 Westlawn 楼，具体就诊安排以确认信息为准。预约页建议提前 15 分钟到达，下一节课或考试前也留出足够间隔，因为不同问题需要的时间不一样；去不了时电话取消，方便工作人员重新安排。
+Student Health 已搬到 **Iowa Memorial Union（IMU）W300 室**。看普通门诊请拨 **319-335-8394** 预约。预约时说明症状持续了多久，是否需要复诊或请医生核对处方。核对预约确认信息，提前 15 分钟到诊，和下一节课之间留足时间。去不了时请打电话取消。
 
+打疫苗、做结核病（TB）皮试，或需要协助填写健康科学专业的表格，可直接去同一地点的 [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union)，无需预约。
 
-
-![Student Health 预约页列出电话、门诊位置，以及提前到达等就诊说明。](/assets/journal/student-health-visit.jpg)
+![这是 2026 年 10 月 18 日的 Student Health 预约页截图。图中地址已过时，现请前往 IMU W300。](/assets/journal/student-health-visit.jpg)
 
 - [Student Health · Appointment instructions](https://studenthealth.uiowa.edu/appointments)
 - [Student Health · Current hours and locations](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

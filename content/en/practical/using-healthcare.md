@@ -6,14 +6,14 @@ category: care
 title: Your first appointment, from booking to the bill
 summary: Find a starting point for an appointment, then understand the insurance notices and bills that may follow.
 takeaway: Where to begin, what the student health fee covers, how to check an outside provider, and how the EOB relates to a bill.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Student Health · Appointments and using insurance
 url: https://studenthealth.uiowa.edu/appointments
 tags: healthcare, Student Health, doctor, clinic, appointment, insurance, MyChart, copay, deductible, EOB, referral, in-network, medical, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Student Health · Appointments and using insurance public information page
-cover_caption: Public service webpage captured October 18, 2026. The links below open the current provider information.
+cover_alt: Student Health appointment page, October 18, 2026. The location shown is out of date. The clinic is now in IMU W300.
+cover_caption: Student Health appointment page, October 18, 2026. The location shown is out of date. The clinic is now in IMU W300.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ Student Health is a useful starting point for routine student medical concerns, 
 
 ## Call for an appointment and describe the reason clearly
 
-Student Health currently asks students to call 319-335-8394 to schedule; its homepage notes that MyChart self-scheduling is temporarily disabled. Say how long the concern has been present, what you need help with and whether you need a prescription review or follow-up. The main clinic is in Westlawn on Newton Road; the appointment confirmation gives the specific visit details. Arrive 15 minutes early and leave a generous gap before your next class, because appointment lengths vary. If plans change, call to cancel.
+Student Health is now in **Iowa Memorial Union (IMU), room W300**. Call **319-335-8394** for an appointment. Say when the problem started and whether you need a prescription review or follow-up. Check your confirmation, arrive 15 minutes early and leave enough time before class. Call to cancel if you can’t make it.
 
+[Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) at the same location accepts walk-ins for vaccinations, TB skin tests and help with health sciences forms.
 
-
-![Student Health’s appointment page gives the scheduling number, visit location and arrival instructions.](/assets/journal/student-health-visit.jpg)
+![Student Health appointment page, October 18, 2026. The location shown is out of date. The clinic is now in IMU W300.](/assets/journal/student-health-visit.jpg)
 
 - [Student Health · Appointment instructions](https://studenthealth.uiowa.edu/appointments)
 - [Student Health · Current hours and locations](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

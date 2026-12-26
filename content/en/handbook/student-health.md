@@ -6,7 +6,7 @@ category: care
 title: Health, vaccination and insurance
 summary: Send vaccination records and TB screening questions to Student Health. Check insurance enrollment, premiums, dependent coverage and the effective date with University Benefits.
 takeaway: Before making an appointment, check where your plan covers care. For mental health support, use University Counseling Service.
-edited: 2026-11-28T21:28:01-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: Health, vaccination and insurance, handbook
@@ -22,10 +22,14 @@ For international students enrolled in SHIP whose classes start in August, cover
 
 ## Appointments and walk-in care
 
-Current students can call 319-335-8394 to book at Westlawn. Describe your symptoms and when they started. Unsure where to go? Call the Nurseline at 319-335-9704. For vaccines, TB skin tests and health sciences forms, walk into Nurse Care at IMU W300. For a minor illness or injury when a timely appointment is unavailable, check UI Health Care Quick Care wait times, walk in or reserve a spot. Call 911 for a life-threatening emergency.
+Student Health is now in **Iowa Memorial Union (IMU), room W300**. Call **319-335-8394** for an appointment. Describe your symptoms and when they started. If you’re unsure where to go, call the Nurseline at 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+[Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) at the same location accepts walk-ins for vaccinations, TB skin tests and help with health sciences forms.
+
+For a minor illness or injury when a timely appointment is unavailable, check UI Health Care Quick Care wait times, walk in or reserve a spot. Call 911 for a life-threatening emergency.
+
+- [Student Health · Appointments](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · Hours and directions](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## Annual checkups and women’s health

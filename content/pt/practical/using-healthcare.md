@@ -6,14 +6,14 @@ category: care
 title: Seu primeiro atendimento, do agendamento à fatura
 summary: Encontre um ponto de partida para o seu atendimento e entenda os avisos e faturas do seguro que podem ser enviados.
 takeaway: Por onde começar, o que a taxa de saúde estudantil cobre, como verificar um prestador de serviços externo e como o Demonstrativo de Pagamento (EOB) se relaciona com a fatura.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Saúde do Estudante · Consultas e uso de seguro
 url: https://studenthealth.uiowa.edu/appointments
 tags: cuidados de saúde, Saúde do Estudante, médico, clínica, consulta, seguro, MyChart, copagamento, franquia, EOB, referência, na rede, médico, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Saúde do Estudante · Consultas e utilização da página de informações públicas do seguro
-cover_caption: Página de serviço público capturada em 18 de outubro de 2026. Os links abaixo abrem as informações atuais do provedor.
+cover_alt: Página de agendamento do Student Health em 18 de outubro de 2026. O endereço na imagem está desatualizado. A clínica agora fica na sala W300 do IMU.
+cover_caption: Página de agendamento do Student Health em 18 de outubro de 2026. O endereço na imagem está desatualizado. A clínica agora fica na sala W300 do IMU.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ O Serviço de Saúde Estudantil é um ponto de partida útil para preocupações
 
 ## Ligue para marcar uma consulta e descreva o motivo claramente
 
-Atualmente, a Saúde Estudantil pede aos alunos que liguem para 319-335-8394 para agendar; sua página inicial informa que o agendamento online pelo MyChart está temporariamente desativado. Informe há quanto tempo o problema persiste, com o que você precisa de ajuda e se precisa de uma revisão de receita ou de um acompanhamento. A clínica principal fica em Westlawn, na Newton Road; a confirmação da consulta fornece os detalhes específicos da visita. Chegue 15 minutos antes e deixe um intervalo generoso antes da sua próxima aula, pois a duração das consultas varia. Se seus planos mudarem, ligue para cancelar.
+O Student Health agora fica na **sala W300 do Iowa Memorial Union (IMU)**. Para marcar uma consulta, ligue para **319-335-8394**. Informe quando o problema começou e se precisa rever uma receita ou marcar um retorno. Confira a confirmação da consulta, chegue 15 minutos antes e reserve tempo suficiente até a próxima aula. Se não puder comparecer, ligue para cancelar.
 
+No mesmo local, o [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) atende sem agendamento para vacinação, testes cutâneos de tuberculose e ajuda com formulários dos cursos da área da saúde.
 
-
-![A página de agendamento da Saúde Estudantil fornece o número para agendamento, o local da consulta e as instruções de chegada.](/assets/journal/student-health-visit.jpg)
+![Página de agendamento do Student Health em 18 de outubro de 2026. O endereço na imagem está desatualizado. A clínica agora fica na sala W300 do IMU.](/assets/journal/student-health-visit.jpg)
 
 - [Saúde Estudantil · Instruções para agendamento](https://studenthealth.uiowa.edu/appointments)
 - [Saúde Estudantil · Horários e locais atuais](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

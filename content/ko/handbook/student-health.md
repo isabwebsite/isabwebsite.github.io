@@ -6,7 +6,7 @@ category: care
 title: 진료·예방접종·건강보험
 summary: 예방접종 기록과 결핵 검진은 Student Health에, 보험료와 가족 보장 및 개시일은 University Benefits에 문의하세요.
 takeaway: 예약 전에 보험 적용 기관인지 확인하세요. 심리 상담은 University Counseling Service에서 안내합니다.
-edited: 2026-11-28T21:29:12-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: 진료·예방접종·건강보험, handbook
@@ -22,10 +22,14 @@ related: handbook/fall-2026
 
 ## 진료 예약과 예약 없이 방문하는 방법
 
-재학생은 Westlawn 예약 전화 319-335-8394로 증상과 시작 시점을 알려 주세요. 어디로 가야 할지 모르겠다면 간호사 상담 전화 319-335-9704를 이용하세요. IMU W300의 Nurse Care에서는 예약 없이 예방접종, 결핵 피부 검사, 보건의료 계열 서류 관련 도움을 받을 수 있습니다. 가벼운 질환이나 부상으로 제때 예약하기 어렵다면 UI Health Care Quick Care 대기 시간을 확인하고 바로 방문하거나 순번을 예약하세요. 생명이 위급하면 911에 전화하세요.
+Student Health가 **Iowa Memorial Union(IMU) W300호**로 이전했습니다. 일반 진료는 **319-335-8394**로 전화해 예약하세요. 어떤 증상이 언제부터 있었는지 알려 주세요. 어디로 가야 할지 모르겠다면 간호사 상담 전화 319-335-9704를 이용하세요.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+같은 곳에 있는 [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union)에서는 예약 없이 예방접종과 결핵 피부 검사를 받을 수 있습니다. 보건의료 계열 서류 작성도 도와드립니다.
+
+가벼운 질환이나 부상으로 제때 예약하기 어렵다면 UI Health Care Quick Care 대기 시간을 확인하고 바로 방문하거나 순번을 예약하세요. 생명이 위급하면 911에 전화하세요.
+
+- [Student Health · 진료 예약](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · 운영 시간 및 오시는 길](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## 연례 건강검진과 여성 건강
