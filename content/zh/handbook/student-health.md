@@ -6,7 +6,7 @@ category: care
 title: 看病、疫苗与医疗保险
 summary: 疫苗记录和 TB 筛查找 Student Health；保险登记、保费、家属保障和生效日找 University Benefits。入学和入职时间不同时，尤其要核对首月保障。
 takeaway: 预约前查诊所是否在保险网络内。有心理咨询需求，可以直接查看 University Counseling Service 的服务入口。
-edited: 2026-11-28T21:27:43-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: 看病、疫苗与医疗保险, handbook
@@ -22,10 +22,14 @@ related: handbook/fall-2026
 
 ## 看病要预约吗？哪里可以 walk-in？
 
-在读学生看普通门诊，打 319-335-8394 约 Westlawn，说明症状和持续时间。拿不准该去哪儿，可以先打护士热线 319-335-9704。IMU W300 的 Nurse Care 免预约，可打疫苗、做 TB 皮试和办理健康专业表格。遇到轻病轻伤、当天约不到时，可以查 UI Health Care Quick Care 的等候时间，直接到诊或在线留位。危及生命时打 911。
+Student Health 已搬到 **Iowa Memorial Union（IMU）W300 室**。看普通门诊请拨 **319-335-8394** 预约。电话里说明症状和持续时间。拿不准该去哪儿，可以先打护士热线 319-335-9704。
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+打疫苗、做结核病（TB）皮试，或需要协助填写健康科学专业的表格，可直接去同一地点的 [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union)，无需预约。
+
+遇到轻病轻伤、当天约不到时，可以查 UI Health Care Quick Care 的等候时间，直接到诊或在线留位。危及生命时打 911。
+
+- [Student Health · 门诊预约](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · 开放时间和路线](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## 年度体检与女性健康

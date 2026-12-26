@@ -6,14 +6,14 @@ category: care
 title: 첫 진료 예약부터 청구서 수령까지
 summary: 진료 예약 방법을 알아보고, 이후 발송될 수 있는 보험 안내 및 청구서를 이해하십시오.
 takeaway: 진료 예약 시작 방법, 학생 건강 보험료 보장 범위, 외부 의료기관 확인 방법, 그리고 보험금 지급 명세서(EOB)와 청구서의 연관성에 대해 알아보십시오.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: 학생 건강 · 약속 및 보험 사용
 url: https://studenthealth.uiowa.edu/appointments
 tags: 의료, 학생 건강, 의사, 진료소, 예약, 보험, MyChart, 자기부담금, 공제액, EOB, 추천, 네트워크 내, 의료, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: 학생 건강 · 예약 및 보험 이용 안내 페이지
-cover_caption: 공개 서비스 웹페이지는 2026년 10월 18일에 캡처되었습니다. 아래 링크를 클릭하면 현재 제공자 정보를 볼 수 있습니다.
+cover_alt: 2026년 10월 18일에 저장한 Student Health 예약 화면입니다. 화면에는 이전 주소가 표시되어 있습니다. 현재 진료 장소는 IMU W300호입니다.
+cover_caption: 2026년 10월 18일에 저장한 Student Health 예약 화면입니다. 화면에는 이전 주소가 표시되어 있습니다. 현재 진료 장소는 IMU W300호입니다.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ related: practical/health-insurance, practical/counseling-support
 
 ## 예약을 위해 전화하시고, 방문 목적을 명확히 설명하세요.
 
-현재 학생 건강 센터에서는 319-335-8394번으로 전화하여 예약하도록 안내하고 있습니다. 홈페이지에 따르면 MyChart를 통한 자체 예약은 일시적으로 중단되었습니다. 증상이 얼마나 오래 지속되었는지, 어떤 도움이 필요한지, 처방전 검토 또는 후속 진료가 필요한지 말씀해 주세요. 본 클리닉은 웨스트론 뉴턴 로드에 위치해 있으며, 예약 확인서에 구체적인 방문 정보가 나와 있습니다. 진료 시간은 변동될 수 있으므로 15분 일찍 도착하시고 다음 수업까지 충분한 시간을 확보해 주세요. 계획이 변경될 경우 전화로 취소해 주세요.
+Student Health가 **Iowa Memorial Union(IMU) W300호**로 이전했습니다. 일반 진료는 **319-335-8394**로 전화해 예약하세요. 증상이 언제 시작되었는지, 처방 검토나 후속 진료가 필요한지 알려 주세요. 예약 확인 내용을 살펴보고 15분 일찍 도착하세요. 다음 수업까지 시간을 넉넉히 두고, 방문이 어려우면 전화로 취소하세요.
 
+같은 곳에 있는 [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union)에서는 예약 없이 예방접종과 결핵 피부 검사를 받을 수 있습니다. 보건의료 계열 서류 작성도 도와드립니다.
 
-
-![학생 건강 센터 예약 페이지에서 예약 번호, 방문 장소 및 도착 안내를 확인할 수 있습니다.](/assets/journal/student-health-visit.jpg)
+![2026년 10월 18일에 저장한 Student Health 예약 화면입니다. 화면에는 이전 주소가 표시되어 있습니다. 현재 진료 장소는 IMU W300호입니다.](/assets/journal/student-health-visit.jpg)
 
 - [학생 건강 센터 · 예약 안내](https://studenthealth.uiowa.edu/appointments)
 - [학생 건강 센터 · 현재 운영 시간 및 위치](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

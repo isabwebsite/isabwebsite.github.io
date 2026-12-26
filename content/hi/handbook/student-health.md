@@ -6,7 +6,7 @@ category: care
 title: स्वास्थ्य, टीकाकरण और बीमा
 summary: टीकाकरण और टीबी की जाँच के लिए Student Health से संपर्क करें। बीमा शुल्क, आश्रितों और शुरुआत की तारीख के लिए University Benefits से पूछें।
 takeaway: मुलाकात तय करने से पहले बीमा का नेटवर्क देखें। मानसिक स्वास्थ्य सहायता के लिए University Counseling Service देखें।
-edited: 2026-11-28T21:30:44-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: स्वास्थ्य, टीकाकरण और बीमा, handbook
@@ -22,10 +22,14 @@ SHIP में नामांकित अंतरराष्ट्रीय 
 
 ## अपॉइंटमेंट और बिना अपॉइंटमेंट के देखभाल
 
-पंजीकृत छात्र Westlawn में अपॉइंटमेंट के लिए 319-335-8394 पर फ़ोन करें। लक्षण और उनके शुरू होने का समय बताएं। कहाँ जाएँ, यह तय न हो तो नर्स लाइन 319-335-9704 पर पूछें। टीके, टीबी के स्किन टेस्ट और स्वास्थ्य विज्ञान के फ़ॉर्म में मदद के लिए IMU W300 में Nurse Care सीधे जा सकते हैं। हल्की बीमारी या चोट के लिए समय पर अपॉइंटमेंट न मिले तो UI Health Care Quick Care का प्रतीक्षा समय देखें और सीधे जाएँ या जगह आरक्षित करें। जान को ख़तरा हो तो 911 पर कॉल करें।
+Student Health अब **Iowa Memorial Union (IMU) के कमरे W300** में है। अपॉइंटमेंट लेने के लिए **319-335-8394** पर फ़ोन करें। अपने लक्षण और उनके शुरू होने का समय बताएँ। कहाँ जाएँ, यह तय न हो तो नर्स लाइन 319-335-9704 पर पूछें।
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+टीकाकरण, टीबी के स्किन टेस्ट और स्वास्थ्य विज्ञान के पाठ्यक्रमों के फ़ॉर्म भरने में मदद के लिए इसी कमरे में [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) की सुविधा बिना अपॉइंटमेंट के मिलती है।
+
+हल्की बीमारी या चोट के लिए समय पर अपॉइंटमेंट न मिले तो UI Health Care Quick Care का प्रतीक्षा समय देखें और सीधे जाएँ या जगह आरक्षित करें। जान को ख़तरा हो तो 911 पर कॉल करें।
+
+- [Student Health · अपॉइंटमेंट](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · खुलने का समय और पता](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## वार्षिक जाँच और महिला स्वास्थ्य

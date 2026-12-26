@@ -6,14 +6,14 @@ category: care
 title: Su primera cita: desde la reserva hasta la factura
 summary: Encuentre un punto de partida para su cita y luego comprenda los avisos y facturas del seguro que puedan surgir.
 takeaway: Por dónde empezar, qué cubre la tarifa de salud para estudiantes, cómo consultar a un proveedor externo y cómo se relaciona la EOB con una factura.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Salud Estudiantil · Citas y uso de seguros
 url: https://studenthealth.uiowa.edu/appointments
 tags: atención médica, salud estudiantil, médico, clínica, cita, seguro, MyChart, copago, deducible, EOB, referencia, dentro de la red, médico, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Salud Estudiantil · Página de información pública sobre citas y uso de seguros
-cover_caption: Página web de servicio público capturada el 18 de octubre de 2026. Los enlaces a continuación abren la información actual del proveedor.
+cover_alt: Captura de la página de citas de Student Health del 18 de octubre de 2026. La ubicación que aparece en la imagen ha cambiado. Ahora la clínica está en IMU W300.
+cover_caption: Captura de la página de citas de Student Health del 18 de octubre de 2026. La ubicación que aparece en la imagen ha cambiado. Ahora la clínica está en IMU W300.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ El Servicio de Salud Estudiantil es un buen punto de partida para consultas méd
 
 ## Llame para programar una cita y describa claramente el motivo
 
-Actualmente, el Servicio de Salud Estudiantil solicita a los estudiantes que llamen al 319-335-8394 para programar una cita; su página web indica que la función de autoprogramación de MyChart está temporalmente desactivada. Indique cuánto tiempo lleva con el problema, en qué necesita ayuda y si necesita una revisión de receta o una cita de seguimiento. La clínica principal se encuentra en Westlawn, en Newton Road; la confirmación de la cita proporciona los detalles específicos de la visita. Llegue 15 minutos antes y deje suficiente tiempo antes de su próxima clase, ya que la duración de las citas varía. Si sus planes cambian, llame para cancelar.
+Student Health ahora está en la **sala W300 del Iowa Memorial Union (IMU)**. Para pedir cita, llame al **319-335-8394**. Indique cuándo empezó el problema y si necesita revisar una receta o acudir a una consulta de seguimiento. Revise la confirmación, llegue 15 minutos antes y deje suficiente tiempo antes de su próxima clase. Si no puede asistir, llame para cancelar.
 
+En la misma sala, [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) atiende sin cita para vacunas, pruebas cutáneas de tuberculosis y ayuda con los formularios de las carreras de ciencias de la salud.
 
-
-![La página de citas del Servicio de Salud Estudiantil proporciona el número de teléfono para programar la cita, la ubicación y las instrucciones para llegar.](/assets/journal/student-health-visit.jpg)
+![Captura de la página de citas de Student Health del 18 de octubre de 2026. La ubicación que aparece en la imagen ha cambiado. Ahora la clínica está en IMU W300.](/assets/journal/student-health-visit.jpg)
 
 - [Servicio de Salud Estudiantil · Instrucciones para citas](https://studenthealth.uiowa.edu/appointments)
 - [Servicio de Salud Estudiantil · Horario y ubicaciones](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

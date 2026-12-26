@@ -6,7 +6,7 @@ category: care
 title: Afya, chanjo na bima
 summary: Wasiliana na Student Health kuhusu chanjo na uchunguzi wa kifua kikuu. Uliza University Benefits kuhusu malipo, wategemezi na tarehe ya kuanza kwa bima.
 takeaway: Kabla ya miadi, hakikisha kliniki imo katika mtandao wa bima yako. University Counseling Service hutoa usaidizi wa kisaikolojia.
-edited: 2026-11-28T21:29:33-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: Afya, chanjo na bima, handbook
@@ -22,10 +22,14 @@ Kwa mwanafunzi wa kimataifa aliyejiunga na SHIP ambaye masomo yake yanaanza Agos
 
 ## Kupanga miadi na kupata huduma bila miadi
 
-Wanafunzi waliojiandikisha wanaweza kupiga 319-335-8394 kupanga miadi Westlawn. Eleza dalili na zilianza lini. Usipojua pa kwenda, piga simu kwa muuguzi kupitia 319-335-9704. Nurse Care katika IMU W300 hutoa chanjo, vipimo vya ngozi vya kifua kikuu na msaada wa kujaza fomu za masomo ya afya bila miadi. Kwa ugonjwa au jeraha dogo, ukikosa miadi kwa wakati, angalia muda wa kusubiri katika UI Health Care Quick Care kisha nenda moja kwa moja au hifadhi nafasi. Piga 911 ikiwa maisha yako hatarini.
+Kliniki ya Student Health sasa iko **Iowa Memorial Union (IMU), chumba W300**. Piga **319-335-8394** ili kupanga miadi. Eleza dalili zako na wakati zilipoanza. Usipojua pa kwenda, piga simu kwa muuguzi kupitia 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+Hapo hapo, unaweza kwenda [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) bila miadi kwa chanjo, kipimo cha kifua kikuu kwa njia ya ngozi au msaada wa kujaza fomu za masomo ya sayansi ya afya.
+
+Kwa ugonjwa au jeraha dogo, ukikosa miadi kwa wakati, angalia muda wa kusubiri katika UI Health Care Quick Care kisha nenda moja kwa moja au hifadhi nafasi. Piga 911 ikiwa maisha yako hatarini.
+
+- [Student Health · Miadi](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · Saa za huduma na maelekezo](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## Uchunguzi wa kila mwaka na afya ya wanawake

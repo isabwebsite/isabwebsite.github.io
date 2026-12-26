@@ -6,14 +6,14 @@ category: care
 title: Cuộc hẹn đầu tiên của bạn, từ đặt vé đến thanh toán hóa đơn
 summary: Tìm điểm khởi đầu cho cuộc hẹn, sau đó hiểu các thông báo bảo hiểm và hóa đơn có thể phát sinh.
 takeaway: Bắt đầu từ đâu, phí y tế của sinh viên bao gồm những gì, cách kiểm tra nhà cung cấp bên ngoài và EOB liên quan đến hóa đơn như thế nào.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Sức khỏe sinh viên · Hẹn khám và sử dụng bảo hiểm
 url: https://studenthealth.uiowa.edu/appointments
 tags: chăm sóc sức khỏe, Sức khỏe sinh viên, bác sĩ, phòng khám, cuộc hẹn, bảo hiểm, MyChart, đồng thanh toán, khấu trừ, EOB, giới thiệu, trong mạng lưới, y tế, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, 药, 护士, U-Bill
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Sức khỏe sinh viên · Trang thông tin công khai về lịch hẹn và sử dụng bảo hiểm
-cover_caption: Trang web dịch vụ công được chụp vào ngày 18 tháng 10 năm 2026. Các liên kết bên dưới mở ra thông tin nhà cung cấp hiện tại.
+cover_alt: Ảnh chụp trang đặt lịch của Student Health ngày 18 tháng 10 năm 2026 hiển thị địa chỉ cũ. Phòng khám hiện ở phòng W300, tòa nhà IMU.
+cover_caption: Ảnh chụp trang đặt lịch của Student Health ngày 18 tháng 10 năm 2026 hiển thị địa chỉ cũ. Phòng khám hiện ở phòng W300, tòa nhà IMU.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ Trung tâm Y tế Sinh viên là điểm khởi đầu hữu ích cho các vấn
 
 ## Hãy gọi điện để đặt lịch hẹn và mô tả rõ lý do
 
-Hiện tại, Phòng Y tế Sinh viên yêu cầu sinh viên gọi đến số 319-335-8394 để đặt lịch; trang chủ của phòng khám lưu ý rằng chức năng tự đặt lịch hẹn trên MyChart hiện đang tạm thời bị vô hiệu hóa. Hãy cho biết vấn đề đã xuất hiện bao lâu, bạn cần giúp đỡ về vấn đề gì và bạn cần xem xét lại đơn thuốc hay cần tái khám. Phòng khám chính nằm ở Westlawn trên đường Newton; xác nhận lịch hẹn sẽ cung cấp chi tiết cụ thể về lần khám. Hãy đến sớm 15 phút và dành một khoảng thời gian đủ dài trước giờ học tiếp theo, vì thời gian khám có thể khác nhau. Nếu kế hoạch thay đổi, hãy gọi điện để hủy.
+Student Health đã chuyển đến **phòng W300, tòa nhà Iowa Memorial Union (IMU)**. Gọi **319-335-8394** để đặt lịch khám. Cho biết triệu chứng xuất hiện từ khi nào và bạn có cần bác sĩ xem lại đơn thuốc hoặc hẹn tái khám hay không. Kiểm tra thông tin xác nhận lịch hẹn, đến sớm 15 phút và dành đủ thời gian trước buổi học tiếp theo. Nếu không đến được, hãy gọi để hủy lịch.
 
+Bạn có thể đến [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) ngay tại phòng này mà không cần hẹn trước để tiêm vắc-xin, làm xét nghiệm lao qua da hoặc nhờ hỗ trợ điền biểu mẫu cho các ngành khoa học sức khỏe.
 
-
-![Trang đặt lịch hẹn của Phòng Y tế Sinh viên cung cấp số lịch hẹn, địa điểm khám và hướng dẫn đến nơi.](/assets/journal/student-health-visit.jpg)
+![Ảnh chụp trang đặt lịch của Student Health ngày 18 tháng 10 năm 2026 hiển thị địa chỉ cũ. Phòng khám hiện ở phòng W300, tòa nhà IMU.](/assets/journal/student-health-visit.jpg)
 
 - [Trung tâm Y tế Sinh viên · Hướng dẫn đặt lịch hẹn](https://studenthealth.uiowa.edu/appointments)
 - [Trung tâm Y tế Sinh viên · Giờ làm việc và địa điểm hiện tại](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

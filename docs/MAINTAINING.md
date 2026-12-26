@@ -22,6 +22,17 @@ Use `admission` for confirmed ticket requirements and `tickets_open` for an anno
 
 Add `"broadway"` or `"sports"` alongside `"events"` to list a performance or game on its own topic page as well. Hancher identifies its Broadway Series in the official listing. Check the host city, arena and Iowa local time on the home team's schedule. Keep neutral-site and away games out of a home-game listing. Put the organizer’s information page in `url` and the official single-game or performance ticket page in `tickets`. For a Hancher performance with a confirmed limited upper-balcony student and youth price, put the advertised dollar amount in `student_balcony_usd`. Other discounts need their own verified wording.
 
+## Update international student resources
+
+The homepage tile opens the resource directory at `/<language>/explore/careers/`. Its address stays the same for older bookmarks. Use `theme/dashboard.json` for the tile and `theme/student-resources.json` for the directory and its results in All notes.
+
+1. Find the office in `groups`. Keep its key so links such as `#resource-handshake` keep working. Check the official page for eligibility and the actual next step. Use the service provider’s own information page that works before sign-in. For shopping or reuse, distinguish buying, consignment and donations.
+2. Change the office name, URL, search terms or optional guide in that one record. A guide points to an article key, optionally followed by a section such as `practical/student-support#section-3`. The builder finds the reader’s language. The `topic` must match an existing notebook category.
+3. For a new office, add a short action with the same key in every language under `translations` → `tasks`. Keep the English names students will see on forms. Change the directory’s `checked` date only after checking all listed services.
+4. Test an English abbreviation and a local search term in both the directory and All notes. Follow the result, change languages and confirm that the same office is in view. The directory also works without JavaScript.
+
+The shopping page links to `#help-reuse` and `#help-benefits`. Keep these group names stable. The graduation group automatically adds a checkbox for each task. The browser stores only the checked item keys in the current tab for the session. Never add personal information, account numbers or individual dates to the checklist.
+
 ## Copy this into your AI tool
 
 The sports page includes an American football season preview in `theme/football.json`, grouped by year. Verify the current schedule on Hawkeye Athletics. When kickoff is announced, add the Iowa local time to the session and remove `time_notice`. The campus gym journal lives in `content/<lang>/journal/campus-gym.md` and is linked from each dashboard.

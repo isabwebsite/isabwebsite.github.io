@@ -6,14 +6,14 @@ category: care
 title: Miadi yako ya kwanza, kuanzia kuweka nafasi hadi bili
 summary: Tafuta mahali pa kuanzia kwa miadi, kisha uelewe notisi za bima na bili zinazoweza kufuata.
 takeaway: Wapi pa kuanzia, ada ya afya ya mwanafunzi inashughulikia nini, jinsi ya kuangalia mtoa huduma wa nje, na jinsi EOB inavyohusiana na bili.
-edited: 2026-11-06
+edited: 2026-12-26
 checked: 2026-10-18
 site: Afya ya Wanafunzi · Miadi na kutumia bima
 url: https://studenthealth.uiowa.edu/appointments
 tags: afya, Afya ya Mwanafunzi, daktari, kliniki, miadi, bima, MyChart, copay, inayokatwa, EOB, rufaa, ndani ya mtandao, matibabu, 看病, 门诊, 预约, 保险, 账单, 医疗, 转诊, U-Bill, 转诊,
 cover: assets/journal/student-health-visit.jpg
-cover_alt: Afya ya Wanafunzi · Miadi na kutumia ukurasa wa taarifa za umma wa bima
-cover_caption: Ukurasa wa wavuti wa huduma ya umma ulipigwa picha tarehe 18 Oktoba 2026. Viungo vilivyo hapa chini vinafungua maelezo ya sasa ya mtoa huduma.
+cover_alt: Picha ya ukurasa wa miadi wa Student Health ya tarehe 18 Oktoba 2026. Anwani kwenye picha imepitwa na wakati. Kliniki sasa iko IMU, chumba W300.
+cover_caption: Picha ya ukurasa wa miadi wa Student Health ya tarehe 18 Oktoba 2026. Anwani kwenye picha imepitwa na wakati. Kliniki sasa iko IMU, chumba W300.
 related: practical/health-insurance, practical/counseling-support
 ---
 
@@ -28,11 +28,11 @@ Huduma ya Afya ya Wanafunzi ni sehemu muhimu ya kuanzia kwa wasiwasi wa kawaida 
 
 ## Piga simu kwa miadi na ueleze sababu waziwazi
 
-Kwa sasa Student Health inawaomba wanafunzi kupiga simu 319-335-8394 ili kupanga ratiba; ukurasa wake wa nyumbani unabainisha kuwa ratiba ya MyChart imezimwa kwa muda. Sema ni muda gani wasiwasi umekuwapo, unahitaji msaada gani na kama unahitaji ukaguzi wa dawa au ufuatiliaji. Kliniki kuu iko Westlawn kwenye Barabara ya Newton; uthibitisho wa miadi unatoa maelezo mahususi ya ziara. Fika dakika 15 mapema na uache pengo kubwa kabla ya darasa lako lijalo, kwa sababu urefu wa miadi hutofautiana. Ikiwa mipango itabadilika, piga simu ili kughairi.
+Kliniki ya Student Health sasa iko **Iowa Memorial Union (IMU), chumba W300**. Piga **319-335-8394** ili kupanga miadi. Eleza tatizo lilianza lini na kama unataka daktari akague dawa ulizoandikiwa au upange miadi ya kufuatilia matibabu. Kagua taarifa za miadi, fika dakika 15 mapema na utenge muda wa kutosha kabla ya darasa linalofuata. Usipoweza kufika, piga simu ili kughairi miadi.
 
+Hapo hapo, unaweza kwenda [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) bila miadi kwa chanjo, kipimo cha kifua kikuu kwa njia ya ngozi au msaada wa kujaza fomu za masomo ya sayansi ya afya.
 
-
-![Ukurasa wa miadi wa Student Health unatoa nambari ya ratiba, eneo la ziara na maagizo ya kuwasili.](/assets/journal/student-health-visit.jpg)
+![Picha ya ukurasa wa miadi wa Student Health ya tarehe 18 Oktoba 2026. Anwani kwenye picha imepitwa na wakati. Kliniki sasa iko IMU, chumba W300.](/assets/journal/student-health-visit.jpg)
 
 - [Afya ya Mwanafunzi · Maagizo ya miadi](https://studenthealth.uiowa.edu/appointments)
 - [Afya ya Mwanafunzi · Saa na maeneo ya sasa](https://studenthealth.uiowa.edu/appointments/hours-and-locations)

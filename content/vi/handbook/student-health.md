@@ -6,7 +6,7 @@ category: care
 title: Khám bệnh, tiêm chủng và bảo hiểm
 summary: Hỏi Student Health về tiêm chủng và sàng lọc lao. Hỏi University Benefits về phí, bảo hiểm cho người thân và ngày hiệu lực.
 takeaway: Kiểm tra mạng lưới bảo hiểm trước khi đặt lịch khám. University Counseling Service cung cấp hỗ trợ tâm lý.
-edited: 2026-11-28T21:29:51-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: Khám bệnh, tiêm chủng và bảo hiểm, handbook
@@ -22,10 +22,14 @@ Với sinh viên quốc tế tham gia SHIP có lớp bắt đầu trong tháng 8
 
 ## Đặt lịch và khám không cần hẹn
 
-Sinh viên đang theo học gọi 319-335-8394 để đặt lịch tại Westlawn. Hãy mô tả triệu chứng và thời điểm bắt đầu. Nếu chưa biết đi đâu, gọi đường dây điều dưỡng 319-335-9704. Nurse Care tại IMU W300 tiếp nhận không cần hẹn để tiêm vắc-xin, làm xét nghiệm lao qua da và hỗ trợ biểu mẫu ngành sức khỏe. Khi bị bệnh hoặc chấn thương nhẹ mà không đặt được lịch kịp thời, xem thời gian chờ tại UI Health Care Quick Care rồi đến trực tiếp hoặc giữ chỗ. Gọi 911 nếu có nguy hiểm đến tính mạng.
+Student Health đã chuyển đến **phòng W300, tòa nhà Iowa Memorial Union (IMU)**. Gọi **319-335-8394** để đặt lịch khám. Hãy mô tả triệu chứng và thời điểm bắt đầu. Nếu chưa biết đi đâu, gọi đường dây điều dưỡng 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+Bạn có thể đến [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) ngay tại phòng này mà không cần hẹn trước để tiêm vắc-xin, làm xét nghiệm lao qua da hoặc nhờ hỗ trợ điền biểu mẫu cho các ngành khoa học sức khỏe.
+
+Khi bị bệnh hoặc chấn thương nhẹ mà không đặt được lịch kịp thời, xem thời gian chờ tại UI Health Care Quick Care rồi đến trực tiếp hoặc giữ chỗ. Gọi 911 nếu có nguy hiểm đến tính mạng.
+
+- [Student Health · Đặt lịch khám](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · Giờ làm việc và đường đi](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## Khám sức khỏe định kỳ và phụ khoa

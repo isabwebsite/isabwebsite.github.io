@@ -5,8 +5,8 @@ from urllib.parse import urlsplit, unquote, urljoin, quote
 from pathlib import Path
 from datetime import datetime
 import json, re, tempfile
-from build import ROOT, Builder, LANGS, inline, markdown, read_article
-from dashboard import EVENTS, EVENT_TOPICS, event_row
+from build import ROOT, Builder, LANGS, CATS, inline, markdown, read_article
+from dashboard import EVENTS, EVENT_TOPICS, RESOURCES, event_row
 from xml.etree import ElementTree
 
 class Page(HTMLParser):
@@ -102,10 +102,36 @@ def main():
             path = dist / code / 'explore' / key / 'index.html'
             if path not in pages or set(pages[path].refs) & all_tickets != expected:
                 errors.append(f'Calendar ticket links differ from the source on /{code}/explore/{key}/')
+    # The resource directory and notebook search must lead to the same offices.
+    resource_items = {key: item for group in RESOURCES['groups'].values() for key, item in group.items()}
+    if len(resource_items) != sum(len(entries) for entries in RESOURCES['groups'].values()):
+        errors.append('Duplicate resource key in the directory')
+    for code in LANGS:
+        strings = RESOURCES['translations'][code]
+        if set(strings['tasks']) != set(resource_items) or set(strings['groups']) != set(RESOURCES['groups']):
+            errors.append('Resource translation keys differ: ' + code)
+        directory = f'/{code}/explore/careers/'
+        hub = pages[dist / code / 'explore/careers/index.html']
+        notes = pages[dist / code / 'notes/index.html']
+        if directory not in pages[dist / code / 'index.html'].refs or directory not in notes.refs:
+            errors.append('Missing resource directory link: ' + code)
+        shopping = pages[dist / code / 'explore/shopping/index.html']
+        for group in ('reuse', 'benefits'):
+            if directory + '#help-' + group not in shopping.refs:
+                errors.append(f'Shopping shortcut missing: {code}/{group}')
+        for key in RESOURCES['groups']['graduation']:
+            if not {f'task-{key}', f'resource-{key}-description', 'graduation-progress'} <= hub.ids:
+                errors.append(f'Missing graduation checklist labels: {code}/{key}')
+        for key, item in resource_items.items():
+            fragment = 'resource-' + key
+            if fragment not in hub.ids or item['url'] not in hub.refs or directory + '#' + fragment not in notes.refs:
+                errors.append(f'Resource not reachable from search: {code}/{key}')
+            if not strings['tasks'].get(key, '').strip() or item['topic'] not in CATS:
+                errors.append(f'Missing resource task or invalid topic: {code}/{key}')
     # A visible language link must lead to the translation of the current page.
     handbook = b.editorial['handbook_note']
     for code in LANGS:
-        for section in ('', 'explore/events/', 'explore/broadway/', 'explore/sports/', 'explore/winter/', 'explore/summer/', 'topics/food/', 'guides/'+handbook+'/'):
+        for section in ('', 'notes/', 'explore/careers/', 'explore/events/', 'explore/broadway/', 'explore/sports/', 'explore/winter/', 'explore/summer/', 'topics/food/', 'guides/'+handbook+'/'):
             page_path = dist/code/section/'index.html'
             if section.startswith('guides/') and (code, handbook) not in b.by_key:
                 continue

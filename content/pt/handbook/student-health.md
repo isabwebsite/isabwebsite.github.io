@@ -6,7 +6,7 @@ category: care
 title: Saúde, vacinas e seguro
 summary: Student Health orienta sobre vacinas e triagem de tuberculose. University Benefits informa valores, cobertura de dependentes e data de início.
 takeaway: Confira a rede do seguro antes da consulta. University Counseling Service oferece apoio psicológico.
-edited: 2026-11-28T21:28:56-06:00
+edited: 2026-12-26
 checked: 2026-11-28
 site: ISAB
 tags: Saúde, vacinas e seguro, handbook
@@ -22,10 +22,14 @@ Para estudantes internacionais inscritos no SHIP com início das aulas em agosto
 
 ## Agendamento e atendimento sem hora marcada
 
-Estudantes matriculados podem ligar para 319-335-8394 e marcar uma consulta em Westlawn. Descreva os sintomas e quando começaram. Em caso de dúvida, ligue para a enfermagem em 319-335-9704. A Nurse Care (IMU W300) atende sem agendamento para vacinas, testes cutâneos de tuberculose e formulários dos cursos de saúde. Para problemas leves sem consulta disponível a tempo, veja a espera na UI Health Care Quick Care e compareça ou reserve um horário. Em risco de vida, ligue para 911.
+O Student Health agora fica na **sala W300 do Iowa Memorial Union (IMU)**. Para marcar uma consulta, ligue para **319-335-8394**. Descreva os sintomas e diga quando começaram. Em caso de dúvida, ligue para a equipe de enfermagem pelo número 319-335-9704.
 
-- [Westlawn - Student Health](https://studenthealth.uiowa.edu/appointments)
-- [IMU Nurse Care](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
+No mesmo local, o [Nurse Care](https://studenthealth.uiowa.edu/news/2026/10/student-health-reopens-nurse-care-iowa-memorial-union) atende sem agendamento para vacinação, testes cutâneos de tuberculose e ajuda com formulários dos cursos da área da saúde.
+
+Para problemas leves sem consulta disponível a tempo, veja a espera na UI Health Care Quick Care e compareça ou reserve um horário. Em risco de vida, ligue para 911.
+
+- [Student Health · Consultas](https://studenthealth.uiowa.edu/appointments)
+- [IMU W300 · Horários e localização](https://studenthealth.uiowa.edu/appointments/hours-and-locations)
 - [UI Health Care - Quick Care](https://uihc.org/services/quick-care)
 
 ## Exame preventivo anual e saúde ginecológica

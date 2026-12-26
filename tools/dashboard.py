@@ -14,13 +14,7 @@ MARKET = 'https://www.icgov.org/government/departments-and-divisions/parks-and-r
 GROUPS = ('dining', 'groceries', 'shopping', 'cinema', 'events', 'careers', 'trips', 'transit')
 EVENT_TOPICS = ('events', 'broadway', 'sports')
 STORES = {'trader-joes','paradise-indian-market','new-pioneer','bread-garden'}
-CAREERS = [
-    ('Handshake', 'handshake', 'https://careers.uiowa.edu/handshake'),
-    ('Grad Success Center', 'grad', 'https://grad.uiowa.edu/grad-success/grad-success-appointments'),
-    ('Pomerantz Career Center', 'pom', 'https://careers.uiowa.edu/coaching'),
-    ('Tippie Consulting Club', 'consulting', 'https://students.tippie.uiowa.edu/undergraduates/get-involved/student-organizations/tippie-consulting-club'),
-    ('University Counseling Service', 'counsel', 'https://counseling.uiowa.edu/clinical-services'),
-]
+RESOURCES = json.loads((ROOT / 'theme/student-resources.json').read_text(encoding='utf-8'))
 
 
 def link(label, address):
@@ -33,6 +27,71 @@ def entry(title,url,detail=''):
 
 def listing(rows):
     return '<ul class="dash-list">'+''.join(rows)+'</ul>'
+
+
+def resource_item(builder, lang, key, item, compact=False):
+    labels = RESOURCES['translations'][lang]
+    action = labels['tasks'][key]
+    name = item['name']
+    words = ' '.join((name, item['keywords'], labels['aliases'].get(key, ''), action,
+                      RESOURCES['translations']['en']['tasks'][key]))
+    attrs = (f'data-resource="{key}" data-category="{item["topic"]}" '
+             f'data-search="{escape(words, quote=True)}"')
+    if compact:
+        target = route(lang, 'careers') + '#resource-' + key
+        return (f'<li {attrs}><a href="{target}"><bdi lang="en">{escape(name)}</bdi></a>'
+                f'<span>{escape(action)}</span></li>')
+    if not item['url'].startswith('https://'):
+        raise ValueError(f'Expected a secure resource URL for {key}')
+    guide = ''
+    if 'guide' in item:
+        article, _, anchor = item['guide'].partition('#')
+        path = builder.get(lang, article)['path']
+        guide = link(labels['guide'], path + ('#' + anchor if anchor else ''))
+    check = ''
+    if key in RESOURCES['groups']['graduation']:
+        check = (f'<input type="checkbox" data-graduation="{key}" autocomplete="off" '
+                 f'aria-labelledby="task-{key}" aria-describedby="resource-{key}-description">')
+    description_id = f' id="resource-{key}-description"' if check else ''
+    return (f'<li id="resource-{key}" {attrs}>{check}'
+            f'<h3 id="task-{key}"><bdi lang="en">{link(name, item["url"])}</bdi></h3>'
+            f'<p{description_id}>{escape(action)}</p>{guide}</li>')
+
+
+def resource_matches(builder, lang):
+    """Search the same entries from the full notebook, without duplicating any articles."""
+    cards = ''.join(resource_item(builder, lang, key, item, compact=True)
+                    for entries in RESOURCES['groups'].values()
+                    for key, item in entries.items())
+    title = link(UI[lang]['careers'], route(lang, 'careers'))
+    return (f'<aside class="resource-matches"><h2>{title}</h2>'
+            f'<ul id="resource-hits" hidden>{cards}</ul></aside>')
+
+
+def resource_directory(builder, lang):
+    t = RESOURCES['translations'][lang]
+    links, sections = [], []
+    for group, entries in RESOURCES['groups'].items():
+        title = t['groups'][group]
+        links.append(link(title, '#help-' + group))
+        cards = ''.join(resource_item(builder, lang, key, item)
+                        for key, item in entries.items())
+        progress = ''
+        if group == 'graduation':
+            progress = (f'<p id="graduation-progress" role="status" hidden>'
+                        f'{escape(t["statusText"])} · <bdi dir="ltr"></bdi></p>')
+        sections.append(f'<section id="help-{group}" class="resource-group">'
+                        f'<h2>{escape(title)}</h2>{progress}<ul>{cards}</ul></section>')
+    return (f'<p class="resource-intro">{escape(t["intro"])}</p>'
+            '<div class="resource-search" role="search" hidden>'
+            f'<label for="resource-query">{escape(t["label"])}</label>'
+            f'<div><input id="resource-query" type="search" autocomplete="off" dir="auto" '
+            f'placeholder="{escape(t["placeholder"], quote=True)}" aria-controls="resource-list">'
+            f'<button type="button" id="resource-clear">{escape(t["reset"])}</button></div>'
+            f'<p id="resource-count" role="status" data-label="{escape(t["results"],quote=True)}"></p></div>'
+            f'<nav class="resource-nav" aria-label="{escape(t["label"],quote=True)}">{"".join(links)}</nav>'
+            f'<p id="resource-empty" hidden>{escape(t["none"])}</p>'
+            f'<div id="resource-list">{"".join(sections)}</div>')
 
 
 def transit_steps(labels):
@@ -290,6 +349,12 @@ def explore(builder,lang):
     for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','groceries','shopping','trips','transit'):
             content=listing(illustrated_entry(a) for a in articles(builder,lang,key))
+            if key == 'shopping':
+                labels = RESOURCES['translations'][lang]
+                choices = ''.join(link(labels['groups'][section], route(lang, 'careers') + '#help-' + section)
+                                  for section in ('reuse', 'benefits'))
+                content = (f'<nav class="resource-nav" aria-label="{escape(t["careers"], quote=True)}">'
+                           f'{choices}</nav>' + content)
             if key == 'groceries':
                 pantry = t['pantry']
                 guide = builder.get(lang, 'practical/student-support')
@@ -304,7 +369,7 @@ def explore(builder,lang):
                 fare_guide = builder.get(lang, 'ride/coralville-fares')
                 content = f'<p>{link(t["transit_detail"], fare_guide["path"])}</p>' + transit_steps(t["transit_app"]) + content
         elif key=='careers':
-            content=listing(entry(name,url,t[desc]) for name,desc,url in CAREERS)
+            content = resource_directory(builder, lang)
         elif key=='cinema':
             showcase = [
                 ('FilmScene · Chauncey / Ped Mall', 'https://icfilmscene.org/education/students/student-pricing/', t['film'],
@@ -344,5 +409,7 @@ def explore(builder,lang):
                            entry('Summer of the Arts', 'https://summerofthearts.org/', 'Iowa Arts Festival · Iowa City Jazz Festival'),
                            entry(builder.get(lang,'note/trip-davenport')['title'], f'/{lang}/guides/note/trip-davenport/', 'Freight House Farmers’ Market · Davenport'),
                        ]) + '</section>')
-        body=f'<main id="main" class="dash-section"><p class="eyebrow">{link(t["home"],home_path(lang))}</p><h1>{escape(t[key])}</h1>{content}</main>'
-        builder.write(route(lang,key),builder.shell(t[key],body,lang))
+        extra = ' resource-directory' if key == 'careers' else ''
+        description = RESOURCES['translations'][lang]['intro'] if key == 'careers' else ''
+        body=f'<main id="main" class="dash-section{extra}"><p class="eyebrow">{link(t["home"],home_path(lang))}</p><h1>{escape(t[key])}</h1>{content}</main>'
+        builder.write(route(lang,key),builder.shell(t[key],body,lang,description=description))
