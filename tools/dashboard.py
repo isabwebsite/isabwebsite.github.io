@@ -48,9 +48,14 @@ def resource_item(builder, lang, key, item, compact=False):
         article, _, anchor = item['guide'].partition('#')
         path = builder.get(lang, article)['path']
         guide = link(labels['guide'], path + ('#' + anchor if anchor else ''))
-    return (f'<li id="resource-{key}" {attrs}>'
-            f'<h3><bdi lang="en">{link(name, item["url"])}</bdi></h3>'
-            f'<p>{escape(action)}</p>{guide}</li>')
+    check = ''
+    if key in RESOURCES['groups']['graduation']:
+        check = (f'<input type="checkbox" data-graduation="{key}" autocomplete="off" '
+                 f'aria-labelledby="task-{key}" aria-describedby="resource-{key}-description">')
+    description_id = f' id="resource-{key}-description"' if check else ''
+    return (f'<li id="resource-{key}" {attrs}>{check}'
+            f'<h3 id="task-{key}"><bdi lang="en">{link(name, item["url"])}</bdi></h3>'
+            f'<p{description_id}>{escape(action)}</p>{guide}</li>')
 
 
 def resource_matches(builder, lang):
@@ -71,8 +76,12 @@ def resource_directory(builder, lang):
         links.append(link(title, '#help-' + group))
         cards = ''.join(resource_item(builder, lang, key, item)
                         for key, item in entries.items())
+        progress = ''
+        if group == 'graduation':
+            progress = (f'<p id="graduation-progress" role="status" hidden>'
+                        f'{escape(t["statusText"])} · <bdi dir="ltr"></bdi></p>')
         sections.append(f'<section id="help-{group}" class="resource-group">'
-                        f'<h2>{escape(title)}</h2><ul>{cards}</ul></section>')
+                        f'<h2>{escape(title)}</h2>{progress}<ul>{cards}</ul></section>')
     return (f'<p class="resource-intro">{escape(t["intro"])}</p>'
             '<div class="resource-search" role="search" hidden>'
             f'<label for="resource-query">{escape(t["label"])}</label>'
@@ -340,6 +349,12 @@ def explore(builder,lang):
     for key in ('dining','groceries','shopping','trips','transit','cinema','careers', *EVENT_TOPICS, 'winter','summer'):
         if key in ('dining','groceries','shopping','trips','transit'):
             content=listing(illustrated_entry(a) for a in articles(builder,lang,key))
+            if key == 'shopping':
+                labels = RESOURCES['translations'][lang]
+                choices = ''.join(link(labels['groups'][section], route(lang, 'careers') + '#help-' + section)
+                                  for section in ('reuse', 'benefits'))
+                content = (f'<nav class="resource-nav" aria-label="{escape(t["careers"], quote=True)}">'
+                           f'{choices}</nav>' + content)
             if key == 'groceries':
                 pantry = t['pantry']
                 guide = builder.get(lang, 'practical/student-support')

@@ -67,7 +67,7 @@
   const normalize = text => text.normalize('NFKC').toLowerCase()
     .replace(/\b([fj])[-‐‑ ]?1\b/g, (_, letter) => letter + '1')
     .replace(/\bi[-‐‑ ]?20\b/g, 'i20');
-  const abbreviations = new Set(['opt','cpt','ssn','itin','ta','ra','ucs','sds','sls','cv','f1','j1','i20']);
+  const abbreviations = new Set(['opt','cpt','ssn','itin','ta','ra','ucs','sds','sls','cv','f1','j1','i20','paid','rcl','sgo']);
   const terms = text => normalize(text).trim().split(/\s+/).filter(Boolean).map(word =>
     abbreviations.has(word) ? new RegExp('(?:^|[^a-z0-9])' + word + '(?![a-z0-9])') : word);
   const indexItems = selector => [...document.querySelectorAll(selector)].map(item =>
@@ -84,6 +84,32 @@
   };
   const resourceInput = document.getElementById('resource-query');
   if (resourceInput) {
+    // Retain only completed item IDs for this tab, shared by all translations.
+    const checks = [...document.querySelectorAll('[data-graduation]')];
+    const progress = document.getElementById('graduation-progress');
+    const storageKey = 'isab.graduation.v1';
+    const updateProgress = () => {
+      const done = checks.filter(box => box.checked).map(box => box.dataset.graduation);
+      progress.querySelector('bdi').textContent =
+        done.length.toLocaleString(lang) + ' / ' + checks.length.toLocaleString(lang);
+      progress.hidden = false;
+      try {
+        if (done.length) sessionStorage.setItem(storageKey, done.join(','));
+        else sessionStorage.removeItem(storageKey);
+      } catch { /* The checklist still works when browser storage is unavailable. */ }
+    };
+    const restore = () => {
+      try {
+        const done = new Set((sessionStorage.getItem(storageKey) || '').split(','));
+        for (const box of checks) box.checked = done.has(box.dataset.graduation);
+      } catch { /* Keep the current controls usable. */ }
+      updateProgress();
+    };
+    if (checks.length && progress) {
+      for (const box of checks) box.addEventListener('change', updateProgress);
+      restore();
+      window.addEventListener('pageshow', event => { if (event.persisted) restore(); });
+    }
     const cards = indexItems('#resource-list [data-resource]');
     const groups = [...document.querySelectorAll('.resource-group')];
     const status = document.getElementById('resource-count');

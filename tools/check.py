@@ -115,6 +115,13 @@ def main():
         notes = pages[dist / code / 'notes/index.html']
         if directory not in pages[dist / code / 'index.html'].refs or directory not in notes.refs:
             errors.append('Missing resource directory link: ' + code)
+        shopping = pages[dist / code / 'explore/shopping/index.html']
+        for group in ('reuse', 'benefits'):
+            if directory + '#help-' + group not in shopping.refs:
+                errors.append(f'Shopping shortcut missing: {code}/{group}')
+        for key in RESOURCES['groups']['graduation']:
+            if not {f'task-{key}', f'resource-{key}-description', 'graduation-progress'} <= hub.ids:
+                errors.append(f'Missing graduation checklist labels: {code}/{key}')
         for key, item in resource_items.items():
             fragment = 'resource-' + key
             if fragment not in hub.ids or item['url'] not in hub.refs or directory + '#' + fragment not in notes.refs:

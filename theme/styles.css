@@ -406,6 +406,11 @@ html[dir="rtl"] .prose ul, html[dir="rtl"] .prose ol { padding-left: 0; padding-
 .resource-group:target h2 { color: var(--pine); }
 .resource-group ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .75rem; padding: 0; list-style: none; }
 .resource-group li { padding: 1rem 1.15rem; border: 1px solid var(--line); border-inline-start: .24rem solid #62816e; border-radius: .25rem; background: var(--white); }
+#graduation-progress { margin-block: -.25rem .75rem; font-size: .95rem; color: var(--pine); }
+#help-graduation li:not([hidden]) { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 0 .6rem; align-content: start; }
+#help-graduation input { inline-size: 1.5rem; block-size: 1.5rem; accent-color: var(--pine); cursor: pointer; margin: .05rem 0; }
+#help-graduation p[id^="resource-"] { grid-column: 2; }
+#help-graduation li:has(input:checked) { border-inline-start-color: var(--pine); background: #e6efe4; }
 .resource-group li:target { background: #fdf0c6; border-color: #987b3e; }
 .resource-group h3 { line-height: 1.45; font-size: 1.12rem; margin: 0; }
 .resource-group a, .resource-matches a { text-decoration: underline; text-underline-offset: .2em; color: var(--pine); }
