@@ -84,9 +84,10 @@ def resource_directory(builder, lang):
                         f'<h2>{escape(title)}</h2>{progress}<ul>{cards}</ul></section>')
     return (f'<p class="resource-intro">{escape(t["intro"])}</p>'
             '<div class="resource-search" role="search" hidden>'
-            f'<label for="resource-query">{escape(t["label"])}</label>'
+            f'<p class="search-prompt"><label for="resource-query">{escape(t["label"])}</label>'
+            f'<span id="resource-example">{escape(t["placeholder"])}</span></p>'
             f'<div><input id="resource-query" type="search" autocomplete="off" dir="auto" '
-            f'placeholder="{escape(t["placeholder"], quote=True)}" aria-controls="resource-list">'
+            f'aria-describedby="resource-example" aria-controls="resource-list">'
             f'<button type="button" id="resource-clear">{escape(t["reset"])}</button></div>'
             f'<p id="resource-count" role="status" data-label="{escape(t["results"],quote=True)}"></p></div>'
             f'<nav class="resource-nav" aria-label="{escape(t["label"],quote=True)}">{"".join(links)}</nav>'
