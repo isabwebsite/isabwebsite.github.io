@@ -36,7 +36,7 @@
         const section = /^#section-(\d+)$/.exec(current.hash);
         if (sameArticle && section && Number(section[1]) <= Number(link.dataset.sections)) {
           target.hash = current.hash;
-        } else if (/\/explore\/(events|broadway|sports|winter)\/$/.test(target.pathname) && (/^#m\d{4}-\d{2}$/.test(current.hash) || (target.pathname.endsWith('/sports/') && ['#football','#basketball'].includes(current.hash)))) {
+        } else if (/\/explore\/(events|broadway|sports|winter|summer)\/$/.test(target.pathname) && (/^#m\d{4}-\d{2}$/.test(current.hash) || (target.pathname.endsWith('/sports/') && ['#football','#basketball'].includes(current.hash)))) {
           target.hash = current.hash;
         } else {
           target.hash = '';

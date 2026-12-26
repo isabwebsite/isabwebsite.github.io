@@ -60,7 +60,7 @@
       "city": "Iowa City",
       "venue": "Robert A. Lee Community Recreation Center",
       "kind": "market",
-      "url": "https://thinkiowacity.com/event/holiday-market/2026-12-05/",
+      "url": "https://www.icgov.org/government/departments-and-divisions/parks-and-recreation/farmers-market/",
       "admission": "free",
       "sessions": [
         {
@@ -298,6 +298,35 @@
   ],
   "2027-01": [
     {
+      "title": "Soldier Salute",
+      "city": "Coralville",
+      "venue": "Xtream Arena",
+      "kind": "men_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "10:00/14:00",
+            "15:30/20:30"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "times": [
+            "11:00/15:00",
+            "16:00/18:30"
+          ]
+        }
+      ],
+      "url": "https://soldiersaluteia.com/schedule/",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://xtreamarena.com/event/soldier-salute/"
+    },
+    {
       "title": "Iowa Hawkeyes vs. Ohio State",
       "city": "Iowa City",
       "venue": "Carver-Hawkeye Arena",
@@ -340,6 +369,64 @@
       "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB10"
     },
     {
+      "title": "English as a Second Language Class",
+      "city": "North Liberty",
+      "venue": "North Liberty Community Library",
+      "kind": "workshop",
+      "min_age": 18,
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "times": [
+            "19:00/20:00"
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "times": [
+            "19:00/20:00"
+          ]
+        },
+        {
+          "date": "2027-01-19",
+          "times": [
+            "19:00/20:00"
+          ]
+        },
+        {
+          "date": "2027-01-26",
+          "times": [
+            "19:00/20:00"
+          ]
+        }
+      ],
+      "url": "https://northliberty-ia.whofi.com/calendar/event/5774993",
+      "admission": "free_dropin"
+    },
+    {
+      "title": "Learn Mah Jongg",
+      "city": "North Liberty",
+      "venue": "North Liberty Community Library",
+      "kind": "workshop",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "times": [
+            "14:00/15:00"
+          ]
+        },
+        {
+          "date": "2027-01-13",
+          "times": [
+            "14:00/15:00"
+          ]
+        }
+      ],
+      "url": "https://northliberty-ia.whofi.com/calendar/event/5843833",
+      "admission": "free_series_waitlist",
+      "min_age": 18
+    },
+    {
       "title": "Iowa Hawkeyes vs. Wisconsin",
       "city": "Iowa City",
       "venue": "Carver-Hawkeye Arena",
@@ -359,6 +446,22 @@
       "admission": "ticket",
       "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
       "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B11:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    },
+    {
+      "title": "Book Club Matchmaking",
+      "city": "Iowa City",
+      "venue": "Iowa City Public Library · Meeting Room D",
+      "kind": "community",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "times": [
+            "15:00/16:00"
+          ]
+        }
+      ],
+      "url": "https://www.icpl.org/events/69705/book-club-matchmaking",
+      "admission": "free_optional"
     },
     {
       "title": "Iowa Hawkeyes vs. Maryland",
@@ -382,6 +485,27 @@
       "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B12:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
+      "title": "Iowa Hawkeyes vs. Michigan State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "times": [
+            "14:00"
+          ]
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/wrestling/schedule/season/2026-27",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://hawkeyesports.evenue.net/event/W26/W03"
+    },
+    {
       "title": "International Student Orientation",
       "city": "Iowa City",
       "venue": "University of Iowa",
@@ -393,6 +517,23 @@
       "time_notice": "orientation_schedule",
       "time_url": "https://ihawk.uiowa.edu/",
       "url": "https://international.uiowa.edu/ISSS/new-students/orientation-dates"
+    },
+    {
+      "title": "AI in IA : Opting Out",
+      "city": "North Liberty",
+      "venue": "North Liberty Community Library",
+      "kind": "workshop",
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "times": [
+            "18:30/19:30"
+          ]
+        }
+      ],
+      "url": "https://northliberty-ia.whofi.com/calendar/event/5859282",
+      "min_age": 18,
+      "admission": "check"
     },
     {
       "title": "Iowa Hawkeyes vs. Northwestern",
@@ -416,11 +557,107 @@
       "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB11"
     },
     {
-      "title": "Steely Dane",
+      "title": "Iowa Hawkeyes vs. Quincy / Fort Hays State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-15"
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/womens-wrestling/schedule/season/2026-27",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://hawkeyesports.evenue.net/events/WWSG",
+      "time_notice": "time_pending"
+    },
+    {
+      "title": "Hot Chocolate & Chatting",
+      "city": "Iowa City",
+      "venue": "Iowa City Public Library · Help Desk",
+      "kind": "community",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "times": [
+            "10:00/11:00"
+          ]
+        }
+      ],
+      "url": "https://www.icpl.org/events/69532/hot-chocolate-chatting",
+      "admission": "free"
+    },
+    {
+      "title": "Battle By The River Rodeo",
+      "city": "Coralville",
+      "venue": "Xtream Arena",
+      "kind": "rodeo",
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "url": "https://xtreamarena.com/event/battle-by-the-river-rodeo-3/",
+      "admission": "ticket",
+      "tickets": "https://xtreamarena.evenue.net/events/BTR?RDAT=BTR27&RSRC=VEN_WEB"
+    },
+    {
+      "title": "ICPL Winter Puzzle Palooza: A Team Puzzle Competition",
+      "city": "Iowa City",
+      "venue": "Iowa City Public Library · Meeting Rooms A, B, C",
+      "kind": "community",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "times": [
+            "13:00/15:00"
+          ]
+        }
+      ],
+      "url": "https://www.icpl.org/events/69558/icpl-winter-puzzle-palooza-team-puzzle-competition",
+      "admission": "team_registration"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Washington",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_gymnastics",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "times": [
+            "16:00"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/news/2026/10/21/gymhawks-announce-2027-schedule",
+      "tickets": "https://hawkeyesports.evenue.net/list/GYMW",
+      "student_note": "gym_claim"
+    },
+    {
+      "title": "Steely Dane: The Ultimate Steely Dan Tribute",
       "city": "Coralville",
       "venue": "Coralville Center for the Performing Arts",
       "kind": "concert",
-      "url": "https://steelydane.com/shows",
+      "url": "https://steelydane.com/event/6707814/777101210/coralville-center-for-the-performing-arts",
       "admission": "ticket",
       "sessions": [
         {
@@ -429,7 +666,8 @@
             "19:30"
           ]
         }
-      ]
+      ],
+      "tickets": "https://ci.ovationtix.com/32615/production/1284938?performanceId=11849099"
     },
     {
       "title": "Iowa Hawkeyes vs. Indiana",
@@ -453,6 +691,94 @@
       "tickets": "https://hawkeyesports.evenue.net/event/WB26/WB12"
     },
     {
+      "title": "Learn Mah Jongg",
+      "city": "North Liberty",
+      "venue": "North Liberty Community Library",
+      "kind": "workshop",
+      "sessions": [
+        {
+          "date": "2027-01-20",
+          "times": [
+            "14:00/15:00"
+          ]
+        },
+        {
+          "date": "2027-01-27",
+          "times": [
+            "14:00/15:00"
+          ]
+        }
+      ],
+      "url": "https://northliberty-ia.whofi.com/calendar/event/5856723",
+      "admission": "free_series_registration",
+      "min_age": 18
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Northwestern",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/wrestling/schedule/season/2026-27",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://hawkeyesports.evenue.net/event/W26/W04"
+    },
+    {
+      "title": "For Her Duals",
+      "city": "Coralville",
+      "venue": "Xtream Arena",
+      "kind": "women_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "times": [
+            "09:00"
+          ]
+        },
+        {
+          "date": "2027-01-24"
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/womens-wrestling/schedule/season/2026-27",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://xtreamarena.com/event/for-her-duals/",
+      "time_notice": "time_pending"
+    },
+    {
+      "title": "Winterfest at Millstream Brewing Co.",
+      "city": "Amana",
+      "venue": "Millstream Brewing Co.",
+      "kind": "festival",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "times": [
+            "10:00/21:00"
+          ]
+        }
+      ],
+      "url": "https://millstreambrewing.com/event/winterfest-at-millstream-brewing-co-5/",
+      "sections": [
+        "winter"
+      ],
+      "admission": "free"
+    },
+    {
       "title": "Iowa Hawkeyes vs. Penn State",
       "city": "Iowa City",
       "venue": "Carver-Hawkeye Arena",
@@ -474,9 +800,52 @@
       "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B13:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
     },
     {
+      "title": "Iowa Hawkeyes vs. Ohio State",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "men_wrestling",
+      "sessions": [
+        {
+          "date": "2027-01-24",
+          "times": [
+            "12:00"
+          ]
+        }
+      ],
+      "url": "https://hawkeyesports.com/sports/wrestling/schedule/season/2026-27",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "admission": "ticket",
+      "tickets": "https://hawkeyesports.evenue.net/event/W26/W05"
+    },
+    {
+      "title": "Iowa Hawkeyes vs. Minnesota",
+      "city": "Iowa City",
+      "venue": "Carver-Hawkeye Arena",
+      "kind": "women_gymnastics",
+      "sections": [
+        "events",
+        "sports"
+      ],
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "admission": "ticket",
+      "url": "https://hawkeyesports.com/news/2026/10/21/gymhawks-announce-2027-schedule",
+      "tickets": "https://hawkeyesports.evenue.net/list/GYMW",
+      "student_note": "gym_claim"
+    },
+    {
       "title": "A Beautiful Noise",
       "city": "Iowa City",
-      "venue": "Hancher Auditorium",
+      "venue": "Hancher Auditorium · Hadley Stage",
       "kind": "broadway",
       "url": "https://performingarts.uiowa.edu/event/37575/0",
       "admission": "ticket",
@@ -534,7 +903,7 @@
       "city": "North Liberty",
       "venue": "Hy-Vee Center · Centennial Park",
       "kind": "festival",
-      "url": "https://northlibertyiowa.gov/winter-2027-activity-guide-now-available/",
+      "url": "https://northlibertyiowa.gov/embrace-winter-at-fire-ice-on-january-30/",
       "sessions": [
         {
           "date": "2027-01-30",
@@ -788,6 +1157,24 @@
       "admission": "ticket",
       "url": "https://hawkeyesports.com/sports/mbball/schedule/season/2026-27",
       "tickets": "https://hawkeyesports.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:IOWA:B26:B17:&linkID=uiowa&dataAccId=431&locale=en_US&siteId=ev_uiowa"
+    }
+  ],
+  "2027-07": [
+    {
+      "title": "North Liberty Blues & BBQ",
+      "city": "North Liberty",
+      "venue": "Centennial Park",
+      "kind": "festival",
+      "sections": [
+        "events",
+        "summer"
+      ],
+      "sessions": [
+        {
+          "date": "2027-07-10"
+        }
+      ],
+      "url": "https://northlibertyiowa.gov/annual-event/blues-bbq/"
     }
   ]
 }

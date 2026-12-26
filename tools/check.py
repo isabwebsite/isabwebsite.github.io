@@ -105,7 +105,7 @@ def main():
     # A visible language link must lead to the translation of the current page.
     handbook = b.editorial['handbook_note']
     for code in LANGS:
-        for section in ('', 'explore/events/', 'explore/broadway/', 'explore/sports/', 'explore/winter/', 'topics/food/', 'guides/'+handbook+'/'):
+        for section in ('', 'explore/events/', 'explore/broadway/', 'explore/sports/', 'explore/winter/', 'explore/summer/', 'topics/food/', 'guides/'+handbook+'/'):
             page_path = dist/code/section/'index.html'
             if section.startswith('guides/') and (code, handbook) not in b.by_key:
                 continue
