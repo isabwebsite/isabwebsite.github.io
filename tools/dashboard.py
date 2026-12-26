@@ -1,6 +1,7 @@
 """Render the home dashboard and its topic directories."""
 from html import escape
-from datetime import date, time
+from datetime import date, datetime, time
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from pathlib import Path
 import json
 
@@ -158,14 +159,19 @@ def event_row(record, lang):
         for session in record['sessions']:
             day = event_intervals([session['date']], 'date', lang)
             times = event_intervals(session.get('times', []), 'hour', lang)
+            if len(session.get('times', [])) > 1:
+                times = escape(t['separate_sessions']) + ': ' + times
             slots.append('<span class="event-slot">' + ' · '.join(filter(None, [day, times])) + '</span>')
+            if not times:
+                notice = t[record.get('time_notice', 'event_check_time')]
+                slots.append('<small class="event-slot">' + link(notice, record.get('time_url', record['url'])) + '</small>')
         schedule = ''.join(slots)
-        if any(not session.get('times') for session in record['sessions']):
-            notice = t[record.get('time_notice', 'event_check_time')]
-            schedule += '<small class="event-slot">' + link(notice, record.get('time_url', record['url'])) + '</small>'
     kind = t['event_kinds'][record['kind']] if record.get('kind') else ''
     admission = t['event_admission'][record['admission']] if record.get('admission') else ''
     detail = ' · '.join(escape(label) for label in (kind, admission) if label)
+    if record.get('min_age'):
+        age = str(int(record['min_age'])).translate(str.maketrans('0123456789', t['digits']))
+        detail = ' · '.join(filter(None, [detail, f'<bdi dir="ltr">{age}+</bdi>']))
     summary = f'<p class="event-detail">{detail}</p>' if detail else ''
     ticket = ''
     if record.get('tickets_open'):
@@ -176,17 +182,34 @@ def event_row(record, lang):
     if 'student_balcony_usd' in record:
         price = str(record['student_balcony_usd']).translate(str.maketrans('0123456789', t['digits']))
         ticket += '<p>' + escape(t['student_balcony'].format(price=price)) + '</p>'
+    if record.get('student_note'):
+        ticket += '<p class="event-students">' + escape(t[record['student_note']]) + '</p>'
     if record.get('tickets'):
         ticket += '<p class="ticket-release">' + link(t['ticket_link'], record['tickets']) + '</p>'
     return (record['city'], f'<li>{summary}<h4><bdi lang="en">{link(record["title"], record["url"])}</bdi></h4>'
             f'<p class="event-schedule">{schedule}</p><p><bdi lang="en">{escape(record["venue"])}</bdi></p>{ticket}</li>')
 
 
+def ordered_event_months():
+    """Show the upcoming issue first after the monthly editorial cutoff; preserve archives."""
+    try:
+        today = datetime.now(ZoneInfo('America/Chicago')).date()
+    except ZoneInfoNotFoundError:
+        today = date.today()
+    current = today.strftime('%Y-%m')
+    next_month = f'{today.year + (today.month == 12):04d}-{today.month % 12 + 1:02d}'
+    featured = next_month if today.day >= 25 and next_month in EVENTS else current
+    upcoming = sorted(m for m in EVENTS if m >= current and m != featured)
+    archive = sorted((m for m in EVENTS if m < current), reverse=True)
+    return ([featured] if featured in EVENTS else []) + upcoming + archive
+
+
 def event_calendar(lang, collection='events'):
     t = UI[lang]
     digits = str.maketrans('0123456789', t['digits'])
     links, sections = [], []
-    for month, shows in sorted(EVENTS.items()):
+    for month in ordered_event_months():
+        shows = EVENTS[month]
         by_city = {}
         games = {}
         for record in shows:
@@ -198,7 +221,7 @@ def event_calendar(lang, collection='events'):
                     games.setdefault(city, []).append(row)
                 else:
                     local_rows.append(row)
-        if not by_city and collection not in ('broadway', 'sports'):
+        if not by_city:
             continue
         year, number = month.split('-')
         label = t['months'][int(number)-1].format(year=year.translate(digits))
@@ -218,7 +241,7 @@ def event_calendar(lang, collection='events'):
         entries = ''.join(cities) or f'<p>{escape(t["calendar_empty"])}</p>'
         sections.append(f'<section class="event-month" id="m{month}"><h2>{stamp}</h2>{entries}</section>')
     return (f'<nav class="month-nav" aria-label="{escape(t["calendar_months"], quote=True)}">{"".join(links)}</nav>'
-            f'<p class="event-zone">{escape(t["event_zone"])}</p>{"".join(sections)}')
+            f'<p class="event-zone">{escape(t["event_zone"])} <bdi dir="ltr">(America/Chicago)</bdi></p>{"".join(sections)}')
 
 
 def event_directory(lang, topic):
@@ -230,17 +253,23 @@ def event_directory(lang, topic):
     intro = f'<nav class="event-categories" aria-label="{escape(t["events"], quote=True)}">{"".join(links)}</nav>'
     if topic == 'sports':
         intro += ('<nav class="month-nav" aria-label="'+escape(t['sports'])+'">'
-                  + link(t['basketball'], '#basketball') + link(t['football'], '#football') + '</nav>')
+                  + link(t['indoor_sports'], '#basketball') + link(t['football'], '#football') + '</nav>')
         football = []
         for year, games in sorted(FOOTBALL.items()):
             digits = str.maketrans('0123456789', t['digits'])
             football.append(f'<h3>{year.translate(digits)}</h3>' + listing(event_row(game, lang)[1] for game in games))
-        return (intro + f'<section id="football"><h2>{escape(t["football"])}</h2>' + ''.join(football)
-                + '<p>' + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p></section>'
-                + f'<section id="basketball"><h2>{escape(t["basketball"])}</h2>'
+            if games and games[0].get('season_info') and t.get('football_sale_' + year):
+                football.append('<p>' + link(t['football_sale_' + year], games[0]['season_info']) + '</p>')
+            if t.get('football_single_' + year):
+                football.append('<p>' + link(t['football_single_' + year], 'https://hawkeyesports.com/tickets/football') + '</p>')
+            if t.get('football_student_' + year):
+                football.append('<p class="event-students">' + link(t['football_student_' + year], 'https://hawkeyesports.com/tickets/football') + '</p>')
+        return (intro + f'<section id="basketball"><h2>{escape(t["indoor_sports"])}</h2>'
                 + f'<p class="event-students">{escape(t["student_sports"])} '
                 + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p>'
-                + event_calendar(lang, topic) + '</section>')
+                + event_calendar(lang, topic) + '</section>'
+                + f'<section id="football"><h2>{escape(t["football"])}</h2>' + ''.join(football)
+                + '<p>' + link(t['student_portal'], 'https://hawkeyesports.com/hawksnest') + '</p></section>')
     return intro + event_calendar(lang, topic)
 
 
@@ -298,8 +327,22 @@ def explore(builder,lang):
         elif key in EVENT_TOPICS:
             content = event_directory(lang, key)
         elif key=='winter':
-            content = f'<p>{escape(t["wintercheck"])}</p>' + event_calendar(lang, 'winter')
+            content = (f'<p>{escape(t["wintercheck"])}</p>' + event_calendar(lang, 'winter')
+                       + f'<section><h2>{escape(t["season_resources"])}</h2>'
+                       + listing([
+                           entry('Prelude to Christmas', 'https://amanacolonies.com/things-to-do/festivals/prelude-to-christmas/', 'Amana Colonies'),
+                           entry('Tannenbaum Forest', 'https://amanacolonies.com/things-to-do/festivals/tannenbaum-forest/', 'Festhalle Barn · Amana'),
+                           entry('Iowa City Holiday Market', MARKET, 'Robert A. Lee Community Recreation Center · Iowa City'),
+                           entry('Fire & Ice', 'https://northlibertyiowa.gov/annual-event/fire-and-ice/', 'Centennial Park · North Liberty'),
+                       ]) + '</section>')
         else:
-            content='<p>'+escape(t['summercheck'])+'</p>'+listing([entry('Iowa City Farmers Market',MARKET,'Chauncey Swan · Iowa City'),entry('Summer of the Arts','https://summerofthearts.org/','Iowa Arts Festival · Iowa City Jazz Festival'),entry(builder.get(lang,'note/trip-davenport')['title'],f'/{lang}/guides/note/trip-davenport/','Freight House Farmers’ Market · Davenport')])
+            content = (event_calendar(lang, 'summer')
+                       + f'<section><h2>{escape(t["season_resources"])}</h2><p>{escape(t["summercheck"])}</p>'
+                       + listing([
+                           entry('Iowa City Farmers Market', MARKET, 'Chauncey Swan · Iowa City'),
+                           entry('Coralville Farmers Market', 'https://iowariverlanding.com/', 'Iowa River Landing · Coralville'),
+                           entry('Summer of the Arts', 'https://summerofthearts.org/', 'Iowa Arts Festival · Iowa City Jazz Festival'),
+                           entry(builder.get(lang,'note/trip-davenport')['title'], f'/{lang}/guides/note/trip-davenport/', 'Freight House Farmers’ Market · Davenport'),
+                       ]) + '</section>')
         body=f'<main id="main" class="dash-section"><p class="eyebrow">{link(t["home"],home_path(lang))}</p><h1>{escape(t[key])}</h1>{content}</main>'
         builder.write(route(lang,key),builder.shell(t[key],body,lang))

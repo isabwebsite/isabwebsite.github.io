@@ -77,20 +77,32 @@
       "comedy": "Comedy show",
       "broadway": "Touring Broadway shows",
       "women_basketball": "Women’s basketball",
-      "men_basketball": "Men’s basketball"
+      "men_basketball": "Men’s basketball",
+      "men_wrestling": "Men’s wrestling",
+      "women_wrestling": "Women’s wrestling",
+      "community": "Community event",
+      "workshop": "Workshop",
+      "rodeo": "Rodeo",
+      "women_gymnastics": "Women’s gymnastics"
     },
     "marcus_formats": "Standard screenings and selected films in RealD 3D. Check the format beside the showtime.",
     "marcus_format_link": "Marcus locations with RealD 3D",
     "event_admission": {
       "ticket": "Ticket required",
       "free": "Free admission",
-      "free_ticket": "Free ticket required"
+      "free_ticket": "Free ticket required",
+      "free_series_registration": "Free; register for the full series",
+      "team_registration": "Free admission · One registration per four-person team",
+      "free_series_waitlist": "Free; register for the full series · Waitlist only",
+      "free_optional": "Free, registration optional",
+      "free_dropin": "Free, no registration needed",
+      "check": "Check admission with the organizer"
     },
     "event_claim": "Free tickets available from",
     "event_check_time": "Check times with the organizer",
     "orientation_schedule": "Find your Small Group time in iHawk",
     "broadway": "Touring Broadway shows",
-    "sports": "Home games",
+    "sports": "Home games and local tournaments",
     "ticket_link": "Official tickets",
     "student_sports": "UI students need a paid ticket for men’s and women’s basketball. Check student ticket availability before choosing a game.",
     "student_portal": "Hawkeye student tickets",
@@ -119,7 +131,15 @@
       "visit": "Plan your first visit",
       "hours": "Check opening hours",
       "map": "IMU floor map"
-    }
+    },
+    "football_sale_2027": "Public season tickets open January 6, 2027.",
+    "season_resources": "Seasonal resources · check the next dates",
+    "separate_sessions": "Separate sessions",
+    "football_single_2027": "Public single-game tickets: July 16, 2027.",
+    "football_student_2027": "UI students: football season tickets are expected in late spring. Student-rate single-game offers for selected games are limited to one per account; sale details will follow.",
+    "indoor_sports": "Basketball, wrestling and gymnastics",
+    "gym_claim": "UI students can claim a ticket through their student account or at the Carver box office on meet day.",
+    "time_pending": "Start time to be announced"
   },
   "zh": {
     "home": "爱荷华大学留学生生活指南",
@@ -199,7 +219,13 @@
       "comedy": "喜剧演出",
       "broadway": "百老汇巡演",
       "women_basketball": "女子篮球",
-      "men_basketball": "男子篮球"
+      "men_basketball": "男子篮球",
+      "men_wrestling": "男子摔跤",
+      "women_wrestling": "女子摔跤",
+      "community": "社区活动",
+      "workshop": "工作坊",
+      "rodeo": "牛仔竞技表演",
+      "women_gymnastics": "女子体操"
     },
     "marcus_formats": "有普通场次，部分影片另有 RealD 3D 场。选票时可在场次旁查看放映格式。",
     "marcus_format_link": "查看提供 RealD 3D 的 Marcus 影院",
@@ -211,13 +237,19 @@
     "event_admission": {
       "ticket": "需购票",
       "free": "免费入场",
-      "free_ticket": "免费，需领票"
+      "free_ticket": "免费，需领票",
+      "free_series_registration": "免费，须报名参加整组课程",
+      "team_registration": "免费入场 · 四人组队，每队由一人提前报名",
+      "free_series_waitlist": "免费，须报名参加整组课程 · 目前仅可候补",
+      "free_optional": "免费，可自愿报名",
+      "free_dropin": "免费，无需报名",
+      "check": "入场条件请向主办方确认"
     },
     "event_claim": "免费领票开放时间",
     "event_check_time": "具体时间请查看主办方页面",
     "orientation_schedule": "在 iHawk 查小组时间和地点",
     "broadway": "百老汇巡演",
-    "sports": "主场球赛",
+    "sports": "主场比赛与本地赛事",
     "ticket_link": "官方购票",
     "student_sports": "爱荷华大学学生看男篮和女篮都需要买票。选场次前可以先查学生票还有没有。",
     "student_portal": "Hawkeyes 学生票入口",
@@ -246,7 +278,15 @@
       "visit": "第一次去怎么领",
       "hours": "查看本周开放时间",
       "map": "查看 IMU 楼层图"
-    }
+    },
+    "football_sale_2027": "2027 赛季公众套票于 1 月 6 日开售。",
+    "season_resources": "常设季节资源 · 查看下一期日期",
+    "separate_sessions": "独立场次",
+    "football_single_2027": "公众单场票于 2027 年 7 月 16 日开售。",
+    "football_student_2027": "UIowa 学生赛季票将于春季末发售。部分比赛会提供学生价单场票，每个账户限购一张；具体开售安排待公布。",
+    "indoor_sports": "篮球、摔跤和体操",
+    "gym_claim": "UIowa 学生请登录学生票务账户领票，或在比赛当天到 Carver 售票处领取。",
+    "time_pending": "开场时间待公布"
   },
   "es": {
     "home": "La vida en UIowa para estudiantes internacionales",
@@ -326,20 +366,32 @@
       "comedy": "Espectáculo de comedia",
       "broadway": "Giras de Broadway",
       "women_basketball": "Baloncesto femenino",
-      "men_basketball": "Baloncesto masculino"
+      "men_basketball": "Baloncesto masculino",
+      "men_wrestling": "Lucha masculina",
+      "women_wrestling": "Lucha femenina",
+      "community": "Actividad comunitaria",
+      "workshop": "Taller",
+      "rodeo": "Rodeo",
+      "women_gymnastics": "Gimnasia femenina"
     },
     "marcus_formats": "Hay funciones en formato estándar y algunas películas en RealD 3D. Consulta el formato junto al horario.",
     "marcus_format_link": "Cines Marcus con RealD 3D",
     "event_admission": {
       "ticket": "Se requiere entrada",
       "free": "Entrada gratuita",
-      "free_ticket": "Se requiere entrada gratuita"
+      "free_ticket": "Se requiere entrada gratuita",
+      "free_series_registration": "Gratis; inscripción para toda la serie",
+      "team_registration": "Entrada gratuita · Una inscripción por equipo de cuatro personas",
+      "free_series_waitlist": "Gratis; inscripción para toda la serie · Solo lista de espera",
+      "free_optional": "Gratis, inscripción opcional",
+      "free_dropin": "Gratis, sin inscripción",
+      "check": "Consulta las condiciones de entrada con la organización"
     },
     "event_claim": "Entradas gratuitas disponibles desde",
     "event_check_time": "Consulta el horario en la web del organizador",
     "orientation_schedule": "Consulta tu grupo en iHawk",
     "broadway": "Giras de Broadway",
-    "sports": "Partidos en casa",
+    "sports": "Partidos en casa y torneos locales",
     "ticket_link": "Comprar entradas oficiales",
     "student_sports": "El alumnado de la Universidad de Iowa necesita una entrada de pago para el baloncesto masculino y femenino. Consulta la disponibilidad de entradas para estudiantes antes de elegir un partido.",
     "student_portal": "Entradas de los Hawkeyes para estudiantes",
@@ -368,7 +420,15 @@
       "visit": "Cómo es la primera visita",
       "hours": "Consultar el horario",
       "map": "Plano del IMU"
-    }
+    },
+    "football_sale_2027": "Los abonos de 2027 para el público salen a la venta el 6 de enero.",
+    "season_resources": "Actividades de temporada · consulta las próximas fechas",
+    "separate_sessions": "Sesiones independientes",
+    "football_single_2027": "Las entradas individuales para el público salen a la venta el 16 de julio de 2027.",
+    "football_student_2027": "Los abonos de fútbol americano para estudiantes de UIowa estarán disponibles a finales de primavera. Algunas entradas individuales tendrán tarifa estudiantil, con un límite de una por cuenta. Se anunciarán los detalles de venta.",
+    "indoor_sports": "Baloncesto, lucha y gimnasia",
+    "gym_claim": "Los estudiantes de UIowa pueden recoger su entrada en la taquilla de Carver el día de la competición o solicitarla desde su cuenta de estudiante.",
+    "time_pending": "Hora por confirmar"
   },
   "ar": {
     "home": "حياة الطلاب الدوليين في جامعة آيوا",
@@ -448,20 +508,32 @@
       "comedy": "عرض كوميدي",
       "broadway": "عروض برودواي المتجولة",
       "women_basketball": "كرة السلة للسيدات",
-      "men_basketball": "كرة السلة للرجال"
+      "men_basketball": "كرة السلة للرجال",
+      "men_wrestling": "مصارعة الرجال",
+      "women_wrestling": "مصارعة السيدات",
+      "community": "فعالية مجتمعية",
+      "workshop": "ورشة عمل",
+      "rodeo": "عرض روديو",
+      "women_gymnastics": "الجمباز للسيدات"
     },
     "marcus_formats": "تتوفر عروض عادية وأفلام مختارة بتقنية RealD 3D. تحقّق من صيغة العرض بجانب موعده.",
     "marcus_format_link": "دور سينما Marcus التي توفر RealD 3D",
     "event_admission": {
       "ticket": "يلزم شراء تذكرة",
       "free": "الدخول مجاني",
-      "free_ticket": "يلزم حجز تذكرة مجانية"
+      "free_ticket": "يلزم حجز تذكرة مجانية",
+      "free_series_registration": "مجاني مع التسجيل في السلسلة كاملة",
+      "team_registration": "الدخول مجاني · تسجيل واحد لكل فريق من أربعة أشخاص",
+      "free_series_waitlist": "مجاني مع التسجيل في السلسلة كاملة · قائمة الانتظار فقط",
+      "free_optional": "مجاني والتسجيل اختياري",
+      "free_dropin": "مجاني دون تسجيل",
+      "check": "تحقّق من شروط الدخول لدى المنظّم"
     },
     "event_claim": "تتوفر التذاكر المجانية ابتداءً من",
     "event_check_time": "تحقّق من المواعيد لدى الجهة المنظمة",
     "orientation_schedule": "تحقق من موعد مجموعتك في iHawk",
     "broadway": "عروض برودواي المتجولة",
-    "sports": "مباريات على أرض الفريق",
+    "sports": "مباريات على أرض الفريق وبطولات محلية",
     "ticket_link": "شراء التذاكر من الجهة الرسمية",
     "student_sports": "يحتاج طلاب جامعة آيوا إلى شراء تذكرة لحضور مباريات كرة السلة للرجال والسيدات. تحقّق من توافر تذاكر الطلاب قبل اختيار المباراة.",
     "student_portal": "تذاكر هوك آيز للطلاب",
@@ -490,7 +562,15 @@
       "visit": "دليل الزيارة الأولى",
       "hours": "مواعيد الفتح",
       "map": "خريطة مبنى IMU"
-    }
+    },
+    "football_sale_2027": "تُطرح تذاكر موسم ٢٠٢٧ للجمهور في ٦ يناير.",
+    "season_resources": "أنشطة موسمية متكررة · تحقّق من المواعيد المقبلة",
+    "separate_sessions": "جلسات منفصلة",
+    "football_single_2027": "تُطرح تذاكر المباريات الفردية للجمهور في ١٦ يوليو ٢٠٢٧.",
+    "football_student_2027": "تتوفر تذاكر موسم كرة القدم الأمريكية لطلاب جامعة آيوا في أواخر الربيع. بعض المباريات تقدم تذكرة بسعر الطالب، بحد أقصى تذكرة لكل حساب. ستُعلن تفاصيل البيع لاحقًا.",
+    "indoor_sports": "كرة السلة والمصارعة والجمباز",
+    "gym_claim": "يمكن لطلاب جامعة آيوا الحصول على تذكرة عبر حساب الطالب أو من شباك تذاكر Carver يوم المنافسة.",
+    "time_pending": "سيُعلن وقت البدء لاحقًا"
   },
   "hi": {
     "home": "आयोवा विश्वविद्यालय में अंतरराष्ट्रीय छात्र जीवन",
@@ -570,20 +650,32 @@
       "comedy": "कॉमेडी शो",
       "broadway": "ब्रॉडवे के टूरिंग शो",
       "women_basketball": "महिला बास्केटबॉल",
-      "men_basketball": "पुरुष बास्केटबॉल"
+      "men_basketball": "पुरुष बास्केटबॉल",
+      "men_wrestling": "पुरुष कुश्ती",
+      "women_wrestling": "महिला कुश्ती",
+      "community": "सामुदायिक कार्यक्रम",
+      "workshop": "कार्यशाला",
+      "rodeo": "रोडियो",
+      "women_gymnastics": "महिला जिम्नास्टिक्स"
     },
     "marcus_formats": "सामान्य शो के साथ कुछ फ़िल्में RealD 3D में भी दिखाई जाती हैं। शो के समय के पास उसका फ़ॉर्मैट देखें।",
     "marcus_format_link": "RealD 3D वाले Marcus सिनेमाघर",
     "event_admission": {
       "ticket": "टिकट ज़रूरी है",
       "free": "प्रवेश निःशुल्क",
-      "free_ticket": "निःशुल्क टिकट लेना ज़रूरी है"
+      "free_ticket": "निःशुल्क टिकट लेना ज़रूरी है",
+      "free_series_registration": "मुफ़्त; पूरी शृंखला के लिए पंजीकरण करें",
+      "team_registration": "प्रवेश निःशुल्क · चार लोगों की टीम में केवल एक सदस्य पंजीकरण करे",
+      "free_series_waitlist": "मुफ़्त; पूरी शृंखला के लिए पंजीकरण करें · केवल प्रतीक्षा सूची",
+      "free_optional": "मुफ़्त, पंजीकरण वैकल्पिक",
+      "free_dropin": "मुफ़्त, पंजीकरण की ज़रूरत नहीं",
+      "check": "प्रवेश की शर्तें आयोजक से पूछें"
     },
     "event_claim": "निःशुल्क टिकट मिलने की शुरुआत",
     "event_check_time": "समय की पुष्टि आयोजक की वेबसाइट पर करें",
     "orientation_schedule": "iHawk पर समूह का समय देखें",
     "broadway": "ब्रॉडवे के टूरिंग शो",
-    "sports": "घरेलू मैच",
+    "sports": "घरेलू मैच और स्थानीय टूर्नामेंट",
     "ticket_link": "आधिकारिक टिकट खरीदें",
     "student_sports": "आयोवा विश्वविद्यालय के छात्रों को पुरुष और महिला बास्केटबॉल मैच देखने के लिए टिकट खरीदना होता है। मैच चुनने से पहले छात्र टिकट की उपलब्धता देखें।",
     "student_portal": "हॉकआइज़ के छात्र टिकट",
@@ -612,7 +704,15 @@
       "visit": "पहली बार जाने से पहले",
       "hours": "खुलने का समय देखें",
       "map": "IMU का नक्शा"
-    }
+    },
+    "football_sale_2027": "2027 के सीज़न टिकट 6 जनवरी से आम लोगों के लिए बिक्री पर होंगे।",
+    "season_resources": "हर मौसम में होने वाले कार्यक्रम · अगली तारीख़ देखें",
+    "separate_sessions": "अलग-अलग सत्र",
+    "football_single_2027": "आम लोगों के लिए एक मैच के टिकटों की बिक्री 16 जुलाई 2027 से होगी।",
+    "football_student_2027": "UIowa के छात्रों के लिए अमेरिकी फ़ुटबॉल सीज़न के टिकट वसंत के अंत में उपलब्ध होंगे। चुनिंदा मैचों के लिए छात्र दर पर प्रति खाते एक टिकट मिलेगा; बिक्री की जानकारी बाद में आएगी।",
+    "indoor_sports": "बास्केटबॉल, कुश्ती और जिम्नास्टिक्स",
+    "gym_claim": "UIowa के छात्र अपने छात्र खाते से या मुकाबले के दिन Carver के टिकट काउंटर से टिकट लें।",
+    "time_pending": "शुरू होने का समय बाद में बताया जाएगा"
   },
   "ko": {
     "home": "아이오와 대학교 유학생 생활 안내",
@@ -692,20 +792,32 @@
       "comedy": "코미디 공연",
       "broadway": "브로드웨이 투어 공연",
       "women_basketball": "여자 농구",
-      "men_basketball": "남자 농구"
+      "men_basketball": "남자 농구",
+      "men_wrestling": "남자 레슬링",
+      "women_wrestling": "여자 레슬링",
+      "community": "지역 커뮤니티 행사",
+      "workshop": "워크숍",
+      "rodeo": "로데오",
+      "women_gymnastics": "여자 체조"
     },
     "marcus_formats": "일반 상영 외에 일부 영화는 RealD 3D로도 상영합니다. 상영 시간 옆에서 형식을 확인하세요.",
     "marcus_format_link": "RealD 3D 상영관이 있는 Marcus 영화관",
     "event_admission": {
       "ticket": "티켓 구매 필요",
       "free": "무료 입장",
-      "free_ticket": "무료 티켓 예약 필요"
+      "free_ticket": "무료 티켓 예약 필요",
+      "free_series_registration": "무료, 전체 과정 신청 필요",
+      "team_registration": "무료 입장 · 4인 1팀, 팀당 한 명이 사전 신청",
+      "free_series_waitlist": "무료, 전체 과정 신청 필요 · 현재 대기 신청만 가능",
+      "free_optional": "무료, 사전 신청 선택",
+      "free_dropin": "무료, 사전 신청 불필요",
+      "check": "입장 조건은 주최 측에 문의하세요"
     },
     "event_claim": "무료 티켓 예약 시작",
     "event_check_time": "정확한 시간은 주최 측 안내를 확인하세요",
     "orientation_schedule": "iHawk에서 소그룹 일정 확인",
     "broadway": "브로드웨이 투어 공연",
-    "sports": "홈경기",
+    "sports": "홈경기 및 지역 대회",
     "ticket_link": "공식 예매",
     "student_sports": "아이오와 대학교 학생도 남녀 농구 경기를 보려면 유료 티켓이 필요합니다. 경기를 고르기 전에 학생 티켓이 남아 있는지 확인하세요.",
     "student_portal": "호크아이즈 학생 티켓",
@@ -734,7 +846,15 @@
       "visit": "처음 이용하는 방법",
       "hours": "운영 시간 확인",
       "map": "IMU 층별 안내도"
-    }
+    },
+    "football_sale_2027": "2027시즌 일반 시즌권은 1월 6일부터 판매합니다.",
+    "season_resources": "계절별 정기 행사 · 다음 일정 확인",
+    "separate_sessions": "개별 회차",
+    "football_single_2027": "일반 개별 경기 입장권은 2027년 7월 16일부터 판매합니다.",
+    "football_student_2027": "UIowa 학생용 미식축구 시즌권은 늦봄에 판매할 예정입니다. 일부 경기의 학생 할인 개별 입장권은 계정당 한 장으로 제한되며, 판매 안내는 추후 공지됩니다.",
+    "indoor_sports": "농구, 레슬링, 체조",
+    "gym_claim": "UIowa 학생은 학생 계정으로 입장권을 신청하거나 경기 당일 Carver 매표소에서 받으세요.",
+    "time_pending": "시작 시간 추후 공지"
   },
   "vi": {
     "home": "Đời sống sinh viên quốc tế tại UIowa",
@@ -814,20 +934,32 @@
       "comedy": "Biểu diễn hài",
       "broadway": "Nhạc kịch Broadway lưu diễn",
       "women_basketball": "Bóng rổ nữ",
-      "men_basketball": "Bóng rổ nam"
+      "men_basketball": "Bóng rổ nam",
+      "men_wrestling": "Đấu vật nam",
+      "women_wrestling": "Đấu vật nữ",
+      "community": "Hoạt động cộng đồng",
+      "workshop": "Buổi hướng dẫn",
+      "rodeo": "Rodeo",
+      "women_gymnastics": "Thể dục dụng cụ nữ"
     },
     "marcus_formats": "Ngoài các suất chiếu thường, một số phim còn có suất RealD 3D. Xem định dạng bên cạnh giờ chiếu.",
     "marcus_format_link": "Các rạp Marcus có RealD 3D",
     "event_admission": {
       "ticket": "Cần mua vé",
       "free": "Vào cửa miễn phí",
-      "free_ticket": "Cần lấy vé miễn phí"
+      "free_ticket": "Cần lấy vé miễn phí",
+      "free_series_registration": "Miễn phí; đăng ký cả chuỗi buổi học",
+      "team_registration": "Vào cửa miễn phí · Mỗi đội bốn người chỉ cần một người đăng ký",
+      "free_series_waitlist": "Miễn phí; đăng ký cả chuỗi buổi học · Chỉ nhận đăng ký vào danh sách chờ",
+      "free_optional": "Miễn phí, không bắt buộc đăng ký",
+      "free_dropin": "Miễn phí, không cần đăng ký",
+      "check": "Hỏi ban tổ chức về điều kiện vào cửa"
     },
     "event_claim": "Bắt đầu phát vé miễn phí",
     "event_check_time": "Xem giờ cụ thể trên trang của ban tổ chức",
     "orientation_schedule": "Xem giờ họp nhóm trên iHawk",
     "broadway": "Nhạc kịch Broadway lưu diễn",
-    "sports": "Các trận trên sân nhà",
+    "sports": "Trận sân nhà và giải đấu địa phương",
     "ticket_link": "Mua vé chính thức",
     "student_sports": "Sinh viên Đại học Iowa cần mua vé để xem các trận bóng rổ nam và nữ. Hãy kiểm tra xem còn vé sinh viên hay không trước khi chọn trận.",
     "student_portal": "Vé Hawkeyes dành cho sinh viên",
@@ -856,7 +988,15 @@
       "visit": "Hướng dẫn cho lần đầu đến",
       "hours": "Xem giờ mở cửa",
       "map": "Sơ đồ tòa nhà IMU"
-    }
+    },
+    "football_sale_2027": "Vé cả mùa 2027 mở bán cho công chúng ngày 6 tháng 1.",
+    "season_resources": "Hoạt động theo mùa · xem lịch tiếp theo",
+    "separate_sessions": "Các suất riêng biệt",
+    "football_single_2027": "Vé lẻ cho công chúng mở bán ngày 16 tháng 7 năm 2027.",
+    "football_student_2027": "Vé cả mùa bóng bầu dục Mỹ dành cho sinh viên UIowa sẽ mở bán vào cuối mùa xuân. Một số trận có vé lẻ giá sinh viên, tối đa một vé mỗi tài khoản; thông tin mở bán sẽ được công bố sau.",
+    "indoor_sports": "Bóng rổ, đấu vật và thể dục dụng cụ",
+    "gym_claim": "Sinh viên UIowa nhận vé qua tài khoản sinh viên hoặc tại quầy vé Carver vào ngày thi đấu.",
+    "time_pending": "Giờ bắt đầu sẽ được thông báo sau"
   },
   "fr": {
     "home": "La vie à UIowa pour les étudiants internationaux",
@@ -936,20 +1076,32 @@
       "comedy": "Spectacle humoristique",
       "broadway": "Spectacles de Broadway en tournée",
       "women_basketball": "Basket féminin",
-      "men_basketball": "Basket masculin"
+      "men_basketball": "Basket masculin",
+      "men_wrestling": "Lutte masculine",
+      "women_wrestling": "Lutte féminine",
+      "community": "Activité communautaire",
+      "workshop": "Atelier",
+      "rodeo": "Rodéo",
+      "women_gymnastics": "Gymnastique féminine"
     },
     "marcus_formats": "Les cinémas proposent des séances classiques et certains films en RealD 3D. Le format figure à côté de l’horaire.",
     "marcus_format_link": "Cinémas Marcus équipés de RealD 3D",
     "event_admission": {
       "ticket": "Billet obligatoire",
       "free": "Entrée gratuite",
-      "free_ticket": "Billet gratuit à réserver"
+      "free_ticket": "Billet gratuit à réserver",
+      "free_series_registration": "Gratuit ; inscription à toute la série",
+      "team_registration": "Entrée gratuite · Une inscription par équipe de quatre personnes",
+      "free_series_waitlist": "Gratuit ; inscription à toute la série · Liste d’attente uniquement",
+      "free_optional": "Gratuit, inscription facultative",
+      "free_dropin": "Gratuit, sans inscription",
+      "check": "Vérifiez les conditions d’entrée auprès de l’organisateur"
     },
     "event_claim": "Réservation des billets gratuits à partir du",
     "event_check_time": "Vérifiez les horaires auprès de l’organisateur",
     "orientation_schedule": "Consultez votre horaire sur iHawk",
     "broadway": "Spectacles de Broadway en tournée",
-    "sports": "Matchs à domicile",
+    "sports": "Matchs à domicile et tournois locaux",
     "ticket_link": "Billetterie officielle",
     "student_sports": "Les matchs de basket masculin et féminin sont payants pour les étudiants de l’Université de l’Iowa. Vérifiez les places disponibles au tarif étudiant avant de choisir un match.",
     "student_portal": "Billetterie étudiante des Hawkeyes",
@@ -978,7 +1130,15 @@
       "visit": "Préparer sa première visite",
       "hours": "Consulter les horaires",
       "map": "Plan de l’IMU"
-    }
+    },
+    "football_sale_2027": "Les abonnements 2027 seront en vente au grand public dès le 6 janvier.",
+    "season_resources": "Activités saisonnières · voir les prochaines dates",
+    "separate_sessions": "Séances distinctes",
+    "football_single_2027": "Les billets à l’unité seront en vente au grand public dès le 16 juillet 2027.",
+    "football_student_2027": "Les abonnements de football américain pour les étudiants de UIowa seront disponibles à la fin du printemps. Certains matchs proposeront un billet à tarif étudiant par compte ; les modalités de vente seront annoncées ultérieurement.",
+    "indoor_sports": "Basket, lutte et gymnastique",
+    "gym_claim": "Les étudiants de l’Université de l’Iowa peuvent retirer leur billet via leur compte étudiant ou au guichet de Carver le jour de la compétition.",
+    "time_pending": "Horaire à confirmer"
   },
   "bn": {
     "home": "আইওয়া বিশ্ববিদ্যালয়ে আন্তর্জাতিক শিক্ষার্থীদের জীবন",
@@ -1058,20 +1218,32 @@
       "comedy": "কমেডি শো",
       "broadway": "ব্রডওয়ের সফররত মঞ্চনাটক",
       "women_basketball": "নারীদের বাস্কেটবল",
-      "men_basketball": "পুরুষদের বাস্কেটবল"
+      "men_basketball": "পুরুষদের বাস্কেটবল",
+      "men_wrestling": "পুরুষদের কুস্তি",
+      "women_wrestling": "নারীদের কুস্তি",
+      "community": "কমিউনিটি অনুষ্ঠান",
+      "workshop": "কর্মশালা",
+      "rodeo": "রোডিও",
+      "women_gymnastics": "নারী জিমন্যাস্টিকস"
     },
     "marcus_formats": "সাধারণ প্রদর্শনীর পাশাপাশি কিছু ছবি RealD 3D-তেও দেখানো হয়। সময়ের পাশে প্রদর্শনীর ধরন দেখুন।",
     "marcus_format_link": "যেসব Marcus প্রেক্ষাগৃহে RealD 3D আছে",
     "event_admission": {
       "ticket": "টিকিট প্রয়োজন",
       "free": "বিনামূল্যে প্রবেশ",
-      "free_ticket": "বিনামূল্যের টিকিট নিতে হবে"
+      "free_ticket": "বিনামূল্যের টিকিট নিতে হবে",
+      "free_series_registration": "বিনামূল্যে; পুরো সিরিজের জন্য নিবন্ধন করুন",
+      "team_registration": "বিনামূল্যে প্রবেশ · চারজনের প্রতি দল থেকে একজন নিবন্ধন করবেন",
+      "free_series_waitlist": "বিনামূল্যে; পুরো সিরিজের জন্য নিবন্ধন করুন · এখন শুধু অপেক্ষমাণ তালিকায় নাম দেওয়া যাবে",
+      "free_optional": "বিনামূল্যে, নিবন্ধন ঐচ্ছিক",
+      "free_dropin": "বিনামূল্যে, নিবন্ধন লাগবে না",
+      "check": "প্রবেশের শর্ত আয়োজকের কাছে জেনে নিন"
     },
     "event_claim": "বিনামূল্যের টিকিট পাওয়া যাবে",
     "event_check_time": "সময় জানতে আয়োজকের ওয়েবসাইট দেখুন",
     "orientation_schedule": "iHawk-এ দলের সময় দেখুন",
     "broadway": "ব্রডওয়ের সফররত মঞ্চনাটক",
-    "sports": "নিজেদের মাঠের খেলা",
+    "sports": "নিজেদের মাঠের খেলা ও স্থানীয় প্রতিযোগিতা",
     "ticket_link": "অফিশিয়াল টিকিট কিনুন",
     "student_sports": "আইওয়া বিশ্ববিদ্যালয়ের শিক্ষার্থীদের পুরুষ ও নারী দলের বাস্কেটবল খেলা দেখতে টিকিট কিনতে হয়। খেলা বেছে নেওয়ার আগে শিক্ষার্থীদের টিকিট পাওয়া যাচ্ছে কি না দেখে নিন।",
     "student_portal": "হকআইজের শিক্ষার্থী টিকিট",
@@ -1100,7 +1272,15 @@
       "visit": "প্রথমবার গেলে কী করবেন",
       "hours": "খোলার সময় দেখুন",
       "map": "IMU ভবনের মানচিত্র"
-    }
+    },
+    "football_sale_2027": "২০২৭ মৌসুমের সাধারণ সিজন টিকিট বিক্রি শুরু ৬ জানুয়ারি।",
+    "season_resources": "মৌসুমি নিয়মিত আয়োজন · পরবর্তী তারিখ দেখুন",
+    "separate_sessions": "আলাদা সেশন",
+    "football_single_2027": "সাধারণ দর্শকদের একক ম্যাচের টিকিট বিক্রি শুরু ১৬ জুলাই ২০২৭।",
+    "football_student_2027": "UIowa শিক্ষার্থীদের আমেরিকান ফুটবলের সিজন টিকিট বসন্তের শেষ দিকে পাওয়া যাবে। নির্বাচিত কিছু ম্যাচের জন্য শিক্ষার্থী মূল্যে প্রতি অ্যাকাউন্টে একটি টিকিট মিলবে; বিক্রির বিস্তারিত পরে প্রকাশিত হবে।",
+    "indoor_sports": "বাস্কেটবল, কুস্তি ও জিমন্যাস্টিকস",
+    "gym_claim": "UIowa শিক্ষার্থীরা নিজের শিক্ষার্থী অ্যাকাউন্ট থেকে বা প্রতিযোগিতার দিন Carver-এর টিকিট কাউন্টার থেকে টিকিট সংগ্রহ করুন।",
+    "time_pending": "শুরুর সময় পরে জানানো হবে"
   },
   "pt": {
     "home": "A vida na UIowa para estudantes internacionais",
@@ -1180,20 +1360,32 @@
       "comedy": "Espetáculo de comédia",
       "broadway": "Espetáculos da Broadway em turnê",
       "women_basketball": "Basquete feminino",
-      "men_basketball": "Basquete masculino"
+      "men_basketball": "Basquete masculino",
+      "men_wrestling": "Luta olímpica masculina",
+      "women_wrestling": "Luta olímpica feminina",
+      "community": "Atividade comunitária",
+      "workshop": "Oficina",
+      "rodeo": "Rodeio",
+      "women_gymnastics": "Ginástica feminina"
     },
     "marcus_formats": "Há sessões convencionais e alguns filmes em RealD 3D. Confira o formato ao lado do horário da sessão.",
     "marcus_format_link": "Cinemas Marcus com RealD 3D",
     "event_admission": {
       "ticket": "Ingresso obrigatório",
       "free": "Entrada gratuita",
-      "free_ticket": "É preciso retirar um ingresso gratuito"
+      "free_ticket": "É preciso retirar um ingresso gratuito",
+      "free_series_registration": "Gratuito; inscrição para toda a série",
+      "team_registration": "Entrada gratuita · Uma inscrição por equipe de quatro pessoas",
+      "free_series_waitlist": "Gratuito; inscrição para toda a série · Apenas lista de espera",
+      "free_optional": "Grátis, inscrição opcional",
+      "free_dropin": "Grátis, sem inscrição",
+      "check": "Consulte as condições de entrada com a organização"
     },
     "event_claim": "Ingressos gratuitos disponíveis a partir de",
     "event_check_time": "Consulte o horário no site do organizador",
     "orientation_schedule": "Consulte seu grupo no iHawk",
     "broadway": "Espetáculos da Broadway em turnê",
-    "sports": "Jogos em casa",
+    "sports": "Jogos em casa e torneios locais",
     "ticket_link": "Comprar ingressos oficiais",
     "student_sports": "Estudantes da Universidade de Iowa precisam comprar ingresso para os jogos de basquete masculino e feminino. Consulte a disponibilidade de ingressos estudantis antes de escolher o jogo.",
     "student_portal": "Ingressos dos Hawkeyes para estudantes",
@@ -1222,7 +1414,15 @@
       "visit": "Como funciona a primeira visita",
       "hours": "Conferir os horários",
       "map": "Mapa do IMU"
-    }
+    },
+    "football_sale_2027": "Os passes da temporada de 2027 estarão à venda para o público a partir de 6 de janeiro.",
+    "season_resources": "Atividades sazonais · consulte as próximas datas",
+    "separate_sessions": "Sessões separadas",
+    "football_single_2027": "Os ingressos avulsos para o público estarão à venda a partir de 16 de julho de 2027.",
+    "football_student_2027": "Os passes de futebol americano para estudantes da UIowa estarão disponíveis no fim da primavera. Para alguns jogos, haverá ingresso avulso com preço de estudante, limitado a um por conta; os detalhes da venda serão divulgados depois.",
+    "indoor_sports": "Basquete, luta e ginástica",
+    "gym_claim": "Estudantes da UIowa podem retirar o ingresso pela conta de estudante ou na bilheteria do Carver no dia da competição.",
+    "time_pending": "Horário a confirmar"
   },
   "sw": {
     "home": "Maisha ya wanafunzi wa kimataifa katika Chuo Kikuu cha Iowa",
@@ -1302,20 +1502,32 @@
       "comedy": "Onyesho la vichekesho",
       "broadway": "Maonyesho ya Broadway yanayozuru",
       "women_basketball": "Mpira wa kikapu wa wanawake",
-      "men_basketball": "Mpira wa kikapu wa wanaume"
+      "men_basketball": "Mpira wa kikapu wa wanaume",
+      "men_wrestling": "Mieleka ya wanaume",
+      "women_wrestling": "Mieleka ya wanawake",
+      "community": "Tukio la jamii",
+      "workshop": "Warsha",
+      "rodeo": "Rodeo",
+      "women_gymnastics": "Jimnastiki ya wanawake"
     },
     "marcus_formats": "Kuna maonyesho ya kawaida na baadhi ya filamu huonyeshwa pia katika RealD 3D. Angalia aina ya onyesho kando ya saa yake.",
     "marcus_format_link": "Sinema za Marcus zenye RealD 3D",
     "event_admission": {
       "ticket": "Tiketi inahitajika",
       "free": "Kiingilio ni bure",
-      "free_ticket": "Tiketi ya bure inahitajika"
+      "free_ticket": "Tiketi ya bure inahitajika",
+      "free_series_registration": "Bila malipo; jisajili kwa mfululizo mzima",
+      "team_registration": "Kiingilio ni bure · Usajili mmoja kwa kila timu ya watu wanne",
+      "free_series_waitlist": "Bila malipo; jisajili kwa mfululizo mzima · Orodha ya kusubiri pekee",
+      "free_optional": "Bila malipo, usajili ni wa hiari",
+      "free_dropin": "Bila malipo, huhitaji kujisajili",
+      "check": "Thibitisha masharti ya kuingia na mwandalizi"
     },
     "event_claim": "Tiketi za bure zinapatikana kuanzia",
     "event_check_time": "Angalia saa za tukio kwenye tovuti ya waandaaji",
     "orientation_schedule": "Angalia saa za kikundi kwenye iHawk",
     "broadway": "Maonyesho ya Broadway yanayozuru",
-    "sports": "Mechi za nyumbani",
+    "sports": "Mechi za nyumbani na mashindano ya eneo hili",
     "ticket_link": "Nunua tiketi rasmi",
     "student_sports": "Wanafunzi wa Chuo Kikuu cha Iowa wanahitaji kununua tiketi kwa mechi za mpira wa kikapu za wanaume na za wanawake. Angalia kama tiketi za wanafunzi zinapatikana kabla ya kuchagua mechi.",
     "student_portal": "Tiketi za Hawkeyes kwa wanafunzi",
@@ -1344,6 +1556,14 @@
       "visit": "Utaratibu wa ziara ya kwanza",
       "hours": "Angalia saa za kufungua",
       "map": "Ramani ya jengo la IMU"
-    }
+    },
+    "football_sale_2027": "Tiketi za msimu wa 2027 zitaanza kuuzwa kwa umma Januari 6.",
+    "season_resources": "Matukio ya kila msimu · angalia tarehe zijazo",
+    "separate_sessions": "Vipindi tofauti",
+    "football_single_2027": "Tiketi za kila mechi kwa umma zitaanza kuuzwa Julai 16, 2027.",
+    "football_student_2027": "Tiketi za msimu wa kandanda ya Marekani kwa wanafunzi wa UIowa zitapatikana mwishoni mwa majira ya kuchipua. Baadhi ya mechi zitakuwa na tiketi moja kwa kila akaunti kwa bei ya mwanafunzi; maelezo ya mauzo yatatangazwa baadaye.",
+    "indoor_sports": "Mpira wa kikapu, mieleka na jimnastiki",
+    "gym_claim": "Wanafunzi wa UIowa wanaweza kupata tiketi kupitia akaunti yao ya mwanafunzi au kwenye dirisha la tiketi la Carver siku ya mashindano.",
+    "time_pending": "Muda wa kuanza utatangazwa baadaye"
   }
 }
